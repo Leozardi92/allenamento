@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-11-14T14:56:43",
-  "phase_label": "Base · sett. 8/18",
+  "generated_at": "2026-12-06T16:38:40",
+  "phase_label": "Base · sett. 11/18",
   "plan_status": "active",
   "next_workout": {
-    "date": "2026-11-09#0",
-    "day_label": "S11",
+    "date": "2026-11-30#0",
+    "day_label": "S14",
     "type": "run",
-    "label": "Hill Sprints #5 · 8 km tot",
-    "extra": "8×15 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"
+    "label": "Hill Sprints #6 · 8 km tot",
+    "extra": "9×16 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"
   },
   "key_workout": {
-    "date": "2026-11-09#4",
-    "day_label": "S11",
-    "type": "trail",
-    "label": "Trail 24 km",
-    "extra": "~1000m D+ · bastoncini + vest · CHO 40-50g/ora (1 gel ogni 40 min + barretta: prova per lo Shamano) · ultimi 20 min Z2 · se puoi su sentiero tecnico"
+    "date": "2026-12-07#0",
+    "day_label": "S15",
+    "type": "run",
+    "label": "Hill Sprints #7 · 8 km tot",
+    "extra": "10×18 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"
   },
   "week": {
-    "planned_km": 44,
-    "actual_km": 0.0
+    "planned_km": 52,
+    "actual_km": 11.4
   },
   "next_race": {
-    "date": "2026-11-22",
-    "label": "🏁 TRAIL DELLO SHAMANO 45K",
-    "days_until": 8
+    "date": "2027-04-03",
+    "label": "🏁 DBT 24K",
+    "days_until": 118
   }
 }
