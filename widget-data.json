@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-06T16:38:40",
-  "phase_label": "Base · sett. 11/18",
+  "generated_at": "2026-12-07T10:45:09",
+  "phase_label": "Base · sett. 12/18",
   "plan_status": "active",
   "next_workout": {
-    "date": "2026-11-30#0",
-    "day_label": "S14",
-    "type": "run",
-    "label": "Hill Sprints #6 · 8 km tot",
-    "extra": "9×16 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"
-  },
-  "key_workout": {
     "date": "2026-12-07#0",
     "day_label": "S15",
     "type": "run",
     "label": "Hill Sprints #7 · 8 km tot",
     "extra": "10×18 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"
   },
+  "key_workout": {
+    "date": "2026-12-07#7",
+    "day_label": "S15",
+    "type": "trail",
+    "label": "Trail 28 km",
+    "extra": "~1200m D+ · bastoncini + vest · CHO ogni 40 min (40g/ora) · ultimi 20 min Z2"
+  },
   "week": {
-    "planned_km": 52,
-    "actual_km": 11.4
+    "planned_km": 57,
+    "actual_km": 0.0
   },
   "next_race": {
     "date": "2027-04-03",
     "label": "🏁 DBT 24K",
-    "days_until": 118
+    "days_until": 117
   }
 }
