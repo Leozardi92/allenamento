@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:45:08",
+  "generated_at": "2026-12-09T10:45:09",
   "phase_label": "Base · sett. 12/18",
   "plan_status": "active",
   "next_workout": {
@@ -18,11 +18,11 @@
   },
   "week": {
     "planned_km": 57,
-    "actual_km": 0.0
+    "actual_km": 4.0
   },
   "next_race": {
     "date": "2027-04-03",
     "label": "🏁 DBT 24K",
-    "days_until": 116
+    "days_until": 115
   }
 }
