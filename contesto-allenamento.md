@@ -612,9 +612,11 @@ Non serve essere rapidi — allena il pattern neurale e i quadricipiti (catena a
 ## Semaforo Recupero
 
 Leggi ultimo file in garmin/daily/ su Google Drive.
-- VERDE: RHR < 58, BB > 60, stress < 40, TR > 60 → procedi
+- VERDE: RHR < 58, BB > 60, stress < 40 → procedi
 - GIALLO: 1 parametro fuori → riduci 20-30%
 - ROSSO: 2+ parametri fuori → riposo
+
+Dal 17/12/2026 il Training Readiness non fa più parte del semaforo: la Personal API ufficiale di Garmin, da cui ora arrivano i dati, non lo espone (nei file daily compare come N/A). Restano 3 parametri: RHR, Body Battery e stress.
 
 ---
 
