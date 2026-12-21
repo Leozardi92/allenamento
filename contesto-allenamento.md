@@ -275,8 +275,8 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 **Le sessioni della settimana (per tipo):**
 - **Lungo** (sessione chiave) — da ottobre 2026 a marzo 2027 con alternative equivalenti corsa/bici/scialpinismo (vedi "Lunghi — alternative equivalenti")
 - **Hill Sprints** (1x) — da S5 su pendenza 12%; nelle prime settimane (S1-3) corsa qualità
-- **Palestra + Core #1** (1x; 2x tra S14 e S20)
-- **ME su scala infinita** (1x) — Base: sessione dedicata + Core #2; Specifico (in prova): subito dopo la palestra
+- **Palestra: Scheda A (gambe) e Scheda B (parte superiore + core)** — 2 sedute tra S14 e S20 (A + B), 1 seduta altrove (A)
+- **ME su scala infinita** (1x) — Base: sessione dedicata + core breve; Specifico (in prova): subito dopo la palestra
 - **Easy Z1** (1-2 uscite) + DH pick-up
 - **Hiking di recovery** (Base, quando previsto)
 - **Specifico (S22+):** una sessione Z3-4 e **due lunghi** (lungo 1 + lungo 2) in giorni consecutivi
@@ -287,23 +287,23 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 3. Almeno 1 giorno di riposo completo a settimana.
 4. Test AeT/AnT: dopo almeno 2-3 giorni senza sforzi intensi (AnT: 3); mai lo stesso giorno di un'altra sessione dura.
 5. Hiking di recovery ed easy: il giorno dopo il lungo, se possibile; sono le prime sessioni da spostare o tagliare.
-6. Gara: nei 3 giorni prima solo easy o riposo, niente Hill Sprints/ME/Z3-4, palestra solo Giorno 2 (upper). Dopo una gara C o B: 2-3 giorni di solo easy o riposo.
+6. Gara: nei 3 giorni prima solo easy o riposo, niente Hill Sprints/ME/Z3-4, palestra solo Scheda B corta (upper). Dopo una gara C o B: 2-3 giorni di solo easy o riposo.
 7. Se il lavoro è intenso: tieni come minimo assoluto Hill Sprints + palestra + lungo e taglia nell'ordine indicato in Metodologia.
 
 ### Struttura per tipo di settimana (libro)
 
 **Settimana B (Base):**
 - Hill Sprints (8 km tot incl. warm-up/cool-down)
-- Palestra + Core #1
+- Palestra: Scheda A + Scheda B (2 sedute tra S14 e S20)
 - Easy Z1 7-9 km + 3×150m DH pick-up (opzionale)
-- ME workout su scala infinita in palestra (zaino 5-8 kg) + Core #2
+- ME workout su scala infinita in palestra (zaino 5-8 kg) + core breve
 - Lungo Z1 (30-50% km sett) + DH pick-up
 - **Hiking leggero** 45-60 min (recovery attivo) — nel Specifico diventa il lungo 2 (back-to-back)
 
 **Settimana S (Specifico — da S22):**
 - Hill Sprints (mantieni per tutta la preparazione)
-- Palestra + Core #1 + ME 30 min su scala infinita (in prova, subito dopo la palestra)
-- 1 sessione Z3-4 + Core #2
+- Palestra: Scheda A corta + ME 30 min su scala infinita (in prova, subito dopo la palestra)
+- 1 sessione Z3-4
 - Lungo 1 (35-40 km nel picco) ← back-to-back giorno 1
 - Lungo 2 (20-25 km, a gambe stanche) ← back-to-back giorno 2, il giorno dopo
   I due lunghi insieme = 60-80% del volume settimanale
@@ -311,7 +311,7 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 **Settimana R (Recupero — ogni 4a settimana):**
 - Volume -40/60% rispetto alla settimana di picco
 - Hill Sprints dimezzati (3-4 × 8 sec) oppure saltati
-- 1 sola sessione palestra + 1 core
+- 1 sola sessione di palestra: Scheda A ridotta
 - No ME, no Zone 3-4
 - Niente hiking di recovery, easy ridotte
 
@@ -320,17 +320,41 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 - Mantieni qualità ma riduci volume
 - Niente nuovi stimoli
 
-**Palestra — scheda Emma — rotazione:**
-- Giorno 1: Adductor · Squat bilanciere · Hip Thrust · Leg Extension Mono · Calf · Push Down · ABS
-- Giorno 2: Lat Machine · Pulley · Trazioni EPS · Chest Press · Shoulder Press · Alzate · ABS
-- Giorno 3: Leg Curl Prono · Affondi camminata · Nordic Curl · Spinte panca · Croci · Curl cavo · ABS
-- Rotazione: G1 → G3 → G2 → G1... Scarico = no palestra. Pre-gara = G2.
+**Palestra — Scheda A e Scheda B** (dal 21/12/2026, adattate dalla scheda "Gambe, Spalle e Bicipiti" per il trail running; sostituiscono Giorno 1/2/3 della scheda di Emma, usati fino a S16):
+
+**Scheda A — parte inferiore (~85 min)**
+- Riscaldamento 10': infinity stair 6' a passo facile (FC < 125, senza zaino) · mobilità caviglie e anche · camminata laterale con mini-band
+- Pendulum squat 3×6 (rec 2'30") · discesa in 3"
+- Stacco rumeno 3×6 (rec 2'30")
+- Affondi al multipower 3×6 per gamba (rec 1'30") · passo lungo, ginocchio davanti sopra il piede, busto dritto
+- Step-up con manubri su panca all'altezza del ginocchio 2×8 per gamba · discesa in 3"
+- Hip thrust 3×8 (rec 2')
+- Leg curl sdraiato 3×10 · discesa in 3"
+- Polpacci: calf in piedi (macchina, o multipower con gradino) 3×8-10, poi a una gamba, e calf seduto 3×10-12 · ritmo 3" su, pausa, 3" giù, tallone sotto il gradino · facoltativo tibiale anteriore 2×15 alla parete
+- Abduttori e adduttori alla macchina 2×12 ciascuno (bandelletta e stabilità dell'anca)
+- Facoltativo: leg extension a una gamba 2×10
+- **A corta (~60 min):** riscaldamento, pendulum squat, stacco rumeno, affondi al multipower, polpacci, abduttori e adduttori
+- **A ridotta (scarico):** pendulum squat 2×6 + step-up 2×6 per gamba, carichi −30%
+
+**Scheda B — parte superiore e core (~75 min)**
+- Riscaldamento 8': cardio leggero, mobilità spalle
+- Trazioni (assistite o lat machine) 4×6-8 · Spinte in alto con manubri 3×8 · Rematore al pulley o a manubrio 3×10 · Panca con manubri 3×8-10 · Alzate laterali 3×10 (ultima serie −20% fino al cedimento) · Peck back 2×12 · Curl su panca a 60° 2×10 + hammer curl 2×10 · Push-down al cavo 2×12
+- Core 15': plank 3×45" · bird-dog 3×10/lato · plank laterale 2×30"/lato · Pallof press 3×10/lato · dead bug 3×8/lato · crunch al cavo 3×12
+- **B corta (~45-50 min):** trazioni 3×6-8, spinte 3×8, rematore 3×10, alzate laterali 3×10, curl 2×10, core 10' — è la palestra pre-gara (niente gambe)
+
+**Regole delle schede:**
+- Nessuna serie al cedimento sulle gambe (serve per correre, e carica la bandelletta); sulla parte superiore il "+1 max" è ammesso
+- Discesa lenta (3") su tutti gli esercizi di gamba; nei primi 2 giorni carichi leggeri (dolori muscolari)
+- La Scheda A non va il giorno prima del lungo
+- ME su scala infinita: dedicato nel Base, subito dopo la Scheda A nello Specifico (in quel caso salta il riscaldamento sulla scala); dove non c'è ME si possono aggiungere 10-12' di scala a FC < 135 a fine Scheda A, mai il giorno prima del lungo
+- Tra S14 e S20: A + B. Altrove: A (la B è facoltativa). Scarico: A ridotta. Pre-gara: B corta
+- Dopo il ME dedicato del Base: core breve (plank laterale, dead bug, Pallof press)
 
 **Periodizzazione palestra:**
 - Set–Ott: 1x/sett — base
-- Nov–Gen: 2x/sett — forza vera
-- Feb–Mar: 1x/sett — riduzione
-- Apr–Mag: 1x/sett leggera — mantenimento
+- Nov–Gen: 2x/sett — forza vera (Scheda A + Scheda B)
+- Feb–Mar: 1x/sett — riduzione (Scheda A corta; B facoltativa)
+- Apr–Mag: 1x/sett leggera — mantenimento (Scheda A corta)
 - Giu: solo mobilità
 
 ---
@@ -486,7 +510,7 @@ Rivalutare al Verdict Base (S21) e dopo Malcesine (S36).
 
 ### Dove si colloca nella settimana
 
-**Base (S5-20):** sessione dedicata **in palestra sulla scala infinita** (+ Core #2), in un giorno a scelta (non il giorno prima del lungo).
+**Base (S5-20):** sessione dedicata **in palestra sulla scala infinita** (+ core breve), in un giorno a scelta (non il giorno prima del lungo).
 Il lungo resta senza ME integrato; l'hiking resta recovery.
 
 **Specifico (S22-S43):** **subito dopo la palestra** (stessa uscita): 30 min sulla scala infinita con zaino 8 kg.
