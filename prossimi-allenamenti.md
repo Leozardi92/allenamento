@@ -932,7 +932,7 @@ Blocco: Base
 Tipo: forza
 Durata: 45 min
 Note: SCALA INFINITA · dislivello Z2 (al posto della corsa al buio) — 10 min riscaldamento lento + 30 min continui a FC 130-146 (sotto l'AeT 147), passo costante, zaino leggero o niente, senza appoggiarti ai corrimano + 5 min defaticamento · obiettivo ~300 m D+ · core breve dopo
-Stato: da importare
+Stato: ✅ importata (workout_id 1801102380, manuale il 21/12/2026)
 
 Settimana: 2027-01-18
 Sessione: S21-palestra-a-ridotta
@@ -940,7 +940,7 @@ Blocco: Base
 Tipo: forza
 Durata: 40 min
 Note: Scheda A ridotta (scarico): Pendulum squat 2×6 + Step-up 2×6/gamba, carichi −30%
-Stato: da importare
+Stato: ✅ importata (workout_id 1801102385, manuale il 21/12/2026)
 
 Settimana: 2027-01-18
 Sessione: S21-hill-sprints
@@ -950,7 +950,7 @@ Riscaldamento: 15 min FC < 141 bpm
 Ripetute: 3x8sec recupero 3min
 Defaticamento: 10 min FC < 141 bpm
 Note: Hill Sprints — salita all'aperto di giorno OPPURE scala infinita a ritmo massimo (in alternativa tapis 12-15%): 3 ripetute da 8 sec, sforzo massimo · metà dose (scarico); niente se senti la bandelletta
-Stato: da importare
+Stato: ✅ importata (workout_id 1801102389, manuale il 21/12/2026)
 
 Settimana: 2027-01-18
 Sessione: S21-easy-1
@@ -959,7 +959,7 @@ Tipo: corsa easy
 Distanza: 6 km
 FC target: < 141 bpm
 Note: Easy Z1 · tapis o all'aperto di giorno
-Stato: da importare
+Stato: ✅ importata (workout_id 1801102392, manuale il 21/12/2026)
 
 Settimana: 2027-01-18
 Sessione: S21-lungo-corsa
@@ -968,7 +968,7 @@ Tipo: long trail
 Distanza: 8 km
 FC target: < 135 bpm
 Note: LUNGO (versione corsa) · ~300m D+ · FC<135 · scarico · alternative equivalenti: bici o scialpinismo
-Stato: da importare
+Stato: ✅ importata (workout_id 1801102395, manuale il 21/12/2026)
 
 Settimana: 2027-01-18
 Sessione: S21-lungo-bici
@@ -977,7 +977,7 @@ Tipo: bici
 Durata: 90 min
 FC target: < 140 bpm
 Note: LUNGO (versione bici) · ~500m D+ · Z2 · 1,3× il tempo del trail (niente impatto)
-Stato: da importare
+Stato: ✅ importata (workout_id 1801102400, manuale il 21/12/2026)
 
 Settimana: 2027-01-18
 Sessione: S21-lungo-skimo
@@ -986,7 +986,7 @@ Tipo: hiking
 Durata: 70 min
 FC target: < 140 bpm
 Note: LUNGO (versione scialpinismo) · ~900m D+ · stesso tempo del trail · solo se c'è neve
-Stato: da importare
+Stato: ✅ importata (workout_id 1801102402, manuale il 21/12/2026)
 
 ### BLOCCO: Specifico — Settimana 22 (25–31 gen 2027) · 32 km · Tipo: S
 > Specifico inizia — back-to-back vero: lungo 1 + lungo 2 in giorni consecutivi, di giorno nel weekend. Le ripetute al buio diventano scala infinita Z3-4 · sessioni senza giorno
