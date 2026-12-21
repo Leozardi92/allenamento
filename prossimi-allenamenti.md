@@ -592,3 +592,152 @@ Distanza: 3 km
 FC target: < 141 bpm
 Note: Easy Z1 · scioltezza pre-gara, nei giorni prima della gara
 Stato: ✅ importata (workout_id 1760487772, automatico il 13/11/2026)
+
+
+### BLOCCO: Base — Settimana 17 (21–27 dic 2026) · 17 km · Tipo: R (RIPARTENZA)
+> Ripartenza dopo ~6 settimane senza correre (dal 9/11 solo ~4 km): corsa facile e breve, niente Hill Sprints né ME, DH pick-up sospesi · sessioni senza giorno: scegli tu quando farle
+
+Settimana: 2026-12-21
+Sessione: S17-palestra
+Blocco: Base
+Tipo: forza
+Durata: 40 min
+Note: Scheda A ridotta (scarico): Pendulum squat 2×6 + Step-up 2×6/gamba, carichi −30%
+Stato: da importare
+
+Settimana: 2026-12-21
+Sessione: S17-easy-1
+Blocco: Base
+Tipo: corsa easy
+Distanza: 5 km
+FC target: < 135 bpm
+Note: Ripartenza: passo molto facile, alterna corsa e cammino se serve · niente DH pick-up
+Stato: da importare
+
+Settimana: 2026-12-21
+Sessione: S17-easy-2
+Blocco: Base
+Tipo: corsa easy
+Distanza: 4 km
+FC target: < 135 bpm
+Note: Ripartenza: passo molto facile · niente DH pick-up
+Stato: da importare
+
+Settimana: 2026-12-21
+Sessione: S17-lungo-corsa
+Blocco: Base
+Tipo: long trail
+Distanza: 8 km
+FC target: < 135 bpm
+Note: LUNGO (versione corsa) · ~300m D+ · FC<135 · cammina le salite · corsa continua max 8 km (ITB) · alternative equivalenti: bici o scialpinismo
+Stato: da importare
+
+Settimana: 2026-12-21
+Sessione: S17-lungo-bici
+Blocco: Base
+Tipo: bici
+Durata: 90 min
+FC target: < 140 bpm
+Note: LUNGO (versione bici) · ~500m D+ · Z2 · 1,3× il tempo del trail (niente impatto)
+Stato: da importare
+
+Settimana: 2026-12-21
+Sessione: S17-lungo-skimo
+Blocco: Base
+Tipo: hiking
+Durata: 70 min
+FC target: < 140 bpm
+Note: LUNGO (versione scialpinismo) · ~900m D+ · stesso tempo del trail · solo se c'è neve
+Stato: da importare
+
+
+### BLOCCO: Base — Settimana 18 (28 dic–3 gen 2027) · 24 km · Tipo: B (RIPARTENZA)
+> 2ª settimana di ripartenza: stessi principi, un po' di volume e le prime Hill Sprints a dose ridotta · sessioni senza giorno: scegli tu quando farle
+
+Settimana: 2026-12-28
+Sessione: S18-hill-sprints
+Blocco: Base
+Tipo: corsa qualità
+Riscaldamento: 15 min FC < 141 bpm
+Ripetute: 5x8sec recupero 3min
+Defaticamento: 10 min FC < 141 bpm
+Note: Hill Sprints (ripresa) — dose ridotta dopo la pausa: 5 ripetute da 8 sec, sforzo massimo ma senza forzare; niente se senti la bandelletta
+Stato: da importare
+
+Settimana: 2026-12-28
+Sessione: S18-me
+Blocco: Base
+Tipo: forza
+Durata: 50 min
+Note: ME Workout su SCALA INFINITA in palestra (ripresa) — 10 min riscaldamento lento + 20 min continui con zaino 5 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · core breve dopo (plank laterale, dead bug, Pallof press)
+Stato: da importare
+
+Settimana: 2026-12-28
+Sessione: S18-palestra-a
+Blocco: Base
+Tipo: forza
+Durata: 85 min
+Note: Scheda A — gambe (~85 min): riscaldamento 10' (infinity stair 6' FC<125 senza zaino, mobilità, elastico) · Pendulum squat 3×6 · Stacco rumeno 3×6 · Affondi al multipower 3×6/gamba · Step-up 2×8/gamba (discesa 3") · Hip thrust 3×8 · Leg curl sdraiato 3×10 · Polpacci (calf in piedi + seduto, 3" su / 3" giù) · Abduttori e adduttori 2×12 · niente cedimento sulle gambe · carichi leggeri nei primi 2 giorni dopo la pausa
+Stato: da importare
+
+Settimana: 2026-12-28
+Sessione: S18-palestra-b
+Blocco: Base
+Tipo: forza
+Durata: 75 min
+Note: Scheda B — parte superiore e core (~75 min): Trazioni 4×6-8 · Spinte in alto manubri 3×8 · Rematore 3×10 · Panca manubri 3×8-10 · Alzate laterali 3×10 (+1 max) · Peck back 2×12 · Curl panca 60° 2×10 + hammer 2×10 · Push-down 2×12 · Core 15' (plank, bird-dog, plank laterale, Pallof press, dead bug, crunch al cavo)
+Stato: da importare
+
+Settimana: 2026-12-28
+Sessione: S18-easy-1
+Blocco: Base
+Tipo: corsa easy
+Distanza: 5 km
+FC target: < 141 bpm
+Note: Easy Z1 · niente DH pick-up fino a S19
+Stato: da importare
+
+Settimana: 2026-12-28
+Sessione: S18-easy-2
+Blocco: Base
+Tipo: corsa easy
+Distanza: 5 km
+FC target: < 141 bpm
+Note: Easy Z1
+Stato: da importare
+
+Settimana: 2026-12-28
+Sessione: S18-hiking
+Blocco: Base
+Tipo: hiking
+Durata: 60 min
+FC target: < 130 bpm
+Note: Recovery
+Stato: da importare
+
+Settimana: 2026-12-28
+Sessione: S18-lungo-corsa
+Blocco: Base
+Tipo: long trail
+Distanza: 9 km
+FC target: < 141 bpm
+Note: LUNGO (versione corsa) · ~350m D+ · FC<141 · cammina le salite · corsa continua max 8 km (ITB) · alternative equivalenti: bici o scialpinismo
+Stato: da importare
+
+Settimana: 2026-12-28
+Sessione: S18-lungo-bici
+Blocco: Base
+Tipo: bici
+Durata: 100 min
+FC target: < 140 bpm
+Note: LUNGO (versione bici) · ~600m D+ · Z2 · 1,3× il tempo del trail (niente impatto)
+Stato: da importare
+
+Settimana: 2026-12-28
+Sessione: S18-lungo-skimo
+Blocco: Base
+Tipo: hiking
+Durata: 80 min
+FC target: < 140 bpm
+Note: LUNGO (versione scialpinismo) · ~1050m D+ · stesso tempo del trail · solo se c'è neve
+Stato: da importare
