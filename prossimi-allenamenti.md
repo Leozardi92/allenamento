@@ -842,7 +842,7 @@ Blocco: Base
 Tipo: forza
 Durata: 60 min
 Note: SCALA INFINITA · dislivello Z2 (al posto della corsa al buio) — 10 min riscaldamento lento + 45 min continui a FC 130-146 (sotto l'AeT 147), passo costante, zaino leggero o niente, senza appoggiarti ai corrimano + 5 min defaticamento · obiettivo ~500 m D+ · core breve dopo
-Stato: da importare
+Stato: ✅ importata (workout_id 1801030991, manuale il 21/12/2026)
 
 Settimana: 2027-01-11
 Sessione: S20-me
@@ -850,7 +850,7 @@ Blocco: Base
 Tipo: forza
 Durata: 55 min
 Note: ME Workout su SCALA INFINITA in palestra — 25 min continui con zaino 7 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · core breve dopo (plank laterale, dead bug, Pallof press)
-Stato: da importare
+Stato: ✅ importata (workout_id 1801030995, manuale il 21/12/2026)
 
 Settimana: 2027-01-11
 Sessione: S20-palestra-a
@@ -858,7 +858,7 @@ Blocco: Base
 Tipo: forza
 Durata: 85 min
 Note: Scheda A — gambe (~85 min): riscaldamento 10' (infinity stair 6' FC<125 senza zaino, mobilità, elastico) · Pendulum squat 3×6 · Stacco rumeno 3×6 · Affondi al multipower 3×6/gamba · Step-up 2×8/gamba (discesa 3") · Hip thrust 3×8 · Leg curl sdraiato 3×10 · Polpacci (calf in piedi + seduto, 3" su / 3" giù) · Abduttori e adduttori 2×12 · niente cedimento sulle gambe · la Scheda A non va il giorno prima del lungo
-Stato: da importare
+Stato: ✅ importata (workout_id 1801030999, manuale il 21/12/2026)
 
 Settimana: 2027-01-11
 Sessione: S20-palestra-b-corta
@@ -866,7 +866,7 @@ Blocco: Base
 Tipo: forza
 Durata: 50 min
 Note: Scheda B corta (~45-50 min): Trazioni 3×6-8 · Spinte in alto manubri 3×8 · Rematore 3×10 · Alzate laterali 3×10 · Curl 2×10 · Core 10' · palestra senza gambe
-Stato: da importare
+Stato: ✅ importata (workout_id 1801031002, manuale il 21/12/2026)
 
 Settimana: 2027-01-11
 Sessione: S20-hill-sprints
@@ -876,7 +876,7 @@ Riscaldamento: 15 min FC < 141 bpm
 Ripetute: 6x10sec recupero 3min
 Defaticamento: 10 min FC < 141 bpm
 Note: Hill Sprints — salita all'aperto di giorno OPPURE scala infinita a ritmo massimo (in alternativa tapis 12-15%): 6 ripetute da 10 sec, sforzo massimo; niente se senti la bandelletta
-Stato: da importare
+Stato: ✅ importata (workout_id 1801031005, manuale il 21/12/2026)
 
 Settimana: 2027-01-11
 Sessione: S20-easy-1
@@ -885,7 +885,7 @@ Tipo: corsa easy
 Distanza: 6 km
 FC target: < 141 bpm
 Note: Easy Z1 · tapis o all'aperto di giorno · 3×150m DH pick-up alla fine (solo all'aperto)
-Stato: da importare
+Stato: ✅ importata (workout_id 1801031007, manuale il 21/12/2026)
 
 Settimana: 2027-01-11
 Sessione: S20-easy-2
@@ -894,7 +894,7 @@ Tipo: corsa easy
 Distanza: 7 km
 FC target: < 141 bpm
 Note: Easy Z1 · tapis o all'aperto di giorno
-Stato: da importare
+Stato: ✅ importata (workout_id 1801031009, manuale il 21/12/2026)
 
 Settimana: 2027-01-11
 Sessione: S20-lungo-corsa
@@ -903,7 +903,7 @@ Tipo: long trail
 Distanza: 11 km
 FC target: < 141 bpm (Z1) · ultimi 20 min Z2
 Note: LUNGO (versione corsa) · ~450m D+ · FC<141 · cammina le salite · bastoncini + vest · di giorno · alternative equivalenti: bici o scialpinismo
-Stato: da importare
+Stato: ✅ importata (workout_id 1801031010, manuale il 21/12/2026)
 
 Settimana: 2027-01-11
 Sessione: S20-lungo-bici
@@ -912,7 +912,7 @@ Tipo: bici
 Durata: 125 min
 FC target: < 140 bpm
 Note: LUNGO (versione bici) · ~750m D+ · Z2 · 1,3× il tempo del trail (niente impatto)
-Stato: da importare
+Stato: ✅ importata (workout_id 1801031020, manuale il 21/12/2026)
 
 Settimana: 2027-01-11
 Sessione: S20-lungo-skimo
@@ -921,7 +921,7 @@ Tipo: hiking
 Durata: 95 min
 FC target: < 140 bpm
 Note: LUNGO (versione scialpinismo) · ~1300m D+ · stesso tempo del trail · solo se c'è neve
-Stato: da importare
+Stato: ✅ importata (workout_id 1801031025, manuale il 21/12/2026)
 
 ### BLOCCO: Base — Settimana 21 (18–24 gen 2027) · 18 km · Tipo: R
 > Scarico: metà Hill Sprints, palestra ridotta, niente ME · sessioni senza giorno
