@@ -717,7 +717,7 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 
 - Apr–Mag: 1x/sett leggera — mantenimento (Scheda A corta)
 
-- Giu: solo mobilità
+- Giu: 1x/sett — Scheda A corta + ME (deciso da Leonardo, 21/12/2026); scarico: A ridotta; taper: B corta
 
 
 
