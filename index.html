@@ -278,7 +278,7 @@
 <script>
 "use strict";
 
-var DATA = {"generated_at": "21/12/2026 19:10", "wellness": {"date": "2026-12-17", "rhr": 53, "bb": 73, "stress": 17, "tr": null, "hrv": 43, "sleep_h": 6.8, "sleep_score": 77}, "vo2max_entries": [{"date": "2025-11-23", "vo2max": 53.0, "vo2max_precise": 52.7}, {"date": "2025-11-26", "vo2max": 53.0, "vo2max_precise": 52.9}, {"date": "2025-11-28", "vo2max": 53.0, "vo2max_precise": 53.0}, {"date": "2025-11-30", "vo2max": 53.0, "vo2max_precise": 53.1}, {"date": "2025-12-23", "vo2max": 53.0, "vo2max_precise": 52.8}, {"date": "2025-12-25", "vo2max": 53.0, "vo2max_precise": 53.3}, {"date": "2025-12-30", "vo2max": 53.0, "vo2max_precise": 52.8}, {"date": "2026-01-03", "vo2max": 52.0, "vo2max_precise": 52.2}, {"date": "2026-01-06", "vo2max": 52.0, "vo2max_precise": 52.3}, {"date": "2026-01-09", "vo2max": 52.0, "vo2max_precise": 52.2}, {"date": "2026-01-10", "vo2max": 52.0, "vo2max_precise": 52.0}, {"date": "2026-01-13", "vo2max": 52.0, "vo2max_precise": 52.2}, {"date": "2026-01-15", "vo2max": 52.0, "vo2max_precise": 52.5}, {"date": "2026-01-18", "vo2max": 52.0, "vo2max_precise": 52.5}, {"date": "2026-01-20", "vo2max": 53.0, "vo2max_precise": 52.7}, {"date": "2026-01-25", "vo2max": 53.0, "vo2max_precise": 53.0}, {"date": "2026-01-27", "vo2max": 53.0, "vo2max_precise": 52.9}, {"date": "2026-02-02", "vo2max": 53.0, "vo2max_precise": 53.1}, {"date": "2026-02-03", "vo2max": 53.0, "vo2max_precise": 52.9}, {"date": "2026-02-05", "vo2max": 53.0, "vo2max_precise": 52.9}, {"date": "2026-02-10", "vo2max": 53.0, "vo2max_precise": 52.9}, {"date": "2026-02-14", "vo2max": 53.0, "vo2max_precise": 53.3}, {"date": "2026-02-16", "vo2max": 53.0, "vo2max_precise": 53.5}, {"date": "2026-02-22", "vo2max": 53.0, "vo2max_precise": 53.1}, {"date": "2026-02-23", "vo2max": 54.0, "vo2max_precise": 53.8}, {"date": "2026-02-26", "vo2max": 54.0, "vo2max_precise": 53.9}, {"date": "2026-03-01", "vo2max": 54.0, "vo2max_precise": 53.5}, {"date": "2026-03-10", "vo2max": 53.0, "vo2max_precise": 53.2}, {"date": "2026-03-21", "vo2max": 53.0, "vo2max_precise": 52.6}, {"date": "2026-03-24", "vo2max": 52.0, "vo2max_precise": 51.8}, {"date": "2026-03-27", "vo2max": 52.0, "vo2max_precise": 52.4}, {"date": "2026-03-28", "vo2max": 52.0, "vo2max_precise": 52.2}, {"date": "2026-04-18", "vo2max": 50.0, "vo2max_precise": 49.5}, {"date": "2026-04-25", "vo2max": 51.0, "vo2max_precise": 50.7}, {"date": "2026-04-30", "vo2max": 51.0, "vo2max_precise": 51.4}, {"date": "2026-05-01", "vo2max": 51.0, "vo2max_precise": 51.2}, {"date": "2026-05-16", "vo2max": 50.0, "vo2max_precise": 50.2}, {"date": "2026-05-19", "vo2max": 50.0, "vo2max_precise": 49.9}, {"date": "2026-06-02", "vo2max": 50.0, "vo2max_precise": 49.9}, {"date": "2026-06-04", "vo2max": 50.0, "vo2max_precise": 49.7}, {"date": "2026-06-07", "vo2max": 50.0, "vo2max_precise": 49.8}, {"date": "2026-06-09", "vo2max": 50.0, "vo2max_precise": 50.0}, {"date": "2026-06-14", "vo2max": 50.0, "vo2max_precise": 50.0}, {"date": "2026-06-17", "vo2max": 50.0, "vo2max_precise": 50.3}, {"date": "2026-06-23", "vo2max": 51.0, "vo2max_precise": 50.5}, {"date": "2026-07-02", "vo2max": 51.0, "vo2max_precise": 50.7}, {"date": "2026-07-09", "vo2max": 51.0, "vo2max_precise": 50.8}, {"date": "2026-07-15", "vo2max": 51.0, "vo2max_precise": 50.9}, {"date": "2026-07-19", "vo2max": 51.0, "vo2max_precise": 50.5}, {"date": "2026-08-23", "vo2max": 50.0, "vo2max_precise": 49.6}, {"date": "2026-08-29", "vo2max": 50.0, "vo2max_precise": 49.9}, {"date": "2026-09-01", "vo2max": 50.0, "vo2max_precise": 49.8}, {"date": "2026-09-04", "vo2max": 50.0, "vo2max_precise": 49.6}, {"date": "2026-09-08", "vo2max": 49.0, "vo2max_precise": 49.5}, {"date": "2026-09-11", "vo2max": 49.0, "vo2max_precise": 49.4}, {"date": "2026-09-15", "vo2max": 49.0, "vo2max_precise": 49.3}, {"date": "2026-09-17", "vo2max": 49.0, "vo2max_precise": 49.1}, {"date": "2026-09-19", "vo2max": 49.0, "vo2max_precise": 49.2}, {"date": "2026-09-22", "vo2max": 49.0, "vo2max_precise": 49.2}, {"date": "2026-09-24", "vo2max": 49.0, "vo2max_precise": 49.0}, {"date": "2026-09-26", "vo2max": 48.0, "vo2max_precise": 48.4}, {"date": "2026-09-29", "vo2max": 49.0, "vo2max_precise": 49.0}, {"date": "2026-10-01", "vo2max": 49.0, "vo2max_precise": 49.2}, {"date": "2026-10-06", "vo2max": 49.0, "vo2max_precise": 49.3}, {"date": "2026-10-10", "vo2max": 49.0, "vo2max_precise": 49.5}, {"date": "2026-10-13", "vo2max": 49.0, "vo2max_precise": 49.5}, {"date": "2026-10-19", "vo2max": 50.0, "vo2max_precise": 49.7}, {"date": "2026-10-23", "vo2max": 50.0, "vo2max_precise": 49.6}, {"date": "2026-10-27", "vo2max": 49.0, "vo2max_precise": 49.5}, {"date": "2026-10-29", "vo2max": 49.0, "vo2max_precise": 49.3}, {"date": "2026-11-01", "vo2max": 49.0, "vo2max_precise": 49.3}, {"date": "2026-11-05", "vo2max": 49.0, "vo2max_precise": 49.3}, {"date": "2026-11-07", "vo2max": 50.0, "vo2max_precise": 49.8}, {"date": "2026-11-15", "vo2max": 50.0, "vo2max_precise": 50.1}, {"date": "2026-12-08", "vo2max": 50.0, "vo2max_precise": 50.1}, {"date": "2026-12-10", "vo2max": 50.0, "vo2max_precise": 50.3}, {"date": "2026-12-15", "vo2max": 50.0, "vo2max_precise": 50.2}], "weekly_km": [{"label": "05/10", "planned": 33, "actual": 35.7, "is_current": false}, {"label": "12/10", "planned": 18, "actual": 9.3, "is_current": false}, {"label": "19/10", "planned": 36, "actual": 19.0, "is_current": false}, {"label": "26/10", "planned": 40, "actual": 43.5, "is_current": false}, {"label": "02/11", "planned": 22, "actual": 14.7, "is_current": false}, {"label": "09/11", "planned": 44, "actual": 0.0, "is_current": false}, {"label": "16/11", "planned": 48, "actual": 0.0, "is_current": false}, {"label": "23/11", "planned": 26, "actual": 0.0, "is_current": false}, {"label": "30/11", "planned": 52, "actual": 11.4, "is_current": false}, {"label": "07/12", "planned": 57, "actual": 4.0, "is_current": false}, {"label": "14/12", "planned": 62, "actual": 0.0, "is_current": false}, {"label": "21/12", "planned": 17, "actual": 0.0, "is_current": true}], "weekly_actual_km": [0.0, 0.0, 14.5, 37.9, 13.0, 35.7, 9.3, 19.0, 43.5, 14.7, 0.0, 0.0, 0.0, 11.4, 4.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "latest_activity": {"id": "21278158532", "name": "Corsa serale", "sport_type": "Run", "start_local": "2026-12-08T18:04:34", "summary": {"distance": 4009.8, "moving_time": 1456, "elapsed_time": 1467, "elevation_gain": 9.0, "avg_speed": 2.754, "max_speed": 3.74, "relative_effort": 24.0, "total_calories": 300.0, "avg_cadence": 83.5, "kudos_count": 4, "achievement_count": 1, "pr_count": 0}, "polyline": "yuftGeqxbAEI@UHYVq@TgATk@@WAIa@Sk@SmAQa@MOIEIK]EGS@UEe@LW@c@EYIk@[USa@w@_@cAAGBIVGBSDcABgHJuB?EGIWDe@X]XS^eBtByAvA}A~@oDpBa@Zm@t@i@T{@p@aB~@c@RYTQXu@zAa@bA}@fBiAlBq@`A}A~C_@f@WVy@f@EZ]p@GXMjBA`AFHf@LZRzAn@j@\\^^ZJPJPHDDNLTJn@Rl@f@VD\\NxAp@N@TPb@Lz@^PRZPn@TDH?PFj@UpAIPCTUj@I`@CLBTJFXDFHLBjAZzAn@VHd@XDFNDLy@FGBSBWL_ALa@HA^D`@LL@VJ\\XZHNNd@TDGJ{@H]AQGOm@_AAG?a@D_@Le@NgBR]J[RKDIVi@@OKm@IUE[Km@]gAKy@UaA[_AG]k@kB?EJKjAw@Ea@?{@Ba@AUBiAFeADCH?`@TbBxAJAX\\HDHORq@d@cADC`@Zb@HLXFFNBZ?vAPRE\\W~@PlBNEC_@Ba@Ea@IQI", "performance": {"average_heartrate": 140.4, "max_heartrate": 152.0, "average_cadence": 83.5, "calories": 300.0}, "hr_stream": {"time": [8, 25, 41, 56, 73, 89, 105, 122, 136, 151, 166, 181, 196, 211, 226, 241, 256, 272, 288, 303, 318, 334, 349, 364, 378, 393, 408, 423, 437, 451, 466, 480, 496, 511, 526, 542, 557, 573, 587, 602, 617, 631, 646, 661, 676, 691, 708, 723, 738, 754, 769, 783, 798, 814, 829, 844, 859, 873, 886, 900, 914, 928, 943, 957, 971, 987, 1001, 1014, 1027, 1042, 1057, 1072, 1087, 1100, 1113, 1127, 1141, 1157, 1170, 1184, 1198, 1212, 1227, 1240, 1254, 1268, 1283, 1297, 1311, 1326, 1340, 1355, 1369, 1383, 1396, 1410, 1424, 1436, 1452, 1467], "heart_rate": [111, 117, 118, 124, 127, 129, 130, 129, 131, 131, 134, 135, 135, 132, 130, 132, 133, 134, 135, 137, 137, 138, 139, 141, 140, 139, 138, 140, 140, 138, 139, 137, 140, 139, 137, 139, 141, 137, 135, 137, 139, 141, 142, 143, 143, 140, 138, 138, 138, 138, 139, 140, 140, 142, 142, 137, 140, 142, 143, 146, 148, 150, 148, 148, 148, 149, 147, 145, 147, 147, 145, 144, 144, 145, 144, 145, 146, 146, 147, 148, 147, 148, 147, 147, 144, 148, 147, 145, 145, 147, 146, 147, 148, 151, 151, 151, 150, 148, 149, 150]}}, "hr_zones_def": [{"min": 60, "max": 140}, {"min": 141, "max": 147}, {"min": 148, "max": 159}, {"min": 160, "max": 166}, {"min": 167, "max": 220}], "thresholds": {"aet": 147, "ant": 159, "fcmax": 166, "aet_pace": "6:50/km", "ant_pace": "5:17/km"}, "verdicts": {"restart": {"title": "RESTART (S1-S3 · 1-21 settembre 2026)", "outcome": "promosso", "headline": "✅ PROMOSSO → Base inizia S4 (22 settembre 2026)", "html": "<h4>Dati del blocco</h4><table class=\"vtable\"><thead><tr><th>Metrica</th><th>Valore</th><th>Target</th><th>Esito</th></tr></thead><tbody><tr><td>Settimane completate</td><td>3</td><td>3-4</td><td>✅</td></tr><tr><td>Volume totale</td><td>~42 km</td><td>40-50 km</td><td>✅</td></tr><tr><td>AeT misurata</td><td><strong>147 bpm</strong></td><td>da misurare</td><td>✅ completato</td></tr><tr><td>AnT misurata</td><td><strong>159 bpm</strong></td><td>da misurare</td><td>✅ completato</td></tr><tr><td>Gap AeT-AnT</td><td>12 bpm (7.5%)</td><td>&lt; 10% = no ADS</td><td>✅ NO ADS</td></tr><tr><td>ITB</td><td>nessun problema</td><td>nessun problema</td><td>✅</td></tr><tr><td>FC media easy run</td><td>132-142 bpm</td><td>&lt; AeT (147 bpm)</td><td>✅</td></tr><tr><td>FC media bici</td><td>131-133 bpm</td><td>&lt; 145 bpm</td><td>✅</td></tr></tbody></table><h4>Easy-day discipline</h4><p>Eccellente. Le 4 sessioni easy del Restart mostrano FC media ben sotto la AeT:</p><ul><li>29/08 Evening Run: 142 bpm (Z1)</li><li>08/09 Corsa serale: 135.7 bpm (Z1 profonda)</li><li>11/09 Test AeT: 139 bpm media (corretto per il test)</li><li>13/09 Morning Ride: 132.8 bpm (Z1)</li><li>15/09 Test AnT: 151 bpm media (corretto per il test)</li></ul><p>Nessuna sessione above Z1 fuori dai test. Disciplina aerobica solida.</p><h4>Test fisiologici</h4><p><strong>AeT = 147 bpm</strong> — era stimata 153 bpm. Trovata per via ventilatoria (respiro nasale): il respiro cambia a ~146-147 bpm. Coincide con la MAF (180-34=146). Questo è un dato positivo: l&#x27;AeT di un atleta aerobicamente sviluppato tende a coincidere con la MAF. Passo a AeT: ~6:50-7:00/km.</p><p><strong>AnT = 159 bpm</strong> — era stimata 161 bpm. Test 30 min all-out su terreno piano (Sommacampagna). FC media 30 min = 159 bpm. Passo a AnT: 5:17/km. La progressione FC durante il test era lineare (154→164 bpm) — buona gestione.</p><p><strong>Gap AeT-AnT = 12 bpm (7.5%):</strong> NO ADS confermato. Significa che la base aerobica è sufficientemente sviluppata per il piano polarizzato. Implicazione: Z1 per le easy (&lt; 141 bpm), Z2 max 15% del volume.</p><h4>Osservazioni chiave</h4><ul><li>L&#x27;AeT più bassa del previsto (147 vs 153 stima) è normale dopo una pausa estiva. Con 3-4 mesi di Base, l&#x27;AeT tornerà a salire — il progresso si misura dal passo a AeT: se a dicembre a 147 bpm corri a 6:20/km invece di 6:50/km, la Base sta funzionando.</li><li>L&#x27;AnT a 159 bpm su terreno piano è nella media bassa per 34 anni. Con il lavoro di qualità del Specifico (Z3-4), può arrivare a 163-165 bpm.</li><li>La bici mostra buona capacità aerobica: 25.6 km a 131 bpm media e 35.7 km a 132.8 bpm — il sistema cardiovascolare risponde bene.</li></ul><h4>Verdetto</h4><p><strong>✅ PROMOSSO → Base inizia S4 (22 settembre 2026)</strong></p><p>Il Restart ha fatto quello che doveva fare:</p><ul><li>Zone calibrate su dati reali</li><li>ADS escluso</li><li>ITB monitorato e ok</li><li>Disciplina Z1 rispettata sin dal primo giorno</li></ul><p><strong>Cosa monitorare nel Base:</strong></p><ul><li>Il passo a 147 bpm deve migliorare di 10-20 sec/km entro dicembre</li><li>RHR target: scendere sotto 46 bpm entro fine Base (ora: 48 bpm)</li><li>HRV: tendenza al rialzo nelle settimane di build</li><li>ITB: monitorare sulle discese dei long trail</li></ul>"}}, "latest_activity_zone_seconds": [713, 495, 248, 0, 0], "latest_activity_comment": "Corsa in prevalenza aerobica, con alcuni tratti più intensi (17% del tempo in Z3 o superiore). Effort relativo Strava: 24.0 (carico basso).", "threshold_tests": [{"date": "2026-08-28", "type": "AeT", "hr": 153, "pace_sec_per_km": 343, "note": "Stima storica (test lattato precedente) — non un test reale su questo piano"}, {"date": "2026-08-28", "type": "AnT", "hr": 161, "pace_sec_per_km": 305, "note": "Stima storica (test lattato precedente) — non un test reale su questo piano"}, {"date": "2026-09-11", "type": "AeT", "hr": 147, "pace_sec_per_km": 410, "note": "Test reale — respiro nasale (ventilatorio). Primo test vero su questo piano, sostituisce la stima storica."}, {"date": "2026-09-15", "type": "AnT", "hr": 159, "pace_sec_per_km": 317, "note": "Test reale — 30 min all-out a Sommacampagna. Sostituisce la stima storica (161 bpm)."}], "nutrition_tests": [], "nutrition_status": {"phase_name": "Base", "cho_target": "30-40g/ora", "cho_detail": "1 gel ogni 45 min sulle uscite oltre 90 min.", "next_sweat_test": {"week": 29, "when": "mar 2027", "desc": "Pre-caldo (tiepido ~18°C, 2h long trail)"}}, "zone_agg_all": {"zone_seconds": [68503, 17728, 8490, 1698, 40], "n_activities": 20, "z1z2_pct": 89, "low_aerobic_flag": false}, "zone_agg_block": {"zone_seconds": [56652, 14666, 6941, 466, 40], "n_activities": 15, "z1z2_pct": 91, "low_aerobic_flag": false}, "completed_sessions": ["10:2", "10:3", "14:7", "15:5", "3:1", "3:2", "4:0", "4:2", "4:5", "5:0", "5:2", "6:0", "6:4", "6:5", "7:0", "8:0", "8:2", "8:5", "9:0", "9:3", "9:5"], "soccorso": {"aggiornato": "2026-11-14", "documenti": {"curriculum": "in costruzione", "visita_agonistica": "da verificare", "iscrizione_cai": "da verificare"}, "voci": [{"data": "2025", "categoria": "corsa", "titolo": "Tzimbar Race", "luogo": "", "dettagli": "gara di trail running — dettagli da completare (data, distanza, dislivello)", "dislivello_m": null, "durata": "", "grado": "", "ruolo": "", "note": "", "fonte": "registro"}, {"data": "2023", "categoria": "corsa", "titolo": "Dolomiti Beer Trail", "luogo": "", "dettagli": "gara di trail running — dettagli da completare (data, distanza, dislivello)", "dislivello_m": null, "durata": "", "grado": "", "ruolo": "", "note": "", "fonte": "registro"}], "corsa": {"km_28": 4, "dplus_28": 9, "km_90": 163, "dplus_90": 4826, "n_90": 18, "lungo": {"km": 24.2, "dplus": 1615, "data": "2026-11-01"}}}, "next_workout": {"date": "2026-12-21#0", "day_label": "S17", "type": "gym", "label": "💪 Scheda A ridotta", "extra": "Scheda A ridotta (scarico): Pendulum squat 2×6 + Step-up 2×6/gamba, carichi −30%"}, "current_block": {"name": "Base", "start": "2026-09-21", "end": "2027-01-24", "planned_total": 719, "week_start": 4, "week_end": 21}, "block_daily_km": [{"date": "21/09", "cumulative_km": 0.0}, {"date": "22/09", "cumulative_km": 8.2}, {"date": "23/09", "cumulative_km": 8.2}, {"date": "24/09", "cumulative_km": 17.2}, {"date": "25/09", "cumulative_km": 17.2}, {"date": "26/09", "cumulative_km": 29.2}, {"date": "27/09", "cumulative_km": 37.9}, {"date": "28/09", "cumulative_km": 37.9}, {"date": "29/09", "cumulative_km": 43.9}, {"date": "30/09", "cumulative_km": 43.9}, {"date": "01/10", "cumulative_km": 50.9}, {"date": "02/10", "cumulative_km": 50.9}, {"date": "03/10", "cumulative_km": 50.9}, {"date": "04/10", "cumulative_km": 50.9}, {"date": "05/10", "cumulative_km": 50.9}, {"date": "06/10", "cumulative_km": 57.2}, {"date": "07/10", "cumulative_km": 57.2}, {"date": "08/10", "cumulative_km": 57.2}, {"date": "09/10", "cumulative_km": 57.2}, {"date": "10/10", "cumulative_km": 81.1}, {"date": "11/10", "cumulative_km": 86.6}, {"date": "12/10", "cumulative_km": 86.6}, {"date": "13/10", "cumulative_km": 95.9}, {"date": "14/10", "cumulative_km": 95.9}, {"date": "15/10", "cumulative_km": 95.9}, {"date": "16/10", "cumulative_km": 95.9}, {"date": "17/10", "cumulative_km": 95.9}, {"date": "18/10", "cumulative_km": 95.9}, {"date": "19/10", "cumulative_km": 99.9}, {"date": "20/10", "cumulative_km": 99.9}, {"date": "21/10", "cumulative_km": 99.9}, {"date": "22/10", "cumulative_km": 99.9}, {"date": "23/10", "cumulative_km": 106.4}, {"date": "24/10", "cumulative_km": 114.8}, {"date": "25/10", "cumulative_km": 114.8}, {"date": "26/10", "cumulative_km": 114.8}, {"date": "27/10", "cumulative_km": 126.1}, {"date": "28/10", "cumulative_km": 126.1}, {"date": "29/10", "cumulative_km": 134.2}, {"date": "30/10", "cumulative_km": 134.2}, {"date": "31/10", "cumulative_km": 134.2}, {"date": "01/11", "cumulative_km": 158.4}, {"date": "02/11", "cumulative_km": 158.4}, {"date": "03/11", "cumulative_km": 158.4}, {"date": "04/11", "cumulative_km": 158.4}, {"date": "05/11", "cumulative_km": 168.9}, {"date": "06/11", "cumulative_km": 168.9}, {"date": "07/11", "cumulative_km": 173.1}, {"date": "08/11", "cumulative_km": 173.1}, {"date": "09/11", "cumulative_km": 173.1}, {"date": "10/11", "cumulative_km": 173.1}, {"date": "11/11", "cumulative_km": 173.1}, {"date": "12/11", "cumulative_km": 173.1}, {"date": "13/11", "cumulative_km": 173.1}, {"date": "14/11", "cumulative_km": 173.1}, {"date": "15/11", "cumulative_km": 173.1}, {"date": "16/11", "cumulative_km": 173.1}, {"date": "17/11", "cumulative_km": 173.1}, {"date": "18/11", "cumulative_km": 173.1}, {"date": "19/11", "cumulative_km": 173.1}, {"date": "20/11", "cumulative_km": 173.1}, {"date": "21/11", "cumulative_km": 173.1}, {"date": "22/11", "cumulative_km": 173.1}, {"date": "23/11", "cumulative_km": 173.1}, {"date": "24/11", "cumulative_km": 173.1}, {"date": "25/11", "cumulative_km": 173.1}, {"date": "26/11", "cumulative_km": 173.1}, {"date": "27/11", "cumulative_km": 173.1}, {"date": "28/11", "cumulative_km": 173.1}, {"date": "29/11", "cumulative_km": 173.1}, {"date": "30/11", "cumulative_km": 173.1}, {"date": "01/12", "cumulative_km": 173.1}, {"date": "02/12", "cumulative_km": 173.1}, {"date": "03/12", "cumulative_km": 173.1}, {"date": "04/12", "cumulative_km": 173.1}, {"date": "05/12", "cumulative_km": 173.1}, {"date": "06/12", "cumulative_km": 184.5}, {"date": "07/12", "cumulative_km": 184.5}, {"date": "08/12", "cumulative_km": 188.5}, {"date": "09/12", "cumulative_km": 188.5}, {"date": "10/12", "cumulative_km": 188.5}, {"date": "11/12", "cumulative_km": 188.5}, {"date": "12/12", "cumulative_km": 188.5}, {"date": "13/12", "cumulative_km": 188.5}, {"date": "14/12", "cumulative_km": 188.5}, {"date": "15/12", "cumulative_km": 188.5}, {"date": "16/12", "cumulative_km": 188.5}, {"date": "17/12", "cumulative_km": 188.5}, {"date": "18/12", "cumulative_km": 188.5}, {"date": "19/12", "cumulative_km": 188.5}, {"date": "20/12", "cumulative_km": 188.5}, {"date": "21/12", "cumulative_km": 188.5}]};
+var DATA = {"generated_at": "21/12/2026 19:33", "wellness": {"date": "2026-12-17", "rhr": 53, "bb": 73, "stress": 17, "tr": null, "hrv": 43, "sleep_h": 6.8, "sleep_score": 77}, "vo2max_entries": [{"date": "2025-11-23", "vo2max": 53.0, "vo2max_precise": 52.7}, {"date": "2025-11-26", "vo2max": 53.0, "vo2max_precise": 52.9}, {"date": "2025-11-28", "vo2max": 53.0, "vo2max_precise": 53.0}, {"date": "2025-11-30", "vo2max": 53.0, "vo2max_precise": 53.1}, {"date": "2025-12-23", "vo2max": 53.0, "vo2max_precise": 52.8}, {"date": "2025-12-25", "vo2max": 53.0, "vo2max_precise": 53.3}, {"date": "2025-12-30", "vo2max": 53.0, "vo2max_precise": 52.8}, {"date": "2026-01-03", "vo2max": 52.0, "vo2max_precise": 52.2}, {"date": "2026-01-06", "vo2max": 52.0, "vo2max_precise": 52.3}, {"date": "2026-01-09", "vo2max": 52.0, "vo2max_precise": 52.2}, {"date": "2026-01-10", "vo2max": 52.0, "vo2max_precise": 52.0}, {"date": "2026-01-13", "vo2max": 52.0, "vo2max_precise": 52.2}, {"date": "2026-01-15", "vo2max": 52.0, "vo2max_precise": 52.5}, {"date": "2026-01-18", "vo2max": 52.0, "vo2max_precise": 52.5}, {"date": "2026-01-20", "vo2max": 53.0, "vo2max_precise": 52.7}, {"date": "2026-01-25", "vo2max": 53.0, "vo2max_precise": 53.0}, {"date": "2026-01-27", "vo2max": 53.0, "vo2max_precise": 52.9}, {"date": "2026-02-02", "vo2max": 53.0, "vo2max_precise": 53.1}, {"date": "2026-02-03", "vo2max": 53.0, "vo2max_precise": 52.9}, {"date": "2026-02-05", "vo2max": 53.0, "vo2max_precise": 52.9}, {"date": "2026-02-10", "vo2max": 53.0, "vo2max_precise": 52.9}, {"date": "2026-02-14", "vo2max": 53.0, "vo2max_precise": 53.3}, {"date": "2026-02-16", "vo2max": 53.0, "vo2max_precise": 53.5}, {"date": "2026-02-22", "vo2max": 53.0, "vo2max_precise": 53.1}, {"date": "2026-02-23", "vo2max": 54.0, "vo2max_precise": 53.8}, {"date": "2026-02-26", "vo2max": 54.0, "vo2max_precise": 53.9}, {"date": "2026-03-01", "vo2max": 54.0, "vo2max_precise": 53.5}, {"date": "2026-03-10", "vo2max": 53.0, "vo2max_precise": 53.2}, {"date": "2026-03-21", "vo2max": 53.0, "vo2max_precise": 52.6}, {"date": "2026-03-24", "vo2max": 52.0, "vo2max_precise": 51.8}, {"date": "2026-03-27", "vo2max": 52.0, "vo2max_precise": 52.4}, {"date": "2026-03-28", "vo2max": 52.0, "vo2max_precise": 52.2}, {"date": "2026-04-18", "vo2max": 50.0, "vo2max_precise": 49.5}, {"date": "2026-04-25", "vo2max": 51.0, "vo2max_precise": 50.7}, {"date": "2026-04-30", "vo2max": 51.0, "vo2max_precise": 51.4}, {"date": "2026-05-01", "vo2max": 51.0, "vo2max_precise": 51.2}, {"date": "2026-05-16", "vo2max": 50.0, "vo2max_precise": 50.2}, {"date": "2026-05-19", "vo2max": 50.0, "vo2max_precise": 49.9}, {"date": "2026-06-02", "vo2max": 50.0, "vo2max_precise": 49.9}, {"date": "2026-06-04", "vo2max": 50.0, "vo2max_precise": 49.7}, {"date": "2026-06-07", "vo2max": 50.0, "vo2max_precise": 49.8}, {"date": "2026-06-09", "vo2max": 50.0, "vo2max_precise": 50.0}, {"date": "2026-06-14", "vo2max": 50.0, "vo2max_precise": 50.0}, {"date": "2026-06-17", "vo2max": 50.0, "vo2max_precise": 50.3}, {"date": "2026-06-23", "vo2max": 51.0, "vo2max_precise": 50.5}, {"date": "2026-07-02", "vo2max": 51.0, "vo2max_precise": 50.7}, {"date": "2026-07-09", "vo2max": 51.0, "vo2max_precise": 50.8}, {"date": "2026-07-15", "vo2max": 51.0, "vo2max_precise": 50.9}, {"date": "2026-07-19", "vo2max": 51.0, "vo2max_precise": 50.5}, {"date": "2026-08-23", "vo2max": 50.0, "vo2max_precise": 49.6}, {"date": "2026-08-29", "vo2max": 50.0, "vo2max_precise": 49.9}, {"date": "2026-09-01", "vo2max": 50.0, "vo2max_precise": 49.8}, {"date": "2026-09-04", "vo2max": 50.0, "vo2max_precise": 49.6}, {"date": "2026-09-08", "vo2max": 49.0, "vo2max_precise": 49.5}, {"date": "2026-09-11", "vo2max": 49.0, "vo2max_precise": 49.4}, {"date": "2026-09-15", "vo2max": 49.0, "vo2max_precise": 49.3}, {"date": "2026-09-17", "vo2max": 49.0, "vo2max_precise": 49.1}, {"date": "2026-09-19", "vo2max": 49.0, "vo2max_precise": 49.2}, {"date": "2026-09-22", "vo2max": 49.0, "vo2max_precise": 49.2}, {"date": "2026-09-24", "vo2max": 49.0, "vo2max_precise": 49.0}, {"date": "2026-09-26", "vo2max": 48.0, "vo2max_precise": 48.4}, {"date": "2026-09-29", "vo2max": 49.0, "vo2max_precise": 49.0}, {"date": "2026-10-01", "vo2max": 49.0, "vo2max_precise": 49.2}, {"date": "2026-10-06", "vo2max": 49.0, "vo2max_precise": 49.3}, {"date": "2026-10-10", "vo2max": 49.0, "vo2max_precise": 49.5}, {"date": "2026-10-13", "vo2max": 49.0, "vo2max_precise": 49.5}, {"date": "2026-10-19", "vo2max": 50.0, "vo2max_precise": 49.7}, {"date": "2026-10-23", "vo2max": 50.0, "vo2max_precise": 49.6}, {"date": "2026-10-27", "vo2max": 49.0, "vo2max_precise": 49.5}, {"date": "2026-10-29", "vo2max": 49.0, "vo2max_precise": 49.3}, {"date": "2026-11-01", "vo2max": 49.0, "vo2max_precise": 49.3}, {"date": "2026-11-05", "vo2max": 49.0, "vo2max_precise": 49.3}, {"date": "2026-11-07", "vo2max": 50.0, "vo2max_precise": 49.8}, {"date": "2026-11-15", "vo2max": 50.0, "vo2max_precise": 50.1}, {"date": "2026-12-08", "vo2max": 50.0, "vo2max_precise": 50.1}, {"date": "2026-12-10", "vo2max": 50.0, "vo2max_precise": 50.3}, {"date": "2026-12-15", "vo2max": 50.0, "vo2max_precise": 50.2}], "weekly_km": [{"label": "05/10", "planned": 33, "actual": 35.7, "is_current": false}, {"label": "12/10", "planned": 18, "actual": 9.3, "is_current": false}, {"label": "19/10", "planned": 36, "actual": 19.0, "is_current": false}, {"label": "26/10", "planned": 40, "actual": 43.5, "is_current": false}, {"label": "02/11", "planned": 22, "actual": 14.7, "is_current": false}, {"label": "09/11", "planned": 44, "actual": 0.0, "is_current": false}, {"label": "16/11", "planned": 48, "actual": 0.0, "is_current": false}, {"label": "23/11", "planned": 26, "actual": 0.0, "is_current": false}, {"label": "30/11", "planned": 52, "actual": 11.4, "is_current": false}, {"label": "07/12", "planned": 57, "actual": 4.0, "is_current": false}, {"label": "14/12", "planned": 62, "actual": 0.0, "is_current": false}, {"label": "21/12", "planned": 17, "actual": 0.0, "is_current": true}], "weekly_actual_km": [0.0, 0.0, 14.5, 37.9, 13.0, 35.7, 9.3, 19.0, 43.5, 14.7, 0.0, 0.0, 0.0, 11.4, 4.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "latest_activity": {"id": "21278158532", "name": "Corsa serale", "sport_type": "Run", "start_local": "2026-12-08T18:04:34", "summary": {"distance": 4009.8, "moving_time": 1456, "elapsed_time": 1467, "elevation_gain": 9.0, "avg_speed": 2.754, "max_speed": 3.74, "relative_effort": 24.0, "total_calories": 300.0, "avg_cadence": 83.5, "kudos_count": 4, "achievement_count": 1, "pr_count": 0}, "polyline": "yuftGeqxbAEI@UHYVq@TgATk@@WAIa@Sk@SmAQa@MOIEIK]EGS@UEe@LW@c@EYIk@[USa@w@_@cAAGBIVGBSDcABgHJuB?EGIWDe@X]XS^eBtByAvA}A~@oDpBa@Zm@t@i@T{@p@aB~@c@RYTQXu@zAa@bA}@fBiAlBq@`A}A~C_@f@WVy@f@EZ]p@GXMjBA`AFHf@LZRzAn@j@\\^^ZJPJPHDDNLTJn@Rl@f@VD\\NxAp@N@TPb@Lz@^PRZPn@TDH?PFj@UpAIPCTUj@I`@CLBTJFXDFHLBjAZzAn@VHd@XDFNDLy@FGBSBWL_ALa@HA^D`@LL@VJ\\XZHNNd@TDGJ{@H]AQGOm@_AAG?a@D_@Le@NgBR]J[RKDIVi@@OKm@IUE[Km@]gAKy@UaA[_AG]k@kB?EJKjAw@Ea@?{@Ba@AUBiAFeADCH?`@TbBxAJAX\\HDHORq@d@cADC`@Zb@HLXFFNBZ?vAPRE\\W~@PlBNEC_@Ba@Ea@IQI", "performance": {"average_heartrate": 140.4, "max_heartrate": 152.0, "average_cadence": 83.5, "calories": 300.0}, "hr_stream": {"time": [8, 25, 41, 56, 73, 89, 105, 122, 136, 151, 166, 181, 196, 211, 226, 241, 256, 272, 288, 303, 318, 334, 349, 364, 378, 393, 408, 423, 437, 451, 466, 480, 496, 511, 526, 542, 557, 573, 587, 602, 617, 631, 646, 661, 676, 691, 708, 723, 738, 754, 769, 783, 798, 814, 829, 844, 859, 873, 886, 900, 914, 928, 943, 957, 971, 987, 1001, 1014, 1027, 1042, 1057, 1072, 1087, 1100, 1113, 1127, 1141, 1157, 1170, 1184, 1198, 1212, 1227, 1240, 1254, 1268, 1283, 1297, 1311, 1326, 1340, 1355, 1369, 1383, 1396, 1410, 1424, 1436, 1452, 1467], "heart_rate": [111, 117, 118, 124, 127, 129, 130, 129, 131, 131, 134, 135, 135, 132, 130, 132, 133, 134, 135, 137, 137, 138, 139, 141, 140, 139, 138, 140, 140, 138, 139, 137, 140, 139, 137, 139, 141, 137, 135, 137, 139, 141, 142, 143, 143, 140, 138, 138, 138, 138, 139, 140, 140, 142, 142, 137, 140, 142, 143, 146, 148, 150, 148, 148, 148, 149, 147, 145, 147, 147, 145, 144, 144, 145, 144, 145, 146, 146, 147, 148, 147, 148, 147, 147, 144, 148, 147, 145, 145, 147, 146, 147, 148, 151, 151, 151, 150, 148, 149, 150]}}, "hr_zones_def": [{"min": 60, "max": 140}, {"min": 141, "max": 147}, {"min": 148, "max": 159}, {"min": 160, "max": 166}, {"min": 167, "max": 220}], "thresholds": {"aet": 147, "ant": 159, "fcmax": 166, "aet_pace": "6:50/km", "ant_pace": "5:17/km"}, "verdicts": {"restart": {"title": "RESTART (S1-S3 · 1-21 settembre 2026)", "outcome": "promosso", "headline": "✅ PROMOSSO → Base inizia S4 (22 settembre 2026)", "html": "<h4>Dati del blocco</h4><table class=\"vtable\"><thead><tr><th>Metrica</th><th>Valore</th><th>Target</th><th>Esito</th></tr></thead><tbody><tr><td>Settimane completate</td><td>3</td><td>3-4</td><td>✅</td></tr><tr><td>Volume totale</td><td>~42 km</td><td>40-50 km</td><td>✅</td></tr><tr><td>AeT misurata</td><td><strong>147 bpm</strong></td><td>da misurare</td><td>✅ completato</td></tr><tr><td>AnT misurata</td><td><strong>159 bpm</strong></td><td>da misurare</td><td>✅ completato</td></tr><tr><td>Gap AeT-AnT</td><td>12 bpm (7.5%)</td><td>&lt; 10% = no ADS</td><td>✅ NO ADS</td></tr><tr><td>ITB</td><td>nessun problema</td><td>nessun problema</td><td>✅</td></tr><tr><td>FC media easy run</td><td>132-142 bpm</td><td>&lt; AeT (147 bpm)</td><td>✅</td></tr><tr><td>FC media bici</td><td>131-133 bpm</td><td>&lt; 145 bpm</td><td>✅</td></tr></tbody></table><h4>Easy-day discipline</h4><p>Eccellente. Le 4 sessioni easy del Restart mostrano FC media ben sotto la AeT:</p><ul><li>29/08 Evening Run: 142 bpm (Z1)</li><li>08/09 Corsa serale: 135.7 bpm (Z1 profonda)</li><li>11/09 Test AeT: 139 bpm media (corretto per il test)</li><li>13/09 Morning Ride: 132.8 bpm (Z1)</li><li>15/09 Test AnT: 151 bpm media (corretto per il test)</li></ul><p>Nessuna sessione above Z1 fuori dai test. Disciplina aerobica solida.</p><h4>Test fisiologici</h4><p><strong>AeT = 147 bpm</strong> — era stimata 153 bpm. Trovata per via ventilatoria (respiro nasale): il respiro cambia a ~146-147 bpm. Coincide con la MAF (180-34=146). Questo è un dato positivo: l&#x27;AeT di un atleta aerobicamente sviluppato tende a coincidere con la MAF. Passo a AeT: ~6:50-7:00/km.</p><p><strong>AnT = 159 bpm</strong> — era stimata 161 bpm. Test 30 min all-out su terreno piano (Sommacampagna). FC media 30 min = 159 bpm. Passo a AnT: 5:17/km. La progressione FC durante il test era lineare (154→164 bpm) — buona gestione.</p><p><strong>Gap AeT-AnT = 12 bpm (7.5%):</strong> NO ADS confermato. Significa che la base aerobica è sufficientemente sviluppata per il piano polarizzato. Implicazione: Z1 per le easy (&lt; 141 bpm), Z2 max 15% del volume.</p><h4>Osservazioni chiave</h4><ul><li>L&#x27;AeT più bassa del previsto (147 vs 153 stima) è normale dopo una pausa estiva. Con 3-4 mesi di Base, l&#x27;AeT tornerà a salire — il progresso si misura dal passo a AeT: se a dicembre a 147 bpm corri a 6:20/km invece di 6:50/km, la Base sta funzionando.</li><li>L&#x27;AnT a 159 bpm su terreno piano è nella media bassa per 34 anni. Con il lavoro di qualità del Specifico (Z3-4), può arrivare a 163-165 bpm.</li><li>La bici mostra buona capacità aerobica: 25.6 km a 131 bpm media e 35.7 km a 132.8 bpm — il sistema cardiovascolare risponde bene.</li></ul><h4>Verdetto</h4><p><strong>✅ PROMOSSO → Base inizia S4 (22 settembre 2026)</strong></p><p>Il Restart ha fatto quello che doveva fare:</p><ul><li>Zone calibrate su dati reali</li><li>ADS escluso</li><li>ITB monitorato e ok</li><li>Disciplina Z1 rispettata sin dal primo giorno</li></ul><p><strong>Cosa monitorare nel Base:</strong></p><ul><li>Il passo a 147 bpm deve migliorare di 10-20 sec/km entro dicembre</li><li>RHR target: scendere sotto 46 bpm entro fine Base (ora: 48 bpm)</li><li>HRV: tendenza al rialzo nelle settimane di build</li><li>ITB: monitorare sulle discese dei long trail</li></ul>"}}, "latest_activity_zone_seconds": [713, 495, 248, 0, 0], "latest_activity_comment": "Corsa in prevalenza aerobica, con alcuni tratti più intensi (17% del tempo in Z3 o superiore). Effort relativo Strava: 24.0 (carico basso).", "threshold_tests": [{"date": "2026-08-28", "type": "AeT", "hr": 153, "pace_sec_per_km": 343, "note": "Stima storica (test lattato precedente) — non un test reale su questo piano"}, {"date": "2026-08-28", "type": "AnT", "hr": 161, "pace_sec_per_km": 305, "note": "Stima storica (test lattato precedente) — non un test reale su questo piano"}, {"date": "2026-09-11", "type": "AeT", "hr": 147, "pace_sec_per_km": 410, "note": "Test reale — respiro nasale (ventilatorio). Primo test vero su questo piano, sostituisce la stima storica."}, {"date": "2026-09-15", "type": "AnT", "hr": 159, "pace_sec_per_km": 317, "note": "Test reale — 30 min all-out a Sommacampagna. Sostituisce la stima storica (161 bpm)."}], "nutrition_tests": [], "nutrition_status": {"phase_name": "Base", "cho_target": "30-40g/ora", "cho_detail": "1 gel ogni 45 min sulle uscite oltre 90 min.", "next_sweat_test": {"week": 29, "when": "mar 2027", "desc": "Pre-caldo (tiepido ~18°C, 2h long trail)"}}, "zone_agg_all": {"zone_seconds": [68503, 17728, 8490, 1698, 40], "n_activities": 20, "z1z2_pct": 89, "low_aerobic_flag": false}, "zone_agg_block": {"zone_seconds": [56652, 14666, 6941, 466, 40], "n_activities": 15, "z1z2_pct": 91, "low_aerobic_flag": false}, "completed_sessions": ["10:2", "10:3", "14:7", "15:5", "3:1", "3:2", "4:0", "4:2", "4:5", "5:0", "5:2", "6:0", "6:4", "6:5", "7:0", "8:0", "8:2", "8:5", "9:0", "9:3", "9:5"], "soccorso": {"aggiornato": "2026-11-14", "documenti": {"curriculum": "in costruzione", "visita_agonistica": "da verificare", "iscrizione_cai": "da verificare"}, "voci": [{"data": "2025", "categoria": "corsa", "titolo": "Tzimbar Race", "luogo": "", "dettagli": "gara di trail running — dettagli da completare (data, distanza, dislivello)", "dislivello_m": null, "durata": "", "grado": "", "ruolo": "", "note": "", "fonte": "registro"}, {"data": "2023", "categoria": "corsa", "titolo": "Dolomiti Beer Trail", "luogo": "", "dettagli": "gara di trail running — dettagli da completare (data, distanza, dislivello)", "dislivello_m": null, "durata": "", "grado": "", "ruolo": "", "note": "", "fonte": "registro"}], "corsa": {"km_28": 4, "dplus_28": 9, "km_90": 163, "dplus_90": 4826, "n_90": 18, "lungo": {"km": 24.2, "dplus": 1615, "data": "2026-11-01"}}}, "next_workout": {"date": "2026-12-21#0", "day_label": "S17", "type": "gym", "label": "💪 Scheda A ridotta", "extra": "Scheda A ridotta (scarico): Pendulum squat 2×6 + Step-up 2×6/gamba, carichi −30%"}, "current_block": {"name": "Base", "start": "2026-09-21", "end": "2027-01-24", "planned_total": 606, "week_start": 4, "week_end": 21}, "block_daily_km": [{"date": "21/09", "cumulative_km": 0.0}, {"date": "22/09", "cumulative_km": 8.2}, {"date": "23/09", "cumulative_km": 8.2}, {"date": "24/09", "cumulative_km": 17.2}, {"date": "25/09", "cumulative_km": 17.2}, {"date": "26/09", "cumulative_km": 29.2}, {"date": "27/09", "cumulative_km": 37.9}, {"date": "28/09", "cumulative_km": 37.9}, {"date": "29/09", "cumulative_km": 43.9}, {"date": "30/09", "cumulative_km": 43.9}, {"date": "01/10", "cumulative_km": 50.9}, {"date": "02/10", "cumulative_km": 50.9}, {"date": "03/10", "cumulative_km": 50.9}, {"date": "04/10", "cumulative_km": 50.9}, {"date": "05/10", "cumulative_km": 50.9}, {"date": "06/10", "cumulative_km": 57.2}, {"date": "07/10", "cumulative_km": 57.2}, {"date": "08/10", "cumulative_km": 57.2}, {"date": "09/10", "cumulative_km": 57.2}, {"date": "10/10", "cumulative_km": 81.1}, {"date": "11/10", "cumulative_km": 86.6}, {"date": "12/10", "cumulative_km": 86.6}, {"date": "13/10", "cumulative_km": 95.9}, {"date": "14/10", "cumulative_km": 95.9}, {"date": "15/10", "cumulative_km": 95.9}, {"date": "16/10", "cumulative_km": 95.9}, {"date": "17/10", "cumulative_km": 95.9}, {"date": "18/10", "cumulative_km": 95.9}, {"date": "19/10", "cumulative_km": 99.9}, {"date": "20/10", "cumulative_km": 99.9}, {"date": "21/10", "cumulative_km": 99.9}, {"date": "22/10", "cumulative_km": 99.9}, {"date": "23/10", "cumulative_km": 106.4}, {"date": "24/10", "cumulative_km": 114.8}, {"date": "25/10", "cumulative_km": 114.8}, {"date": "26/10", "cumulative_km": 114.8}, {"date": "27/10", "cumulative_km": 126.1}, {"date": "28/10", "cumulative_km": 126.1}, {"date": "29/10", "cumulative_km": 134.2}, {"date": "30/10", "cumulative_km": 134.2}, {"date": "31/10", "cumulative_km": 134.2}, {"date": "01/11", "cumulative_km": 158.4}, {"date": "02/11", "cumulative_km": 158.4}, {"date": "03/11", "cumulative_km": 158.4}, {"date": "04/11", "cumulative_km": 158.4}, {"date": "05/11", "cumulative_km": 168.9}, {"date": "06/11", "cumulative_km": 168.9}, {"date": "07/11", "cumulative_km": 173.1}, {"date": "08/11", "cumulative_km": 173.1}, {"date": "09/11", "cumulative_km": 173.1}, {"date": "10/11", "cumulative_km": 173.1}, {"date": "11/11", "cumulative_km": 173.1}, {"date": "12/11", "cumulative_km": 173.1}, {"date": "13/11", "cumulative_km": 173.1}, {"date": "14/11", "cumulative_km": 173.1}, {"date": "15/11", "cumulative_km": 173.1}, {"date": "16/11", "cumulative_km": 173.1}, {"date": "17/11", "cumulative_km": 173.1}, {"date": "18/11", "cumulative_km": 173.1}, {"date": "19/11", "cumulative_km": 173.1}, {"date": "20/11", "cumulative_km": 173.1}, {"date": "21/11", "cumulative_km": 173.1}, {"date": "22/11", "cumulative_km": 173.1}, {"date": "23/11", "cumulative_km": 173.1}, {"date": "24/11", "cumulative_km": 173.1}, {"date": "25/11", "cumulative_km": 173.1}, {"date": "26/11", "cumulative_km": 173.1}, {"date": "27/11", "cumulative_km": 173.1}, {"date": "28/11", "cumulative_km": 173.1}, {"date": "29/11", "cumulative_km": 173.1}, {"date": "30/11", "cumulative_km": 173.1}, {"date": "01/12", "cumulative_km": 173.1}, {"date": "02/12", "cumulative_km": 173.1}, {"date": "03/12", "cumulative_km": 173.1}, {"date": "04/12", "cumulative_km": 173.1}, {"date": "05/12", "cumulative_km": 173.1}, {"date": "06/12", "cumulative_km": 184.5}, {"date": "07/12", "cumulative_km": 184.5}, {"date": "08/12", "cumulative_km": 188.5}, {"date": "09/12", "cumulative_km": 188.5}, {"date": "10/12", "cumulative_km": 188.5}, {"date": "11/12", "cumulative_km": 188.5}, {"date": "12/12", "cumulative_km": 188.5}, {"date": "13/12", "cumulative_km": 188.5}, {"date": "14/12", "cumulative_km": 188.5}, {"date": "15/12", "cumulative_km": 188.5}, {"date": "16/12", "cumulative_km": 188.5}, {"date": "17/12", "cumulative_km": 188.5}, {"date": "18/12", "cumulative_km": 188.5}, {"date": "19/12", "cumulative_km": 188.5}, {"date": "20/12", "cumulative_km": 188.5}, {"date": "21/12", "cumulative_km": 188.5}]};
 
 var C = { p1:"#4ade80", p2:"#60a5fa", p3:"#f97316", p4:"#a78bfa", p5:"#f43f5e", p6:"#fbbf24", muted:"#6b6560" };
 var ZONE_COLORS = ["#6b7280", "#60a5fa", "#4ade80", "#f97316", "#f43f5e"];
@@ -752,9 +752,9 @@ var GBc = "Scheda B corta (~45-50 min): Trazioni 3×6-8 · Spinte in alto 3×8 �
 // A/B/C sono integrate nei blocchi, la gara A chiude il blocco TAPER.
 var PHASES = [
   {id:1,name:"Restart",col:"#4ade80",meta:"Sett. 1–3 · Set 2026 · Transizione, test soglie ✅"},
-  {id:2,name:"Base",col:"#60a5fa",meta:"Sett. 4–21 · Set 2026–Gen 2027 · Volume + hill sprints + ME + forza · C-race Trail dello Shamano 45K (S12) · Test AeT #2 ✅ (S7) e #3 (S16)"},
-  {id:3,name:"Specifico",col:"#a78bfa",meta:"Sett. 22–43 · Gen–Giu 2027 · Back-to-back + Z3-4 · DBT 24K (S31) · B-race Malcesine 52K (S35) · Picco 2 (S43)"},
-  {id:4,name:"Taper",col:"#fbbf24",meta:"Sett. 44–46 · Giu–Lug 2027 · Taper 1-2 → 🏆 A-race Eiger E51 51K (S46, fine blocco)"},
+  {id:2,name:"Base",col:"#60a5fa",meta:"Sett. 4–21 · Set 2026–Gen 2027 · Volume + hill sprints + ME + forza · C-race Trail dello Shamano 45K (S12) · Test AeT #2 ✅ (S7) · #3 rimandato a S24"},
+  {id:3,name:"Specifico",col:"#a78bfa",meta:"Sett. 22–43 · Feb–Giu 2027 · Back-to-back + Z3-4 · DBT 24K (S30, 27/03) · B-race Malcesine 52K (S35)"},
+  {id:4,name:"Taper",col:"#fbbf24",meta:"Sett. 44–46 · Giu–Lug 2027 · Taper 1-2 → 🏆 gara A ~50K (S46 provvisoria, da scegliere)"},
   {id:5,name:"Rebuild",col:"#22d3ee",meta:"Sett. 47–52 · Lug–Ago 2027 · Recupero + ricostruzione · Maratona Alpina GES Schio (S52, ultima settimana del piano)"},
 ];
 
@@ -805,7 +805,7 @@ var W = [
   {w:7,p:2,d:"12–18 ott",note:"⚡ Scarico di fatto (Tipo R) — settimana saltata per mancanza di tempo. Trail del Cinghiale rinunciato: il piano prosegue da S8 senza recuperare i km persi. Test AeT #2 eseguito martedì 13/10.",sessions:[
     {t:"test",l:"🔬 Test AeT #2 ✅",x:"Eseguito martedì 13/10 al posto degli Hill Sprints · 9.3 km · FC media 139 bpm · passo medio 6:11/km (a settembre 6:56/km a pari FC, sullo stesso tratto ciclabile 6:48 → 6:11-6:16) · AeT 147 bpm invariata, zone invariate"},
   ]},
-  {w:8,p:2,d:"19–25 ott",note:"▶️ Ripresa — 1ª settimana di carico (36 km) dopo lo scarico di fatto di S7. Nessuna gara fino a S31: la progressione del Base prosegue.",sessions:[
+  {w:8,p:2,d:"19–25 ott",note:"▶️ Ripresa — 1ª settimana di carico (36 km) dopo lo scarico di fatto di S7. Nessuna gara fino a S30: la progressione del Base prosegue.",sessions:[
     {t:"run",l:"Hill Sprints S3 · 8 km tot",x:"7×10 sec MAX · 2-3 min recupero · è il passo saltato in S7 · FC<141 fuori dagli sprint"},
     {t:"gym",l:"💪 Giorno 1",x:G1+" + Core #1 · Giorno 1 saltato in S7"},
     {t:"run",l:"7 km easy",x:"FC < 141 bpm · 3×150m DH pick-up alla fine"},
@@ -834,7 +834,7 @@ var W = [
     {t:"run",l:"6 km easy",x:"FC < 141 bpm · 3×150m DH pick-up alla fine"},
     {t:"trail",l:"Trail 24 km",x:"~1000m D+ · bastoncini + vest · CHO 40-50g/ora (1 gel ogni 40 min + barretta: prova per lo Shamano) · ultimi 20 min Z2 · se puoi su sentiero tecnico",alt:[{i:"🚴",l:"Bici 4h35",x:"~1600m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 3h30",x:"~2800m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
-  {w:12,p:2,d:"16–22 nov",note:"🏁 Trail dello Shamano 45K — domenica 22/11. Per la distanza (88% dell'Eiger) è trattata come una B-race leggera: questa settimana niente Hill Sprints né ME, palestra Giorno 2 (solo upper), solo easy nei 3 giorni prima. Dopo la gara: S13 di scarico. 1800m D+ su sentiero tecnico: tempo stimato 7-8 h.",sp:"🏁 Trail dello Shamano 45K",sessions:[
+  {w:12,p:2,d:"16–22 nov",note:"🏁 Trail dello Shamano 45K — domenica 22/11. Per la distanza (88% di una 51K) è trattata come una B-race leggera: questa settimana niente Hill Sprints né ME, palestra Giorno 2 (solo upper), solo easy nei 3 giorni prima. Dopo la gara: S13 di scarico. 1800m D+ su sentiero tecnico: tempo stimato 7-8 h.",sp:"🏁 Trail dello Shamano 45K",sessions:[
     {t:"gym",l:"💪 Giorno 2 (pre-gara)",x:G2+" + Core #1 · niente gambe pesanti: è la palestra pre-gara"},
     {t:"run",l:"3 km easy",x:"FC < 141 bpm · scioltezza pre-gara, nei giorni prima della gara"},
     {t:"race",l:"🏁 TRAIL DELLO SHAMANO 45K",x:"45 km · 1800m D+ · sentiero tecnico · domenica 22/11 · FC < 147 (AeT) per tutta la gara, cammina le salite · CHO 40-50g/ora (1 gel ogni 40 min + barretta) + sale 300-500 mg/ora · pesa prima/dopo · bastoncini + cerata · discese controllate (tecnico) · fermati se compare dolore alla bandelletta (ITB)",date:"2026-11-22"},
@@ -865,9 +865,9 @@ var W = [
     {t:"hike",l:"Hiking 75 min",x:"Recovery · FC<130 · 3×150m DH pick-up alla fine"},
     {t:"trail",l:"Trail 28 km",x:"~1200m D+ · bastoncini + vest · CHO ogni 40 min (40g/ora) · ultimi 20 min Z2",alt:[{i:"🚴",l:"Bici 5h25",x:"~1900m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 4h10",x:"~3300m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
-  {w:16,p:2,d:"14–20 dic",note:"🔬 Test AeT #3 questa settimana — confronta progressione del passo, settimana piena.",sessions:[
+  {w:16,p:2,d:"14–20 dic",note:"⏭️ Test AeT #3 non fatto (nessuna corsa nelle ultime settimane): rimandato a S24.",sessions:[
     {t:"run",l:"Hill Sprints #8 · 8 km tot",x:"10×18 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"},
-    {t:"test",l:"🔬 Test AeT #3",x:"85 min: 15 riscald. + 60 min FC 135-148 bpm + 10 cool · confronta progressione del passo vs settembre/ottobre"},
+    {t:"test",l:"⏭️ Test AeT #3 (rimandato a S24)",x:"85 min: 15 riscald. + 60 min FC 135-148 bpm + 10 cool · confronta progressione del passo vs settembre/ottobre"},
     {t:"gym",l:"🪜 ME Workout #8 · Scala infinita · 55 min",x:"In palestra · 10 min riscaldamento lento + 25 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · Core #2 dopo"},
     {t:"gym",l:"💪 Giorno 2",x:G2+" + Core #1"},
     {t:"gym",l:"💪 Giorno 1",x:G1+" — 2ª sessione settimanale + Core #1"},
@@ -875,7 +875,7 @@ var W = [
     {t:"hike",l:"Hiking 75 min",x:"Recovery · FC<130 · 3×150m DH pick-up alla fine"},
     {t:"trail",l:"Trail 30 km",x:"~1400m D+ · bastoncini + vest · CHO ogni 40 min (40g/ora) · ultimi 20 min Z2",alt:[{i:"🚴",l:"Bici 5h30",x:"~1900m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min · tetto 5h30: oltre non è più equivalente"},{i:"⛷️",l:"Scialpinismo 4h35",x:"~3650m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
-  {w:17,p:2,d:"21–27 dic",note:"⚡ Ripartenza dopo ~6 settimane senza correre (dal 9/11 solo ~4 km): corsa facile e breve, niente Hill Sprints né ME, DH pick-up sospesi. Provvisoria: il piano d'inverno (S19-S30) va rivisto con i volumi reali.",sessions:[
+  {w:17,p:2,d:"21–27 dic",note:"⚡ Ripartenza dopo ~6 settimane senza correre (dal 9/11 solo ~4 km): corsa facile e breve, niente Hill Sprints né ME, DH pick-up sospesi. Il piano d'inverno (S19-S36) è stato ricalcolato su questi volumi reali (21/12/2026).",sessions:[
     {t:"gym",l:"💪 Scheda A ridotta",x:GAr},
     {t:"run",l:"5 km easy",x:"FC < 135 bpm · passo molto facile, alterna corsa e cammino se serve · niente DH pick-up"},
     {t:"run",l:"4 km easy",x:"FC < 135 bpm · passo molto facile"},
@@ -891,227 +891,227 @@ var W = [
     {t:"hike",l:"Hiking 60 min",x:"Recovery · FC<130"},
     {t:"trail",l:"Trail 9 km",x:"~350m D+ · FC<141 · cammina le salite · corsa continua max 8 km (ITB)",alt:[{i:"🚴",l:"Bici 1h40",x:"~600m D+ · Z2 FC<141 · 1,3× il tempo del trail (niente impatto)"},{i:"⛷️",l:"Scialpinismo 1h20",x:"~1050m D+ · stesso tempo del trail · solo se c'è neve"}]},
   ]},
-  {w:19,p:2,d:"4–10 gen",note:"Valuta TrainingPeaks — AeT/AnT misurati + volume costante.",sessions:[
-    {t:"run",l:"Hill Sprints #10 · 8 km tot",x:"10×18 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"},
-    {t:"gym",l:"🪜 ME Workout #10 · Scala infinita · 60 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · Core #2 dopo"},
+  {w:19,p:2,d:"4–10 gen",note:"3ª settimana di ripartenza. Al buio la salita la fai in palestra: scala infinita 2 volte (dislivello Z2 + ME). Il lungo si fa nel weekend, di giorno.",sessions:[
+    {t:"gym",l:"🪜 Scala infinita · dislivello Z2 · 55 min",x:"In palestra · 10 min riscaldamento lento + 40 min continui a FC 130-146 (sotto l'AeT 147), passo costante, zaino leggero o niente, senza appoggiarti ai corrimano + 5 min defaticamento · obiettivo ~450 m D+ (1 piano della macchina ≈ 3 m): è il dislivello che non fai all'aperto"},
+    {t:"gym",l:"🪜 ME Workout #9 · Scala infinita · 55 min",x:"In palestra · 10 min riscaldamento lento + 25 min continui con zaino 7 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · core breve dopo (plank laterale, dead bug, Pallof press)"},
     {t:"gym",l:"💪 Scheda A",x:GA},
-    {t:"gym",l:"💪 Scheda B",x:GB},
-    {t:"run",l:"12 km easy",x:"FC < 141 bpm · 4×200m DH pick-up alla fine"},
-    {t:"run",l:"12 km easy",x:"FC < 141 bpm"},
-    {t:"hike",l:"Hiking 75 min",x:"Recovery · FC<130 · 3×150m DH pick-up alla fine"},
-    {t:"trail",l:"Trail 32 km",x:"~1600m D+ · bastoncini + vest · CHO ogni 40 min (40g/ora) · ultimi 20 min Z2",alt:[{i:"🚴",l:"Bici 5h30",x:"~1900m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min · tetto 5h30: oltre non è più equivalente"},{i:"⛷️",l:"Scialpinismo 5h00",x:"~3950m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"gym",l:"💪 Scheda B corta",x:GBc},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"6×8 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"run",l:"5 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno · 3×150m DH pick-up alla fine (solo all'aperto)"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Trail 10 km",x:"~400m D+ · bastoncini + vest · CHO ogni 40 min (40g/ora) · ultimi 20 min Z2 · in luce del giorno (weekend)",alt:[{i:"🚴",l:"Bici 1h55",x:"~650m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h25",x:"~1150m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
-  {w:20,p:2,d:"11–17 gen",note:"Ultima settimana piena del Base prima dello scarico (S21).",sessions:[
-    {t:"run",l:"Hill Sprints #11 · 8 km tot",x:"10×18 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"},
-    {t:"gym",l:"🪜 ME Workout #11 · Scala infinita · 60 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · Core #2 dopo"},
+  {w:20,p:2,d:"11–17 gen",note:"Ultima settimana piena prima dello scarico: scala infinita 45 min + ME, lungo di giorno nel weekend.",sessions:[
+    {t:"gym",l:"🪜 Scala infinita · dislivello Z2 · 60 min",x:"In palestra · 10 min riscaldamento lento + 45 min continui a FC 130-146 (sotto l'AeT 147), passo costante, zaino leggero o niente, senza appoggiarti ai corrimano + 5 min defaticamento · obiettivo ~500 m D+ (1 piano della macchina ≈ 3 m): è il dislivello che non fai all'aperto"},
+    {t:"gym",l:"🪜 ME Workout #10 · Scala infinita · 55 min",x:"In palestra · 10 min riscaldamento lento + 25 min continui con zaino 7 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · core breve dopo (plank laterale, dead bug, Pallof press)"},
     {t:"gym",l:"💪 Scheda A",x:GA},
-    {t:"gym",l:"💪 Scheda B",x:GB},
-    {t:"run",l:"14 km easy",x:"FC < 141 bpm · 4×200m DH pick-up alla fine"},
-    {t:"run",l:"14 km easy",x:"FC < 141 bpm"},
-    {t:"hike",l:"Hiking 75 min",x:"Recovery · FC<130 · 3×150m DH pick-up alla fine"},
-    {t:"trail",l:"Trail 34 km",x:"~1800m D+ · bastoncini + vest · CHO ogni 40 min (40g/ora) · ultimi 20 min Z2",alt:[{i:"🚴",l:"Bici 5h30",x:"~1900m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min · tetto 5h30: oltre non è più equivalente"},{i:"⛷️",l:"Scialpinismo 5h20",x:"~4300m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"gym",l:"💪 Scheda B corta",x:GBc},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"6×10 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno · 3×150m DH pick-up alla fine (solo all'aperto)"},
+    {t:"run",l:"7 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Trail 11 km",x:"~450m D+ · bastoncini + vest · CHO ogni 40 min (40g/ora) · ultimi 20 min Z2 · in luce del giorno (weekend)",alt:[{i:"🚴",l:"Bici 2h05",x:"~750m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h35",x:"~1300m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
-  {w:21,p:2,d:"18–24 gen",note:"⚡ Scarico (Tipo R) — ultima settimana con un solo lungo prima del back-to-back del Specifico (da S22).",sessions:[
-    {t:"run",l:"Hill Sprints dimezzati · 6 km tot",x:"5×18 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint · metà reps (scarico)"},
+  {w:21,p:2,d:"18–24 gen",note:"⚡ Scarico (Tipo R) — metà reps, una palestra ridotta, niente ME. Ultima settimana con un solo lungo prima del back-to-back.",sessions:[
+    {t:"gym",l:"🪜 Scala infinita · dislivello Z2 · 45 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui a FC 130-146 (sotto l'AeT 147), passo costante, zaino leggero o niente, senza appoggiarti ai corrimano + 5 min defaticamento · obiettivo ~300 m D+ (1 piano della macchina ≈ 3 m): è il dislivello che non fai all'aperto"},
     {t:"gym",l:"💪 Scheda A ridotta",x:GAr},
-    {t:"run",l:"8 km easy",x:"FC < 141 bpm"},
-    {t:"run",l:"8 km easy",x:"FC < 141 bpm"},
-    {t:"trail",l:"Trail 20 km",x:"~800m D+ · FC<135 · scarico",alt:[{i:"🚴",l:"Bici 3h45",x:"~1300m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h55",x:"~2300m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"run",l:"Hill Sprints · 4 km tot",x:"3×8 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint · metà reps (scarico)"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Trail 8 km",x:"~300m D+ · FC<135 · scarico",alt:[{i:"🚴",l:"Bici 1h30",x:"~500m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h10",x:"~900m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
-  {w:22,p:3,d:"25–31 gen",note:"Specifico inizia — da qui back-to-back vero: lungo 1 e lungo 2 in giorni consecutivi, ogni settimana.",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×18 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"},
-    {t:"run",l:"Qualità Z3-4 · 50 min",x:"1 sessione intensità della settimana · 15 min riscaldamento + blocchi Z3-4 + defaticamento"},
-    {t:"gym",l:"🪜 ME Workout #12 · Scala infinita · 60 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · subito dopo la palestra (stessa uscita)"},
+  {w:22,p:3,d:"25–31 gen",note:"Specifico inizia — back-to-back vero (lungo 1 + lungo 2 in giorni consecutivi, di giorno nel weekend). Le ripetute di corsa le fai sulla scala infinita (Z3-4).",sessions:[
+    {t:"gym",l:"🪜 Qualità Z3-4 · Scala infinita · 48 min",x:"In palestra · 10 min riscaldamento + 5×4 min a FC 153-158 (Z3 alta, senza superare l'AnT 159) con 2 min di recupero lento + 8 min defaticamento · prende il posto delle ripetute di corsa al buio"},
+    {t:"gym",l:"🪜 ME Workout #11 · Scala infinita · 50 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · subito dopo la palestra (stessa uscita)"},
     {t:"gym",l:"💪 Scheda A corta",x:GAc},
-    {t:"run",l:"6 km easy",x:"FC < 141 bpm · 4×200m DH pick-up alla fine"},
-    {t:"run",l:"6 km easy",x:"FC < 141 bpm"},
-    {t:"trail",l:"Lungo 1 · Trail 28 km",x:"~1200m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora",alt:[{i:"🚴",l:"Bici 5h25",x:"~1900m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 4h10",x:"~3300m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
-    {t:"trail",l:"Lungo 2 · Trail 14 km",x:"~500m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 2h35",x:"~900m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h00",x:"~1600m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"7×10 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"run",l:"8 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Lungo 1 · Trail 12 km",x:"~500m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora · in luce del giorno (weekend)",alt:[{i:"🚴",l:"Bici 2h15",x:"~800m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h45",x:"~1400m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"trail",l:"Lungo 2 · Trail 6 km",x:"~200m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 1h05",x:"~400m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 0h50",x:"~650m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
   {w:23,p:3,d:"1–7 feb",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×18 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"},
-    {t:"run",l:"Qualità Z3-4 · 50 min",x:"1 sessione intensità della settimana · 15 min riscaldamento + blocchi Z3-4 + defaticamento"},
-    {t:"gym",l:"🪜 ME Workout #13 · Scala infinita · 60 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · subito dopo la palestra (stessa uscita)"},
+    {t:"gym",l:"🪜 Qualità Z3-4 · Scala infinita · 48 min",x:"In palestra · 10 min riscaldamento + 5×4 min a FC 153-158 (Z3 alta, senza superare l'AnT 159) con 2 min di recupero lento + 8 min defaticamento · prende il posto delle ripetute di corsa al buio"},
+    {t:"gym",l:"🪜 ME Workout #12 · Scala infinita · 50 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · subito dopo la palestra (stessa uscita)"},
     {t:"gym",l:"💪 Scheda A corta",x:GAc},
-    {t:"run",l:"6 km easy",x:"FC < 141 bpm · 4×200m DH pick-up alla fine"},
-    {t:"run",l:"6 km easy",x:"FC < 141 bpm"},
-    {t:"trail",l:"Lungo 1 · Trail 30 km",x:"~1400m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora",alt:[{i:"🚴",l:"Bici 5h30",x:"~1900m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min · tetto 5h30: oltre non è più equivalente"},{i:"⛷️",l:"Scialpinismo 4h35",x:"~3650m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
-    {t:"trail",l:"Lungo 2 · Trail 16 km",x:"~600m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 3h00",x:"~1050m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h15",x:"~1800m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"8×12 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"run",l:"8 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Lungo 1 · Trail 14 km",x:"~600m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora · in luce del giorno (weekend)",alt:[{i:"🚴",l:"Bici 2h40",x:"~950m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h05",x:"~1650m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"trail",l:"Lungo 2 · Trail 7 km",x:"~250m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 1h15",x:"~450m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h00",x:"~800m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
-  {w:24,p:3,d:"8–14 feb",note:"🔬 Test AnT #2 questa settimana — confronta con la baseline di settembre (159 bpm).",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×18 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"},
-    {t:"test",l:"🔬 Test AnT #2",x:"15 min warm-up + 30 min all-out · confronta con baseline 159 bpm (15/09/2026)"},
+  {w:24,p:3,d:"8–14 feb",note:"🔬 Test AeT #3 (rimandato da S16) questa settimana, in settimana piena: stesso percorso di settembre, di giorno nel weekend.",sessions:[
+    {t:"test",l:"🔬 Test AeT #3",x:"85 min: 15 riscald. + 60 min FC 135-148 bpm + 10 cool · confronta progressione del passo vs settembre/ottobre"},
     {t:"gym",l:"💪 Scheda A corta",x:GAc},
-    {t:"run",l:"8 km easy",x:"FC < 141 bpm · 4×200m DH pick-up alla fine"},
-    {t:"run",l:"8 km easy",x:"FC < 141 bpm"},
-    {t:"trail",l:"Lungo 1 · Trail 33 km",x:"~1600m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora",alt:[{i:"🚴",l:"Bici 5h30",x:"~1900m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min · tetto 5h30: oltre non è più equivalente"},{i:"⛷️",l:"Scialpinismo 5h05",x:"~4050m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
-    {t:"trail",l:"Lungo 2 · Trail 18 km",x:"~700m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 3h20",x:"~1150m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h35",x:"~2050m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"8×12 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"trail",l:"Lungo 1 · Trail 14 km",x:"~600m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora · in luce del giorno (weekend)",alt:[{i:"🚴",l:"Bici 2h40",x:"~950m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h05",x:"~1650m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"trail",l:"Lungo 2 · Trail 7 km",x:"~250m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 1h15",x:"~450m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h00",x:"~800m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
-  {w:25,p:3,d:"15–21 feb",note:"⚡ Scarico (Tipo R).",sessions:[
-    {t:"run",l:"Hill Sprints dimezzati · 6 km tot",x:"5×20 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint · metà reps (scarico)"},
+  {w:25,p:3,d:"15–21 feb",note:"⚡ Scarico (Tipo R) — metà reps, palestra ridotta, niente ME né Z3-4.",sessions:[
+    {t:"gym",l:"🪜 Scala infinita · dislivello Z2 · 50 min",x:"In palestra · 10 min riscaldamento lento + 35 min continui a FC 130-146 (sotto l'AeT 147), passo costante, zaino leggero o niente, senza appoggiarti ai corrimano + 5 min defaticamento · obiettivo ~350 m D+ (1 piano della macchina ≈ 3 m): è il dislivello che non fai all'aperto"},
     {t:"gym",l:"💪 Scheda A ridotta",x:GAr},
-    {t:"run",l:"7 km easy",x:"FC < 141 bpm"},
-    {t:"run",l:"7 km easy",x:"FC < 141 bpm"},
-    {t:"trail",l:"Lungo 1 · Trail 18 km",x:"~700m D+ · FC<135 · scarico",alt:[{i:"🚴",l:"Bici 3h20",x:"~1150m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h35",x:"~2050m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
-    {t:"trail",l:"Lungo 2 · Trail 10 km",x:"~400m D+ · FC<135 · scarico",alt:[{i:"🚴",l:"Bici 1h55",x:"~650m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h25",x:"~1150m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"run",l:"Hill Sprints · 4 km tot",x:"4×10 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint · metà reps (scarico)"},
+    {t:"run",l:"3 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Lungo 1 · Trail 10 km",x:"~350m D+ · FC<135 · scarico",alt:[{i:"🚴",l:"Bici 1h50",x:"~650m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h25",x:"~1100m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"trail",l:"Lungo 2 · Trail 5 km",x:"~150m D+ · FC<135 · scarico",alt:[{i:"🚴",l:"Bici 0h55",x:"~300m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 0h40",x:"~550m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
   {w:26,p:3,d:"22–28 feb",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"},
-    {t:"run",l:"Qualità Z3-4 · 50 min",x:"1 sessione intensità della settimana · 15 min riscaldamento + blocchi Z3-4 + defaticamento"},
-    {t:"gym",l:"🪜 ME Workout #14 · Scala infinita · 60 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · subito dopo la palestra (stessa uscita)"},
+    {t:"gym",l:"🪜 Qualità Z3-4 · Scala infinita · 54 min",x:"In palestra · 10 min riscaldamento + 6×4 min a FC 153-158 (Z3 alta, senza superare l'AnT 159) con 2 min di recupero lento + 8 min defaticamento · prende il posto delle ripetute di corsa al buio"},
+    {t:"gym",l:"🪜 ME Workout #13 · Scala infinita · 50 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · subito dopo la palestra (stessa uscita)"},
     {t:"gym",l:"💪 Scheda A corta",x:GAc},
-    {t:"run",l:"5 km easy",x:"FC < 141 bpm · 4×200m DH pick-up (15-20%, più veloce) alla fine"},
-    {t:"trail",l:"Lungo 1 · Trail 33 km",x:"~1800m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora",alt:[{i:"🚴",l:"Bici 5h30",x:"~1900m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min · tetto 5h30: oltre non è più equivalente"},{i:"⛷️",l:"Scialpinismo 5h15",x:"~4200m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
-    {t:"trail",l:"Lungo 2 · Trail 18 km",x:"~700m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 3h20",x:"~1150m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h35",x:"~2050m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"8×15 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"run",l:"8 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Lungo 1 · Trail 17 km",x:"~750m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora · in luce del giorno (weekend)",alt:[{i:"🚴",l:"Bici 3h20",x:"~1150m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h30",x:"~2050m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"trail",l:"Lungo 2 · Trail 9 km",x:"~350m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 1h40",x:"~600m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h20",x:"~1050m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
   {w:27,p:3,d:"1–7 mar",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"},
-    {t:"run",l:"Qualità Z3-4 · 50 min",x:"1 sessione intensità della settimana · 15 min riscaldamento + blocchi Z3-4 + defaticamento"},
-    {t:"gym",l:"🪜 ME Workout #15 · Scala infinita · 60 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · subito dopo la palestra (stessa uscita)"},
+    {t:"gym",l:"🪜 Qualità Z3-4 · Scala infinita · 54 min",x:"In palestra · 10 min riscaldamento + 6×4 min a FC 153-158 (Z3 alta, senza superare l'AnT 159) con 2 min di recupero lento + 8 min defaticamento · prende il posto delle ripetute di corsa al buio"},
+    {t:"gym",l:"🪜 ME Workout #14 · Scala infinita · 50 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · subito dopo la palestra (stessa uscita)"},
     {t:"gym",l:"💪 Scheda A corta",x:GAc},
-    {t:"run",l:"5 km easy",x:"FC < 141 bpm · 4×200m DH pick-up (15-20%, più veloce) alla fine"},
-    {t:"trail",l:"Lungo 1 · Trail 35 km",x:"~2000m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora",alt:[{i:"🚴",l:"Bici 5h30",x:"~1900m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min · tetto 5h30: oltre non è più equivalente"},{i:"⛷️",l:"Scialpinismo 5h40",x:"~4550m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
-    {t:"trail",l:"Lungo 2 · Trail 20 km",x:"~800m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 3h45",x:"~1300m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h55",x:"~2300m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"8×15 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"run",l:"8 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Lungo 1 · Trail 19 km",x:"~850m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora · in luce del giorno (weekend)",alt:[{i:"🚴",l:"Bici 3h40",x:"~1300m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h50",x:"~2300m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"trail",l:"Lungo 2 · Trail 10 km",x:"~400m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 1h55",x:"~650m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h25",x:"~1150m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
-  {w:28,p:3,d:"8–14 mar",note:"🔝 PICCO 1 — settimana di carico più alto del blocco Specifico.",sp:"🔝 Picco 1",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"},
-    {t:"run",l:"Qualità Z3-4 · 50 min",x:"1 sessione intensità della settimana · 15 min riscaldamento + blocchi Z3-4 + defaticamento"},
-    {t:"gym",l:"🪜 ME Workout #16 · Scala infinita · 60 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · subito dopo la palestra (stessa uscita)"},
+  {w:28,p:3,d:"8–14 mar",note:"🔬 Test AnT #2 questa settimana, in settimana piena — confronta con la baseline di settembre (159 bpm). 30 min all-out di giorno nel weekend.",sp:"🔝 Picco invernale",sessions:[
+    {t:"test",l:"🔬 Test AnT #2",x:"15 min warm-up + 30 min all-out · confronta con baseline 159 bpm (15/09/2026)"},
     {t:"gym",l:"💪 Scheda A corta",x:GAc},
-    {t:"run",l:"5 km easy",x:"FC < 141 bpm · 4×200m DH pick-up (15-20%, più veloce) alla fine"},
-    {t:"trail",l:"Lungo 1 · Trail 37 km",x:"~2200m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora",alt:[{i:"🚴",l:"Bici 5h30",x:"~1900m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min · tetto 5h30: oltre non è più equivalente"},{i:"⛷️",l:"Scialpinismo 6h05",x:"~4850m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
-    {t:"trail",l:"Lungo 2 · Trail 22 km",x:"~900m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 4h10",x:"~1450m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 3h15",x:"~2550m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"10×15 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"trail",l:"Lungo 1 · Trail 18 km",x:"~800m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora · in luce del giorno (weekend)",alt:[{i:"🚴",l:"Bici 3h30",x:"~1200m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h40",x:"~2150m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"trail",l:"Lungo 2 · Trail 11 km",x:"~450m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 2h05",x:"~750m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h35",x:"~1300m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
-  {w:29,p:3,d:"15–21 mar",note:"⚡ Scarico (Tipo R) — recupero dopo Picco 1.",sessions:[
-    {t:"run",l:"Hill Sprints dimezzati · 6 km tot",x:"5×20 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint · metà reps (scarico)"},
+  {w:29,p:3,d:"15–21 mar",note:"⚡ Scarico (Tipo R) — chiude il ciclo prima del Beer Trail.",sessions:[
+    {t:"gym",l:"🪜 Scala infinita · dislivello Z2 · 55 min",x:"In palestra · 10 min riscaldamento lento + 40 min continui a FC 130-146 (sotto l'AeT 147), passo costante, zaino leggero o niente, senza appoggiarti ai corrimano + 5 min defaticamento · obiettivo ~450 m D+ (1 piano della macchina ≈ 3 m): è il dislivello che non fai all'aperto"},
     {t:"gym",l:"💪 Scheda A ridotta",x:GAr},
-    {t:"run",l:"10 km easy",x:"FC < 141 bpm"},
-    {t:"trail",l:"Lungo 1 · Trail 22 km",x:"~900m D+ · FC<135 · scarico",alt:[{i:"🚴",l:"Bici 4h10",x:"~1450m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 3h15",x:"~2550m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
-    {t:"trail",l:"Lungo 2 · Trail 12 km",x:"~500m D+ · FC<135 · scarico",alt:[{i:"🚴",l:"Bici 2h15",x:"~800m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h45",x:"~1400m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"run",l:"Hill Sprints · 4 km tot",x:"4×12 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint · metà reps (scarico)"},
+    {t:"run",l:"4 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Lungo 1 · Trail 12 km",x:"~450m D+ · FC<135 · scarico",alt:[{i:"🚴",l:"Bici 2h15",x:"~800m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 1h45",x:"~1350m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
+    {t:"trail",l:"Lungo 2 · Trail 6 km",x:"~200m D+ · FC<135 · scarico",alt:[{i:"🚴",l:"Bici 1h05",x:"~400m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 0h50",x:"~650m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
   ]},
-  {w:30,p:3,d:"22–28 mar",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint"},
-    {t:"run",l:"Qualità Z3-4 · 50 min",x:"1 sessione intensità della settimana · 15 min riscaldamento + blocchi Z3-4 + defaticamento"},
-    {t:"gym",l:"🪜 ME Workout #17 · Scala infinita · 60 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · subito dopo la palestra (stessa uscita)"},
-    {t:"gym",l:"💪 Scheda A corta",x:GAc},
-    {t:"trail",l:"Lungo 1 · Trail 33 km",x:"~2000m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora",alt:[{i:"🚴",l:"Bici 5h30",x:"~1900m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min · tetto 5h30: oltre non è più equivalente"},{i:"⛷️",l:"Scialpinismo 5h30",x:"~4350m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
-    {t:"trail",l:"Lungo 2 · Trail 18 km",x:"~800m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT",alt:[{i:"🚴",l:"Bici 3h30",x:"~1200m D+ · Z2 FC<147 · 1,3× il tempo del trail (niente impatto) · CHO ogni 40 min"},{i:"⛷️",l:"Scialpinismo 2h40",x:"~2150m D+ · FC<147 (ultimi 20 min fino all'AeT) · stesso tempo del trail · solo se c'è neve"}]},
-  ]},
-  {w:31,p:3,d:"29 mar–4 apr",note:"DBT 24K con la fidanzata — C-race di sentimento, train through (niente taper).",sp:"🏁 DBT 24K",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX"},
+  {w:30,p:3,d:"22–28 mar",note:"DBT 24K con la fidanzata — sabato 27/03, C-race di sentimento, train through (niente taper). Nei 3 giorni prima solo easy: palestra B corta.",sp:"🏁 DBT 24K",sessions:[
     {t:"gym",l:"💪 Scheda B corta",x:GBc},
-    {t:"run",l:"9 km easy",x:""},
-    {t:"race",l:"🏁 DBT 24K",x:"~1400m D+ · Long trail con la fidanzata · train through, nessun taper · goditela",date:"2027-04-03"},
-    {t:"trail",l:"Trail easy 8 km",x:"Gambe leggere post-gara"},
+    {t:"gym",l:"🪜 Scala infinita · dislivello Z2 · 45 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui a FC 130-146 (sotto l'AeT 147), passo costante, zaino leggero o niente, senza appoggiarti ai corrimano + 5 min defaticamento · obiettivo ~300 m D+ (1 piano della macchina ≈ 3 m): è il dislivello che non fai all'aperto"},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"6×12 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"race",l:"🏁 DBT 24K",x:"24 km · ~1400m D+ · sabato 27/03 · C-race di sentimento con la fidanzata: train through, nessun taper · goditela · FC < 147 · CHO 40g/ora",date:"2027-03-27"},
+  ]},
+  {w:31,p:3,d:"29 mar–4 apr",note:"⚡ Recovery post-DBT (Tipo R) — 2-3 giorni solo easy o riposo, niente back-to-back.",sessions:[
+    {t:"gym",l:"🪜 Scala infinita · dislivello Z2 · 50 min",x:"In palestra · 10 min riscaldamento lento + 35 min continui a FC 130-146 (sotto l'AeT 147), passo costante, zaino leggero o niente, senza appoggiarti ai corrimano + 5 min defaticamento · obiettivo ~350 m D+ (1 piano della macchina ≈ 3 m): è il dislivello che non fai all'aperto"},
+    {t:"gym",l:"💪 Scheda A ridotta",x:GAr},
+    {t:"run",l:"Hill Sprints · 4 km tot",x:"4×12 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint · metà reps (scarico)"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Trail 10 km",x:"~350m D+ · FC<135 · scarico"},
   ]},
   {w:32,p:3,d:"5–11 apr",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX"},
-    {t:"gym",l:"💪 Scheda A corta + 🪜 ME",x:GAc+" · poi ME (in prova): 30 min scala infinita con zaino 8 kg (10 min lenti + 30 continui + 10 lenti) · FC 130-150, gambe brucianti, cuore no"},
-    {t:"run",l:"11 km easy",x:""},
-    {t:"run",l:"Qualità Z3-4 · 55 min",x:""},
-    {t:"trail",l:"Trail 30 km",x:"~1800m D+"},
-    {t:"trail",l:"Trail easy 16 km",x:"~700m D+ · Back-to-back · 46 km tot (68%)"},
+    {t:"gym",l:"🪜 Qualità Z3-4 · Scala infinita · 53 min",x:"In palestra · 10 min riscaldamento + 5×5 min a FC 153-158 (Z3 alta, senza superare l'AnT 159) con 2 min di recupero lento + 8 min defaticamento · prende il posto delle ripetute di corsa al buio"},
+    {t:"gym",l:"🪜 ME Workout #15 · Scala infinita · 50 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · subito dopo la palestra (stessa uscita)"},
+    {t:"gym",l:"💪 Scheda A corta",x:GAc},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"8×15 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Lungo 1 · Trail 22 km",x:"~1000m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora · in luce del giorno (weekend)"},
+    {t:"trail",l:"Lungo 2 · Trail 12 km",x:"~450m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT"},
   ]},
-  {w:33,p:3,d:"12–18 apr",note:"~75% del D+ e distanza di Malcesine — ultimo grande test prima della gara.",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX"},
-    {t:"gym",l:"💪 Scheda A corta + 🪜 ME",x:GAc+" · poi ME (in prova): 30 min scala infinita con zaino 8 kg (10 min lenti + 30 continui + 10 lenti) · FC 130-150, gambe brucianti, cuore no"},
-    {t:"run",l:"12 km easy",x:""},
-    {t:"run",l:"Qualità Z3-4 · 55 min",x:""},
-    {t:"trail",l:"Trail 39 km",x:"~2400m D+ · ≈75% Malcesine"},
-    {t:"trail",l:"Trail easy 19 km",x:"~900m D+ · Back-to-back · 58 km tot"},
+  {w:33,p:3,d:"12–18 apr",note:"Ultimo back-to-back lungo prima di Malcesine: 25 + 13 = 38 km (73% di 52K). Il checkpoint del 75% passa dal back-to-back, non da un singolo lungo.",sessions:[
+    {t:"gym",l:"🪜 Qualità Z3-4 · Scala infinita · 54 min",x:"In palestra · 10 min riscaldamento + 6×4 min a FC 153-158 (Z3 alta, senza superare l'AnT 159) con 2 min di recupero lento + 8 min defaticamento · prende il posto delle ripetute di corsa al buio"},
+    {t:"gym",l:"🪜 ME Workout #16 · Scala infinita · 50 min",x:"In palestra · 10 min riscaldamento lento + 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no · subito dopo la palestra (stessa uscita)"},
+    {t:"gym",l:"💪 Scheda A corta",x:GAc},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"10×15 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Lungo 1 · Trail 25 km",x:"~1200m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 40-50 g/ora · in luce del giorno (weekend)"},
+    {t:"trail",l:"Lungo 2 · Trail 13 km",x:"~500m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT"},
   ]},
-  {w:34,p:3,d:"19–25 apr",note:"Pre-Malcesine — taper leggero, terreno casa. Niente back-to-back questa settimana.",sessions:[
-    {t:"run",l:"9 km easy",x:""},
+  {w:34,p:3,d:"19–25 apr",note:"Pre-Malcesine taper · no back-to-back · lungo da 18 km. Palestra B corta.",sessions:[
+    {t:"gym",l:"🪜 Scala infinita · dislivello Z2 · 55 min",x:"In palestra · 10 min riscaldamento lento + 40 min continui a FC 130-146 (sotto l'AeT 147), passo costante, zaino leggero o niente, senza appoggiarti ai corrimano + 5 min defaticamento · obiettivo ~450 m D+ (1 piano della macchina ≈ 3 m): è il dislivello che non fai all'aperto"},
     {t:"gym",l:"💪 Scheda B corta",x:GBc},
-    {t:"run",l:"8 km easy",x:""},
-    {t:"run",l:"Qualità Z3 breve · 30 min",x:"Attiva le gambe, non le stanca"},
-    {t:"trail",l:"Trail 20 km",x:"~900m D+ · solo, no b2b"},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"6×12 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Trail 18 km",x:"~800m D+ · bastoncini + vest · CHO ogni 40 min (40g/ora) · ultimi 20 min Z2 · in luce del giorno (weekend)"},
   ]},
-  {w:35,p:3,d:"26 apr–2 mag",note:"ASICS Malcesine Baldo Trail 52K — B-race, terreno casa, Index refresh.",sp:"🏁 ASICS Malcesine Baldo Trail 52K",sessions:[
-    {t:"run",l:"7 km facilissimi",x:""},
-    {t:"run",l:"4 km easy",x:""},
-    {t:"race",l:"🏁 MALCESINE BALDO TRAIL",x:"60km · ~3500m D+ · UTMB Index refresh · B-race, gestisci conservativo",date:"2027-05-01"},
+  {w:35,p:3,d:"26 apr–2 mag",note:"ASICS Malcesine Baldo Trail 52K — B-race, terreno casa, Index refresh. ⚠️ Arriva dopo un inverno con poca corsa: gestisci conservativo, cammina le salite, FC < 147.",sp:"🏁 ASICS Malcesine Baldo Trail 52K",sessions:[
+    {t:"gym",l:"💪 Scheda B corta",x:GBc},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"race",l:"🏁 MALCESINE BALDO TRAIL",x:"52 km · ~3500m D+ · UTMB Index refresh · B-race, gestisci conservativo · FC < 147 · CHO 50g/ora (1 gel ogni 35 min + cibo solido) + sale 300-500 mg/ora",date:"2027-05-01"},
   ]},
-  {w:36,p:3,d:"3–9 mag",note:"⚡ Recovery post-Malcesine (Tipo R). Solo, no back-to-back.",sessions:[
-    {t:"run",l:"7 km easy",x:"Solo se le gambe sono ok"},
-    {t:"run",l:"9 km easy",x:""},
-    {t:"bike",l:"Bici 50 min",x:""},
-    {t:"hike",l:"Hiking 1.5h",x:""},
-    {t:"trail",l:"Trail 18 km",x:"~700m D+"},
+  {w:36,p:3,d:"3–9 mag",note:"⚡ Recovery post-Malcesine (Tipo R) — 2-3 giorni solo easy o riposo.",sessions:[
+    {t:"gym",l:"🪜 Scala infinita · dislivello Z2 · 55 min",x:"In palestra · 10 min riscaldamento lento + 40 min continui a FC 130-146 (sotto l'AeT 147), passo costante, zaino leggero o niente, senza appoggiarti ai corrimano + 5 min defaticamento · obiettivo ~450 m D+ (1 piano della macchina ≈ 3 m): è il dislivello che non fai all'aperto"},
+    {t:"gym",l:"💪 Scheda A ridotta",x:GAr},
+    {t:"run",l:"Hill Sprints · 4 km tot",x:"4×12 sec MAX · salita all'aperto di giorno oppure infinity stair a ritmo massimo (in alternativa tapis 12-15%) · 2-3 min recupero a piedi · FC<141 fuori dagli sprint · metà reps (scarico)"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm · tapis o all'aperto di giorno"},
+    {t:"trail",l:"Trail 12 km",x:"~450m D+ · FC<135 · scarico"},
   ]},
-  {w:37,p:3,d:"10–16 mag",note:"Specifico — verso Eiger E51 (lug 2027). Back-to-back riprende dopo Malcesine.",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX"},
-    {t:"gym",l:"💪 Scheda A corta + 🪜 ME",x:GAc+" · poi ME (in prova): 30 min scala infinita con zaino 8 kg (10 min lenti + 30 continui + 10 lenti) · FC 130-150, gambe brucianti, cuore no"},
-    {t:"run",l:"12 km easy",x:""},
-    {t:"run",l:"Qualità Z3-4 · 55 min",x:""},
-    {t:"trail",l:"Trail 30 km",x:"~2000m D+"},
-    {t:"trail",l:"Trail easy 17 km",x:"~800m D+ · Back-to-back · 47 km tot (65%)"},
+  {w:37,p:3,d:"10–16 mag",note:"Specifico estate (S37-S45 ricalcolate il 21/12/2026 sul volume reale dell'inverno: da 28 km di recupero si risale con picco 60 km, non più 88). Back-to-back di giorno, FC<AeT.",sessions:[
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"8×20 sec MAX · salita all'aperto · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"gym",l:"🪜 ME · Scala infinita · 30 min dopo la palestra",x:"Subito dopo la Scheda A corta (stessa uscita) · 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no"},
+    {t:"gym",l:"💪 Scheda A corta",x:GAc},
+    {t:"run",l:"4 km easy",x:"FC < 141 bpm"},
+    {t:"trail",l:"Lungo 1 · Trail 20 km",x:"~900m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 50-60 g/ora · bastoncini + vest da gara · in luce del giorno"},
+    {t:"trail",l:"Lungo 2 · Trail 10 km",x:"~350m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT"},
   ]},
   {w:38,p:3,d:"17–23 mag",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX"},
-    {t:"gym",l:"💪 Scheda A corta + 🪜 ME",x:GAc+" · poi ME (in prova): 30 min scala infinita con zaino 8 kg (10 min lenti + 30 continui + 10 lenti) · FC 130-150, gambe brucianti, cuore no"},
-    {t:"run",l:"13 km easy",x:""},
-    {t:"run",l:"Qualità Z3-4 · 55 min",x:""},
-    {t:"trail",l:"Trail 35 km",x:"~2400m D+"},
-    {t:"trail",l:"Trail easy 20 km",x:"~900m D+ · Back-to-back · 55 km tot (69%)"},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"8×20 sec MAX · salita all'aperto · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"gym",l:"🪜 ME · Scala infinita · 30 min dopo la palestra",x:"Subito dopo la Scheda A corta (stessa uscita) · 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no"},
+    {t:"gym",l:"💪 Scheda A corta",x:GAc},
+    {t:"run",l:"5 km easy",x:"FC < 141 bpm"},
+    {t:"trail",l:"Lungo 1 · Trail 22 km",x:"~1100m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 50-60 g/ora · bastoncini + vest da gara · in luce del giorno"},
+    {t:"trail",l:"Lungo 2 · Trail 11 km",x:"~400m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT"},
   ]},
-  {w:39,p:3,d:"24–30 mag",note:"Picco intermedio — non è il picco assoluto (quello è S43), ma il carico più alto finora.",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX"},
-    {t:"gym",l:"💪 Scheda A corta + 🪜 ME",x:GAc+" · poi ME (in prova): 30 min scala infinita con zaino 8 kg (10 min lenti + 30 continui + 10 lenti) · FC 130-150, gambe brucianti, cuore no"},
-    {t:"run",l:"13 km easy",x:""},
-    {t:"run",l:"Qualità Z3-4 · 60 min",x:""},
-    {t:"trail",l:"Trail 38 km",x:"~2800m D+ · simula rifornimento gara"},
-    {t:"trail",l:"Trail easy 22 km",x:"~1100m D+ · Back-to-back · 60 km tot (68%)"},
+  {w:39,p:3,d:"24–30 mag",note:"Primo carico forte dopo Malcesine: lungo 1 da 24 km con rifornimento simulato.",sessions:[
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"10×20 sec MAX · salita all'aperto · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"gym",l:"🪜 ME · Scala infinita · 30 min dopo la palestra",x:"Subito dopo la Scheda A corta (stessa uscita) · 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no"},
+    {t:"gym",l:"💪 Scheda A corta",x:GAc},
+    {t:"run",l:"Qualità Z3-4 · 6 km (50 min)",x:"15 min riscaldamento + blocchi a FC 153-158 (Z3 alta, sotto l'AnT 159) con 3 min di recupero lento + 10 min defaticamento · in luce del giorno"},
+    {t:"trail",l:"Lungo 1 · Trail 24 km",x:"~1300m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 50-60 g/ora · bastoncini + vest da gara · in luce del giorno"},
+    {t:"trail",l:"Lungo 2 · Trail 12 km",x:"~450m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT"},
   ]},
-  {w:40,p:3,d:"31 mag–6 giu",note:"⚡ Scarico (Tipo R) — recupero dopo il picco intermedio di S39.",sessions:[
-    {t:"run",l:"10 km easy",x:""},
-    {t:"run",l:"9 km easy",x:""},
-    {t:"trail",l:"Trail 22 km",x:"~1000m D+ · scarico"},
-    {t:"trail",l:"Trail easy 13 km",x:"~500m D+ · Back-to-back ridotto · 35 km tot"},
+  {w:40,p:3,d:"31 mag–6 giu",note:"⚡ Scarico (Tipo R) — recupero dopo S39: metà Hill Sprints, palestra ridotta, niente ME né Z3-4.",sessions:[
+    {t:"run",l:"Hill Sprints · 4 km tot",x:"5×20 sec MAX · salita all'aperto · 2-3 min recupero a piedi · FC<141 fuori dagli sprint · metà reps (scarico/taper)"},
+    {t:"gym",l:"💪 Scheda A ridotta",x:GAr},
+    {t:"run",l:"5 km easy",x:"FC < 141 bpm"},
+    {t:"trail",l:"Lungo 1 · Trail 14 km",x:"~500m D+ · FC<135 · scarico"},
+    {t:"trail",l:"Lungo 2 · Trail 7 km",x:"~250m D+ · FC<135 · scarico"},
   ]},
   {w:41,p:3,d:"7–13 giu",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX"},
-    {t:"gym",l:"💪 Scheda A corta + 🪜 ME",x:GAc+" · poi ME (in prova): 30 min scala infinita con zaino 8 kg (10 min lenti + 30 continui + 10 lenti) · FC 130-150, gambe brucianti, cuore no"},
-    {t:"run",l:"13 km easy",x:""},
-    {t:"run",l:"Qualità Z3-4 · 55 min",x:""},
-    {t:"trail",l:"Trail 36 km",x:"~2800m D+"},
-    {t:"trail",l:"Trail easy 20 km",x:"~1100m D+ · Back-to-back · 56 km tot (68%)"},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"10×20 sec MAX · salita all'aperto · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"gym",l:"🪜 ME · Scala infinita · 30 min dopo la palestra",x:"Subito dopo la Scheda A corta (stessa uscita) · 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no"},
+    {t:"gym",l:"💪 Scheda A corta",x:GAc},
+    {t:"run",l:"5 km easy",x:"FC < 141 bpm"},
+    {t:"trail",l:"Lungo 1 · Trail 27 km",x:"~1500m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 50-60 g/ora · bastoncini + vest da gara · in luce del giorno"},
+    {t:"trail",l:"Lungo 2 · Trail 14 km",x:"~550m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT"},
   ]},
   {w:42,p:3,d:"14–20 giu",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX"},
-    {t:"gym",l:"💪 Scheda A corta + 🪜 ME",x:GAc+" · poi ME (in prova): 30 min scala infinita con zaino 8 kg (10 min lenti + 30 continui + 10 lenti) · FC 130-150, gambe brucianti, cuore no"},
-    {t:"run",l:"13 km easy",x:""},
-    {t:"run",l:"Qualità Z3-4 · 55 min",x:""},
-    {t:"trail",l:"Trail 38 km",x:"~3000m D+"},
-    {t:"trail",l:"Trail easy 22 km",x:"~1200m D+ · Back-to-back · 60 km tot (70%)"},
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"10×20 sec MAX · salita all'aperto · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"gym",l:"🪜 ME · Scala infinita · 30 min dopo la palestra",x:"Subito dopo la Scheda A corta (stessa uscita) · 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no"},
+    {t:"gym",l:"💪 Scheda A corta",x:GAc},
+    {t:"run",l:"Qualità Z3-4 · 6 km (50 min)",x:"15 min riscaldamento + blocchi a FC 153-158 (Z3 alta, sotto l'AnT 159) con 3 min di recupero lento + 10 min defaticamento · in luce del giorno"},
+    {t:"trail",l:"Lungo 1 · Trail 29 km",x:"~1700m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 50-60 g/ora · bastoncini + vest da gara · in luce del giorno"},
+    {t:"trail",l:"Lungo 2 · Trail 15 km",x:"~600m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT"},
   ]},
-  {w:43,p:3,d:"21–27 giu",note:"🔝 PICCO 2 — il vero picco assoluto del blocco. Massimo back-to-back del piano (65 km / 4600m D+, 74% volume sett.).",sp:"🔝 Picco 2",sessions:[
-    {t:"run",l:"Hill Sprints · 8 km tot",x:"10×20 sec MAX"},
-    {t:"gym",l:"💪 Scheda A corta + 🪜 ME",x:GAc+" · poi ME (in prova): 30 min scala infinita con zaino 8 kg (10 min lenti + 30 continui + 10 lenti) · FC 130-150, gambe brucianti, cuore no"},
-    {t:"run",l:"13 km easy",x:""},
-    {t:"run",l:"Qualità Z3-4 · 60 min",x:""},
-    {t:"trail",l:"Trail 40 km",x:"~3200m D+ · ultimo long prima del taper"},
-    {t:"trail",l:"Trail easy 25 km",x:"~1400m D+ · Back-to-back · 65 km tot (74%) · il tuo weekend più lungo"},
+  {w:43,p:3,d:"21–27 giu",note:"🔝 PICCO 2 — il carico più alto del piano: massimo back-to-back 32+16 = 48 km / 2700m D+ (80% del volume sett.). ⚠️ Lungo 1 al 63% di una 51K: il b2b compensa, ma se la gara scelta ha più dislivello va rivalutato.",sp:"🔝 Picco 2",sessions:[
+    {t:"run",l:"Hill Sprints · 6 km tot",x:"10×20 sec MAX · salita all'aperto · 2-3 min recupero a piedi · FC<141 fuori dagli sprint"},
+    {t:"gym",l:"🪜 ME · Scala infinita · 30 min dopo la palestra",x:"Subito dopo la Scheda A corta (stessa uscita) · 30 min continui con zaino 8 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · gambe brucianti, cuore no"},
+    {t:"gym",l:"💪 Scheda A corta",x:GAc},
+    {t:"run",l:"Qualità Z3-4 · 6 km (50 min)",x:"15 min riscaldamento + blocchi a FC 153-158 (Z3 alta, sotto l'AnT 159) con 3 min di recupero lento + 10 min defaticamento · in luce del giorno"},
+    {t:"trail",l:"Lungo 1 · Trail 32 km",x:"~2000m D+ · back-to-back giorno 1 · simula i ristori (max 3-5 min) · CHO 50-60 g/ora · bastoncini + vest da gara · in luce del giorno · ultimo lungo prima del taper"},
+    {t:"trail",l:"Lungo 2 · Trail 16 km",x:"~700m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT"},
   ]},
-  {w:44,p:4,d:"28 giu–4 lug",note:"🔋 TAPER 1 pre-Eiger (−43% dal picco di 88 km). Mantieni qualità, riduci volume. Hill Sprints dimezzati.",sessions:[
-    {t:"run",l:"Hill Sprints dimezzati · 6 km tot",x:"5×15 sec MAX · 2-3 min recupero · nel Taper si dimezzano"},
+  {w:44,p:4,d:"28 giu–4 lug",note:"🔋 TAPER 1 pre-gara A (−30% dal picco di 60 km). Mantieni qualità, riduci volume. Hill Sprints dimezzati.",sessions:[
+    {t:"run",l:"Hill Sprints · 4 km tot",x:"5×15 sec MAX · salita all'aperto · 2-3 min recupero a piedi · FC<141 fuori dagli sprint · metà reps (scarico/taper)"},
     {t:"gym",l:"💪 Scheda B corta",x:GBc},
-    {t:"run",l:"8 km easy",x:""},
-    {t:"run",l:"Qualità leggera Z3 · 30 min",x:"Ritmo gara per tenere le gambe vive, senza stancarle"},
-    {t:"trail",l:"Trail 22 km",x:"~1000m D+ · ultimo long con vest da gara completo"},
-    {t:"trail",l:"Trail easy 13 km",x:"~500m D+ · Back-to-back ridotto · 35 km tot"},
+    {t:"run",l:"3 km easy",x:"FC < 141 bpm"},
+    {t:"run",l:"Qualità leggera Z3 · 5 km (30 min)",x:"Ritmo gara per tenere le gambe vive, senza stancarle"},
+    {t:"trail",l:"Lungo 1 · Trail 20 km",x:"~800m D+ · ultimo lungo con vest da gara completo · in luce del giorno"},
+    {t:"trail",l:"Lungo 2 · Trail 10 km",x:"~350m D+ · back-to-back giorno 2: il giorno dopo il lungo 1, a gambe stanche · FC<AeT · ridotto"},
   ]},
-  {w:45,p:4,d:"5–11 lug",note:"🔋 TAPER 2 pre-Eiger (−30% da T1). Solo Z1 e qualità leggera, niente nuovi stimoli. Un solo lungo, no back-to-back.",sessions:[
+  {w:45,p:4,d:"5–11 lug",note:"🔋 TAPER 2 pre-gara A (−29% da T1). Solo Z1 e qualità leggera, niente nuovi stimoli. Un solo lungo, no back-to-back.",sessions:[
     {t:"run",l:"6 km + 3×1 km",x:"Ritmo gara per sbloccare le gambe"},
     {t:"gym",l:"💪 Scheda B corta",x:GBc},
-    {t:"run",l:"6 km easy",x:"Z1"},
+    {t:"run",l:"6 km easy",x:"FC < 141 bpm"},
     {t:"trail",l:"Trail 18 km",x:"~800m D+ · ultima uscita lunga, Z1"},
   ]},
-  {w:46,p:4,d:"12–18 lug",note:"🏆 EIGER ULTRA TRAIL E51 51K — A-race 2027, ultima settimana del blocco TAPER. Data esatta della gara da verificare. Niente di nuovo in gara: no scarpe nuove, no gel nuovi, no strategie nuove.",sp:"🏆 Eiger E51 51K",sessions:[
+  {w:46,p:4,d:"12–18 lug",note:"🏆 GARA A ~51K — DA SCEGLIERE (l'Eiger E51 è saltato il 21/12/2026). Luglio e questa data sono provvisori: la gara A va decisa dopo Malcesine, con la forma reale. Niente di nuovo in gara: no scarpe nuove, no gel nuovi, no strategie nuove.",sp:"🏆 Gara A ~51K (da scegliere)",sessions:[
     {t:"run",l:"4 km facilissimi",x:"Solo per sentire le gambe · 4 allunghi brevi"},
-    {t:"race",l:"🏆 EIGER E51 51K",x:"51km · 3450m D+ · Grindelwald (CH) · loop · quota max ~2680m · A-race 2027 · parti piano (mai spingere nei primi 20 km) · FC target, non passo · 60-80g CHO/ora · +2 Running Stones (Index 50K)",date:"2027-07-17"},
+    {t:"race",l:"🏆 GARA A ~51K (da scegliere)",x:"~51km · gara da decidere dopo Malcesine · data provvisoria · parti piano (mai spingere nei primi 20 km) · FC target, non passo · 60-80g CHO/ora",date:"2027-07-17"},
   ]},
-  {w:47,p:5,d:"19–25 lug",note:"⚡ Recovery post-Eiger (Tipo R) — 20-30 km, tutto Z1. Gambe prima di tutto.",sessions:[
+  {w:47,p:5,d:"19–25 lug",note:"⚡ Recovery post-gara A (Tipo R) — 20-30 km, tutto Z1. Gambe prima di tutto.",sessions:[
     {t:"run",l:"6 km easy",x:"Solo se le gambe sono ok · Z1"},
     {t:"run",l:"7 km easy",x:"Z1"},
     {t:"bike",l:"Bici 40 min",x:"Recupero attivo"},
@@ -1159,9 +1159,9 @@ var W = [
 // piano di 52 settimane su 5 blocchi (Monte Rosa e Puglia non sono più nel 2027).
 var ROADMAP = [
   {col:"#4ade80", date:"Settembre 2026", name:"Restart ✅ + Test AeT/AnT", detail:"AeT 147 · AnT 159 · gap 7.5% → no ADS · verdict: PROMOSSO"},
-  {col:"#60a5fa", date:"Ottobre 2026–Gennaio 2027", name:"Base", detail:"22–76 km/sett · cicli 2:1 fino a S13, poi 3:1 · C-race Trail dello Shamano 45K (22/11) · Test AeT #2 ✅ (S7) e #3 (S16)"},
-  {col:"#a78bfa", date:"Gennaio–Giugno 2027", name:"Specifico", detail:"42–88 km/sett · back-to-back · DBT 24K (apr) · B-race Malcesine 52K (mag) · Picco 2: 65 km b2b (S43)"},
-  {col:"#fbbf24", date:"Luglio 2027", name:"🏆 Eiger Ultra Trail E51 51K", detail:"51km · 3450m D+ · Grindelwald (CH) · A-race 2027 · +2 Running Stones · Index 50K · chiude il blocco Taper", gold:true},
+  {col:"#60a5fa", date:"Ottobre 2026–Gennaio 2027", name:"Base", detail:"Ripartenza invernale: 17–30 km/sett (S17-S21) · scala infinita in palestra al posto della corsa al buio · C-race Trail dello Shamano 45K (22/11) · Test AeT #2 ✅ (S7), #3 rimandato a S24"},
+  {col:"#a78bfa", date:"Fine gennaio–Giugno 2027", name:"Specifico", detail:"32–60 km/sett · back-to-back + scala infinita Z3-4 (inverno) · DBT 24K (27/03) · B-race Malcesine 52K (1/05) · Picco 2: b2b 32+16 = 48 km (S43)"},
+  {col:"#fbbf24", date:"Luglio 2027", name:"🏆 Gara A ~51K (da scegliere)", detail:"Eiger E51 saltato (21/12/2026) · resta una gara di quella distanza, da scegliere dopo Malcesine · data provvisoria luglio · chiude il blocco Taper", gold:true},
   {col:"#22d3ee", date:"Luglio–Agosto 2027", name:"Rebuild", detail:"22–50 km/sett · recovery + ricostruzione · Maratona Alpina GES Schio (sentimento)"},
 ];
 
@@ -1179,9 +1179,9 @@ var planState = { phase: 1, openWeek: null };
 // Aggiornato 17/10/2026: Trail del Cinghiale rinunciato, S7 scarico di fatto,
 // S8-S13 riprogrammate (cicli 2:1); S52 = 54 km (42 km di gara + richiami).
 var PLANNED_KM = [
-  14,14,14,22,30,33,18,36,40,22,44,48,26,52,57,62,17,24,70,76,
-  42,78,82,86,48,80,84,88,50,75,45,68,82,52,55,30,72,80,88,50,
-  82,86,88,50,35,55,25,42,50,30,40,54
+  14,14,14,22,30,33,18,36,40,22,44,48,26,52,57,62,17,24,27,30,
+  18,32,35,38,22,40,43,46,26,36,26,46,50,36,58,28,40,44,48,30,
+  52,56,60,42,30,55,25,42,50,30,40,54
 ];
 
 function mondayOnOrBefore(d) {
@@ -1443,40 +1443,6 @@ function panoramicaHTML(metrics) {
   );
 }
 
-// Promemoria da sviluppare nel dettaglio più avanti nel piano — per ora
-// solo il "cosa" e "quando", il contenuto vero (numeri, routine precise)
-// arriva insieme a Claude chat nelle finestre indicate. Fonte:
-// contesto-allenamento.md § "Da definire man mano".
-// Aggiornato 25/09/2026 — target gara 2027 = Eiger Ultra Trail E51 51K.
-var RACE_REMINDERS = [
-  {icon:"⏱️", title:"Strategia di gara Eiger E51", when:"Da costruire aprile-maggio 2027, dopo Malcesine 52K",
-   detail:"Verificare orario di partenza e profilo altimetrico preciso · pacing per sezione · FC target, non passo · mai spingere nei primi 20 km — sulla base della forma reale."},
-  {icon:"🎒", title:"Drop bag e ristori Eiger E51", when:"Da definire aprile 2027",
-   detail:"L'E51 è un loop da Grindelwald: logistica semplice, drop bag unica. Verificare i punti ristoro e testare la routine (max 5 min per ristoro) già a Malcesine."},
-];
-
-function raceRemindersHTML() {
-  var items = RACE_REMINDERS.map(function(r) {
-    return (
-      '<div class="milestone-row">' +
-        '<div style="font-size:18px;flex-shrink:0;width:22px;text-align:center">' + r.icon + '</div>' +
-        '<div>' +
-          '<div class="milestone-name">' + esc(r.title) + '</div>' +
-          '<div class="milestone-date" style="color:' + C.p6 + '">' + esc(r.when) + '</div>' +
-          '<div class="milestone-detail">' + esc(r.detail) + '</div>' +
-        '</div>' +
-      '</div>'
-    );
-  }).join("");
-  return (
-    '<div class="card">' +
-      '<div class="card-head"><span class="label">🏁 Da sviluppare prima della gara</span></div>' +
-      items +
-      '<div class="note">Non ancora dettagliato — lo costruiamo insieme più avanti nel piano, alle finestre indicate.</div>' +
-    '</div>'
-  );
-}
-
 function daysTo(dateStr) {
   return Math.max(0, Math.ceil((new Date(dateStr) - new Date()) / 86400000));
 }
@@ -1608,8 +1574,8 @@ function renderPhaseTabs() {
 }
 
 function renderPiano() {
-  // Countdown alla gara A: la prima settimana con badge 🏆 in W (oggi Eiger
-  // E51, S46) — prima era una data fissa 26/06/2027 (Lavaredo), rimasta
+  // Countdown alla gara A: la prima settimana con badge 🏆 in W (oggi la gara
+  // A ~51K da scegliere, S46 provvisoria) — prima era una data fissa 26/06/2027 (Lavaredo), rimasta
   // sbagliata dopo il cambio di obiettivo.
   var aRace = null;
   W.forEach(function(wk) {
@@ -1646,8 +1612,7 @@ function renderPiano() {
       '<div class="card-head"><span class="label">Milestone</span></div>' +
       milestones +
     '</div>' +
-    panoramicaHTML(metrics) +
-    raceRemindersHTML();
+    panoramicaHTML(metrics);
 }
 
 function renderBlocchi() {
@@ -1668,7 +1633,7 @@ function renderBlocchi() {
 // ============================================================
 
 // Aggiornato 25/09/2026 — roadmap dal file di contesto § "Roadmap UTMB 2032":
-// 2027 Eiger E51 (unica WS dell'anno) → 2028 LUT 80K garantita → 2029 Monte
+// 2027 gara ~51K da scegliere (ex Eiger E51, unica WS dell'anno) → 2028 LUT 80K garantita → 2029 Monte
 // Rosa 82K + una 100K → 2030 LUT 120K (sblocca Index 100M) → 2031 Val d'Aran
 // Major 100M + Grossglockner → UTMB 2032 con 27 stones (~52-55%).
 // Il file NON ha più la vecchia tabella generica "stones → probabilità"
@@ -1681,7 +1646,7 @@ var UTMB_PROB_DOUBLE = "~72-75%";
 
 var UTMB_ROADMAP = [
   {year: 2026, race: "—", gained: "0", total: 0, index: "50K (scade ago 2027)", note: "Anno di base"},
-  {year: 2027, race: "Eiger E51 · 51K (lug)", gained: "+2", total: 2, index: "50K WS", note: "A-race 2027"},
+  {year: 2027, race: "Gara ~51K (da scegliere, lug)", gained: "+2", total: 2, index: "50K WS", note: "Solo se è una gara WS da +2 stones: da verificare"},
   {year: 2028, race: "LUT 80K garantita (giu)", gained: "+3", total: 5, index: "100K WS", note: "Primo vero 80K+"},
   {year: 2029, race: "Monte Rosa 82K (lug)", gained: "+3", total: 8, index: "100K WS", note: ""},
   {year: 2029, race: "WS 100K gara 2 (tbd)", gained: "+3", total: 11, index: "100K WS", note: ""},
@@ -1720,7 +1685,7 @@ function renderUtmb() {
       '<div class="param-l" style="margin-bottom:4px">UTMB INDEX</div>' +
       '<div style="font-size:26px;font-weight:900;color:' + C.p6 + '">503</div>' +
       '<div class="param-sub">categoria 50K · scade 1 agosto 2027</div>' +
-      '<div class="note" style="padding:6px 0 0">Prossimo refresh con Eiger E51 51K (lug 2027, +2 stones). La categoria 100K arriva con la LUT 80K (giu 2028), la 100M con la LUT 120K (giu 2030).</div>' +
+      '<div class="note" style="padding:6px 0 0">Prossimo refresh con la gara A ~51K (lug 2027, da scegliere: Eiger saltato; +2 stones solo se è una WS). La categoria 100K arriva con la LUT 80K (giu 2028), la 100M con la LUT 120K (giu 2030).</div>' +
     '</div></div>' +
 
     '<div class="card">' +
@@ -1834,7 +1799,7 @@ var SA_CORSI = [
     x: "Sci in salita e discesa su neve varia, ARTVA, nivologia. Le uscite del corso valgono come lungo nel piano." },
   { code: "ARTVA", nome: "Corso neve e valanghe / ARTVA-pala-sonda", quando: "Inverno 2026-27",
     x: "Ricerca ARTVA e autosoccorso in valanga: è un requisito d'ingresso." },
-  { code: "AR1", nome: "Arrampicata su vie lunghe (corso CAI o guida)", quando: "Estate 2027, dopo l'Eiger (agosto-ottobre)",
+  { code: "AR1", nome: "Arrampicata su vie lunghe (corso CAI o guida)", quando: "Estate 2027, dopo la gara A (agosto-ottobre)",
     x: "Il tuo grado c'è già; mancano capocordata in ambiente, soste, doppie e manovre di corda." },
   { code: "AG1", nome: "Alpinismo su ghiaccio base (CAI) o giornata con guida", quando: "Fine estate 2027",
     x: "Ramponi, picozza e ancoraggi su ghiaccio: copre il requisito dei ramponi su misto e neve." },
@@ -1856,7 +1821,7 @@ var SA_STAGIONI = [
     items: [
       { t: "Scialpinismo di primavera", x: "Neve trasformata e giornate lunghe nelle Dolomiti: uscite più lunghe per chiudere la stagione, con partenza all'alba." },
       { t: "Ripresa dell'arrampicata, senza fretta", x: "Falesie e vie lunghe facili in Prealpi (Piccole Dolomiti, Carega, Pasubio) per ritrovare movimento e manovre di corda. Niente di impegnativo nelle 2 settimane prima di una gara." } ] },
-  { ico: "☀️", nome: "Estate · luglio-settembre", intro: "Dopo l'Eiger (17-18 luglio 2027) c'è la finestra giusta: blocco Rebuild, meno carico di corsa.",
+  { ico: "☀️", nome: "Estate · luglio-settembre", intro: "Dopo la gara A (luglio 2027, da scegliere) c'è la finestra giusta: blocco Rebuild, meno carico di corsa.",
     items: [
       { t: "Vie lunghe in Dolomiti di difficoltà moderata", x: "Da capocordata su vie ben attrezzate o con compagno esperto o guida: Cinque Torri (zona Cortina), Torri del Vajolet e Catinaccio, Gruppo del Sella. È il cuore del requisito 'capocordata su itinerario alpinistico'." },
       { t: "Una giornata su ghiacciaio, con guida o corso AG1", x: "Ramponi, cordata e manovre di crepaccio: copre il requisito dei ramponi su misto e neve." } ] },
@@ -1868,7 +1833,7 @@ var SA_STAGIONI = [
 
 var SA_PERCORSO = [
   { q: "Inverno 2026-27", t: "Iscrizione al CAI · corso SA1 + ARTVA · prima stagione di scialpinismo (10-15 uscite)" },
-  { q: "Primavera-estate 2027", t: "Piano corsa in primo piano (Malcesine, Eiger 17-18 lug) · arrampicata solo leggera · dopo l'Eiger: vie lunghe e ghiaccio" },
+  { q: "Primavera-estate 2027", t: "Piano corsa in primo piano (Malcesine, poi la gara A da scegliere) · arrampicata solo leggera · dopo la gara A: vie lunghe e ghiaccio" },
   { q: "Inverno 2027-28", t: "Seconda stagione di scialpinismo · curriculum con 2 inverni e 1 estate documentati" },
   { q: "Primavera 2028", t: "Domanda alla stazione con il curriculum · verifica d'ingresso V/1 (2 giorni: roccia in estate, neve in inverno)" },
   { q: "Dopo V/1", t: "Moduli O.S.A. entro 2 anni (~10 giorni) e verifica finale: operativo verso il 2029-30 (stima mia)" }
