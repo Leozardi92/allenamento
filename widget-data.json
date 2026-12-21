@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-21T19:05:58",
+  "generated_at": "2026-12-21T19:10:15",
   "phase_label": "Base · sett. 14/18",
   "plan_status": "active",
   "next_workout": {
     "date": "2026-12-21#0",
     "day_label": "S17",
-    "type": "run",
-    "label": "Hill Sprints dimezzati · 6 km tot",
-    "extra": "5×18 sec MAX · 2-3 min recupero · FC<141 fuori dagli sprint · metà reps (scarico)"
+    "type": "gym",
+    "label": "💪 Scheda A ridotta",
+    "extra": "Scheda A ridotta (scarico): Pendulum squat 2×6 + Step-up 2×6/gamba, carichi −30%"
   },
   "key_workout": {
     "date": "2026-12-21#3",
     "day_label": "S17",
     "type": "trail",
-    "label": "Trail 17 km",
-    "extra": "~700m D+ · FC<135 · scarico"
+    "label": "Trail 8 km",
+    "extra": "~300m D+ · FC<135 · cammina le salite · corsa continua max 8 km (ITB)"
   },
   "week": {
-    "planned_km": 34,
+    "planned_km": 17,
     "actual_km": 0.0
   },
   "next_race": {
