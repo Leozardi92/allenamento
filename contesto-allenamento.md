@@ -23,7 +23,9 @@ Dashboard: https://leozardi92.github.io/allenamento/
 | Timeframe | Obiettivo |
 |---|---|
 | Set 2026 | Restart · Test AeT/AnT ✅ · Lotteria Lavaredo 2027 (non estratto) |
-| Lug 2027 | **Eiger Ultra Trail E51 51K** · A-race WS 2027 (+2 stones) |
+| Mar 2027 | Dolomiti Beer Trail 24K (sab 27/03) · C-race con la fidanzata |
+| Mag 2027 | ASICS Malcesine Baldo Trail 52K (1/05) · B-race |
+| Lug 2027 | **Gara A ~51K — DA SCEGLIERE** · l'Eiger E51 è saltato (21/12/2026) · +2 stones solo se è una WS |
 
 | Giu 2028 | **Lavaredo 80K garantita** (2 anni non estratto → priority registration) |
 | 2029 | 2 gare WS 100K · accumulo stones |
@@ -40,7 +42,7 @@ Dashboard: https://leozardi92.github.io/allenamento/
 ## Obiettivo — Soccorso Alpino (CNSAS Veneto)
 
 Dal 14/11/2026 Leonardo vuole entrare nel Soccorso Alpino (Operatore di Soccorso Alpino, O.S.A.) **in aggiunta** al piano di corsa, che resta invariato
-(A-race Eiger E51). La corsa è la base di tutto; arrampicata e scialpinismo si costruiscono in parallelo. Percorso e curriculum: tab **Soccorso** della dashboard.
+(gara A ~51K da scegliere; Eiger E51 saltato). La corsa è la base di tutto; arrampicata e scialpinismo si costruiscono in parallelo. Percorso e curriculum: tab **Soccorso** della dashboard.
 
 **Requisiti d'ingresso** (Piano Formativo Regionale CNSAS Veneto, griglia G/1, ed. 2016 — confermati dalla stazione il 14/11/2026), domanda tramite la Stazione:
 - Età 18-45 · visita medico-sportiva agonistica · iscrizione al CAI · curriculum alpinistico e scialpinistico degli **ultimi 3 anni**
@@ -51,8 +53,8 @@ Dal 14/11/2026 Leonardo vuole entrare nel Soccorso Alpino (Operatore di Soccorso
 
 **Come si incastra nel piano:**
 - Scialpinismo = alternativa equivalente al lungo di corsa (ott 2026 - mar 2027): ogni uscita conta per il piano e per il curriculum.
-- Arrampicata ripresa dopo l'Eiger (agosto 2027, blocco Rebuild); poco prima di una gara niente uscite impegnative.
-- Corsi CAI proposti: SA1 + ARTVA nell'inverno 2026-27; arrampicata/alpinismo/ghiaccio dopo l'Eiger.
+- Arrampicata ripresa dopo la gara A (agosto 2027, blocco Rebuild); poco prima di una gara niente uscite impegnative.
+- Corsi CAI proposti: SA1 + ARTVA nell'inverno 2026-27; arrampicata/alpinismo/ghiaccio dopo la gara A.
 - Stima (non della stazione): domanda nella primavera 2028, operativo verso il 2029-30.
 - Registro: `dashboard-data/soccorso-registro.json`, alimentato dalle attività Strava di scialpinismo e arrampicata e dalle uscite che Leonardo comunica (data, luogo, tipo, dislivello, grado, ruolo).
 
@@ -67,7 +69,7 @@ La preparazione fisica punta al 2030. Le stones e la lotteria si completano nel 
 
 | Anno | Gara WS | Cat. | +Stones | Cumulo | Note |
 |---|---|---|---|---|---|
-| 2027 | Eiger E51 · 51K (lug) | **50K** WS | +2 | **2** | A-race 2027 |
+| 2027 | Gara ~51K (da scegliere, lug) | **50K** WS (da verificare) | +2 se è una WS | **2** | Gara A 2027 · Eiger E51 saltato il 21/12/2026 |
 | 2028 | LUT 80K garantita (giu) | **100K** WS | +3 | **5** | Primo vero 80K+ |
 | 2029 | Monte Rosa 82K (lug) | **100K** WS | +3 | **8** | |
 | 2029 | WS 100K gara 2 (tbd) | **100K** WS | +3 | **11** | |
@@ -87,7 +89,7 @@ Con doppio tentativo 2032+2033: **~72-75%**
 
 ### 2026 — Gara d'autunno
 
-**Trail dello Shamano 45K · 1800m D+ · sentiero tecnico · domenica 22 novembre 2026** (S12). 45 km = 88% dell'Eiger.
+**Trail dello Shamano 45K · 1800m D+ · sentiero tecnico · domenica 22 novembre 2026** (S12). 45 km = 88% di una 51K.
 - Tempo stimato: ~6h30 con la formula dei tuoi lunghi (0,105 h/km + 0,001 h/m D+), ma su sentiero tecnico conta 7-8 h: pianifica nutrizione e acqua per quel tempo (circa 300-400 g di CHO) e verifica l'orario di partenza e il materiale obbligatorio.
 - Scelta di Leonardo (04/11/2026) al posto del Trail delle Bregonze 25K (15 novembre, non lo fa più) e del Trail del Cinghiale 35K (30-31 ottobre, rinunciato il 17/10).
 - Per la distanza è la gara più lunga prima di aprile e supera il 60-80% previsto per una B-race: **trattata come una B-race leggera**, non come una C-race "train through". Settimana di gara senza Hill Sprints né ME, palestra Giorno 2 (solo upper), solo easy nei 3 giorni prima; poi S13 di scarico.
@@ -102,13 +104,13 @@ Con doppio tentativo 2032+2033: **~72-75%**
 
 | Mese | Gara | WS | Cat. | Stones | Note |
 |---|---|---|---|---|---|
-| Aprile | DBT 24K con fidanzata | ❌ | — | 0 | Sentimento · C-race · train through |
+| Marzo | DBT 24K con fidanzata · **sab 27/03/2027** (S30) | ❌ | — | 0 | Sentimento · C-race · train through |
 | Maggio | ASICS Malcesine Baldo Trail 52K | ❌ | Index | 0 | Index refresh · B-race · terreno casa |
-| Luglio | **Eiger Ultra Trail E51 · 51K · Grindelwald CH** | ✅ | 50K WS | +2 | **A-race principale** · 3450mD+ · loop |
+| Luglio | **Gara A ~51K — DA SCEGLIERE** (S46, data provvisoria) | da verificare | 50K WS? | +2? | **A-race principale** · Eiger E51 saltato (21/12/2026) · da decidere dopo Malcesine con la forma reale |
 | Settembre | Maratona Alpina GES Schio 42K | ❌ | — | 0 | Non-competitiva · sentimento |
 | Novembre | Puglia 100K Le Maioliche 85K | ✅ | 100K | +3 | **A-race autunno** |
 
-DBT 24K scelta rispetto al 55K per la prossimità con Malcesine (4 settimane) —
+DBT 24K scelta rispetto al 55K per la prossimità con Malcesine (5 settimane) —
 fare 55K comprometterebbe entrambe le gare. Il 24K è un long trail con la fidanzata.
 
 ### Gare di sentimento
@@ -117,9 +119,9 @@ fare 55K comprometterebbe entrambe le gare. Il 24K è un long trail con la fidan
 - 42km · 3150m D+ · Schio → Pian delle Fugazze · non competitiva · zero costo
 - Piano: settembre 2027 (S52)
 
-**DBT Dolomiti Beer Trail 24K · aprile 2027**
+**DBT Dolomiti Beer Trail 24K · sabato 27 marzo 2027 (S30)**
 - Con la fidanzata · gara di cuore · C-race train through
-- Distanza 24K scelta invece del 55K per la prossimità con Malcesine (4 sett dopo)
+- Distanza 24K scelta invece del 55K per la prossimità con Malcesine (5 sett dopo)
 
 ### Gare future da valutare anno per anno
 
@@ -132,7 +134,7 @@ fare 55K comprometterebbe entrambe le gare. Il 24K è un long trail con la fidan
 
 | Anno | Gara principale | Altre gare | WS Stones |
 |---|---|---|---|
-| 2027 | **Eiger E51 51K** (lug) | DBT 24K · Malcesine 52K · Maratona Alpina | +2 → tot 2 |
+| 2027 | **Gara A ~51K (da scegliere)** (lug) | DBT 24K · Malcesine 52K · Maratona Alpina | +2 se WS → tot 2 |
 | 2028 | **LUT 80K garantita** (giu) | Lessinia LR o altra WS | +3 → tot 9 |
 | 2029 | 2 gare WS 100K | tbd | +6 → tot 15 |
 | 2030 | **LUT 120K** → INDEX 100M 🏆 | — | +5 → tot 20 |
@@ -240,7 +242,7 @@ Il Restart ha fatto quello che doveva fare:
 - NON usare valori hardcodati vecchi (141/153/156/161/170) — quelli erano stime pre-test
 
 **10% Test ADS:** gap AeT-AnT = 159-147 = 12 bpm = **7.5%** → NO ADS confermato ✅
-Da rifare: test AeT S17 (dic 2026) · test AnT S25 (gen 2027)
+Da rifare: test AeT #3 in S24 (rimandato da S16: corsa ferma) · test AnT #2 in S28
 
 **Test periodici:**
 - AeT: ogni 4-6 settimane · file Garmin test_AeT.fit
@@ -275,7 +277,8 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 **Le sessioni della settimana (per tipo):**
 - **Lungo** (sessione chiave) — da ottobre 2026 a marzo 2027 con alternative equivalenti corsa/bici/scialpinismo (vedi "Lunghi — alternative equivalenti")
 - **Hill Sprints** (1x) — da S5 su pendenza 12%; nelle prime settimane (S1-3) corsa qualità
-- **Palestra: Scheda A (gambe) e Scheda B (parte superiore + core)** — 2 sedute tra S14 e S20 (A + B), 1 seduta altrove (A)
+- **Palestra: Scheda A (gambe) e Scheda B (parte superiore + core)** — A + B tra S14 e S21 (da S19 la B è la B corta), 1 seduta altrove (A corta)
+- **Scala infinita Z2 / Z3-4** (da S19, inverno): sessione di dislivello in palestra al posto della corsa al buio — vedi "Scala infinita — dislivello in palestra"
 - **ME su scala infinita** (1x) — Base: sessione dedicata + core breve; Specifico (in prova): subito dopo la palestra
 - **Easy Z1** (1-2 uscite) + DH pick-up
 - **Hiking di recovery** (Base, quando previsto)
@@ -294,7 +297,7 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 
 **Settimana B (Base):**
 - Hill Sprints (8 km tot incl. warm-up/cool-down)
-- Palestra: Scheda A + Scheda B (2 sedute tra S14 e S20)
+- Palestra: Scheda A + Scheda B (A + B tra S14 e S21; da S19 B corta) · scala infinita Z2 (S19+)
 - Easy Z1 7-9 km + 3×150m DH pick-up (opzionale)
 - ME workout su scala infinita in palestra (zaino 5-8 kg) + core breve
 - Lungo Z1 (30-50% km sett) + DH pick-up
@@ -315,7 +318,7 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 - No ME, no Zone 3-4
 - Niente hiking di recovery, easy ridotte
 
-**Settimana T (Taper — S45 pre-Eiger):**
+**Settimana T (Taper — S44-S45 pre-gara A):**
 - -25% volume rispetto alla settimana precedente
 - Mantieni qualità ma riduci volume
 - Niente nuovi stimoli
@@ -347,7 +350,7 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 - Discesa lenta (3") su tutti gli esercizi di gamba; nei primi 2 giorni carichi leggeri (dolori muscolari)
 - La Scheda A non va il giorno prima del lungo
 - ME su scala infinita: dedicato nel Base, subito dopo la Scheda A nello Specifico (in quel caso salta il riscaldamento sulla scala); dove non c'è ME si possono aggiungere 10-12' di scala a FC < 135 a fine Scheda A, mai il giorno prima del lungo
-- Tra S14 e S20: A + B. Altrove: A (la B è facoltativa). Scarico: A ridotta. Pre-gara: B corta
+- Tra S14 e S21: A + B (da S19 la B è la B corta). Altrove: A corta (la B è facoltativa). Scarico: A ridotta. Pre-gara: B corta
 - Dopo il ME dedicato del Base: core breve (plank laterale, dead bug, Pallof press)
 
 **Periodizzazione palestra:**
@@ -359,15 +362,16 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 
 ---
 
-## Progressione Long Trail — da S4 a S46 (Eiger)
+## Progressione Long Trail — da S4 a S46 (gara A)
 
-**Due checkpoint al 75%** (il checkpoint pre-Cinghiale è decaduto: gara rinunciata il 17/10/2026):
-- Pre-Malcesine (S33): lungo 1 **39 km / 2400m D+** = 75% di 52K ✅
-- Pre-Eiger (S43): lungo 1 **40 km** (b2b con lungo 2 da 25 km = **65 km / 4600m D+** totali) = 78% di 51K (Eiger) ✅ — checkpoint sul solo lungo 1, il back-to-back è la modalità con cui si accumula volume in sicurezza (stesso metodo usato per Malcesine)
+**Piano ricalcolato il 21/12/2026** (corsa ferma dal 9/11, niente corsa al buio): i volumi sono molto sotto il piano originale e i checkpoint al 75% sono rivisti.
 
-Il lungo parte da **15 km / 500m D+ (S4)**
-e arriva al picco back-to-back di 40+25 km = 65 km (S43).
-Il b2b copre il 74% del volume settimanale — dentro il range 60-80% del libro.
+- Pre-Malcesine (S33): **back-to-back 25 + 13 = 38 km / 1700m D+** = 73% di 52K (il lungo singolo da 39 km del piano vecchio non c'è più). Il lungo singolo più lungo è 25 km: Malcesine (52 km, 3500m D+) va corsa in modo conservativo, FC < 147, camminando le salite.
+- Pre-gara A (S43): lungo 1 **32 km / 2000m D+** + lungo 2 **16 km / 700m D+** = **48 km / 2700m D+** in due giorni = 94% di una 51K sul b2b, ma solo 63% sul lungo 1: il b2b è la modalità con cui si accumula volume in sicurezza, ma se la gara scelta ha molto più dislivello va rivalutato.
+
+Il lungo riparte da **8 km / 300m D+ (S17)** e arriva al picco back-to-back di 32+16 km = 48 km (S43).
+Il b2b copre il 75-80% del volume settimanale — dentro il range 60-80% del libro.
+Il volume resta **sotto** il range del libro (80-88 km/sett per una 50K): scelta consapevole (tempo, buio, ITB) — il dislivello lo recupera la scala infinita.
 
 **BASE (S4-S21): un solo lungo a settimana**
 
@@ -383,44 +387,44 @@ Il b2b copre il 74% del volume settimanale — dentro il range 60-80% del libro.
 | S11 | 24 km | 1000m | Ultimo lungo prima dello Shamano · prova CHO 40-50 g/ora |
 | S12 | **GARA 45K** | **1800m (tecnico)** | **Trail dello Shamano · dom 22 nov** |
 | S13 R | 14 km | 500m | Scarico |
-| S14 | 26 km | 1000m | |
-| S15 | 28 km | 1200m | |
-| S16 | 30 km | 1400m | |
-| S17 R | 17 km | 700m | Scarico + Test AeT |
-| S18 | 30 km | 1400m | |
-| S19 | 32 km | 1600m | |
-| S20 | 34 km | 1800m | |
-| S21 R | 20 km | 800m | Scarico |
+| S14 | 26 km | 1000m | Non eseguita (corsa ferma) |
+| S15 | 28 km | 1200m | Non eseguita (corsa ferma) |
+| S16 | 30 km | 1400m | Non eseguita (corsa ferma) · Test AeT #3 rimandato a S24 |
+| S17 R | 8 km | 300m | **Ripartenza** · continua max 8 km (ITB) |
+| S18 | 9 km | 350m | Ripartenza |
+| S19 | 10 km | 400m | Scala infinita Z2 + ME |
+| S20 | 11 km | 450m | |
+| S21 R | 8 km | 300m | Scarico |
 
 **SPECIFICO (S22-S45): back-to-back (due lunghi in giorni consecutivi)**
 
 | Sett | Lungo 1 | D+ L1 | Lungo 2 | D+ L2 | B2B tot | Note |
 |---|---|---|---|---|---|---|
-| S22 | 28 km | 1200m | 14 km | 500m | 42 km | Primo b2b |
-| S23 | 30 km | 1400m | 16 km | 600m | 46 km | |
-| S24 | 33 km | 1600m | 18 km | 700m | 51 km | |
-| S25 R | 18 km | 700m | 10 km | 400m | 28 km | Scarico |
-| S26 | 33 km | 1800m | 18 km | 700m | 51 km | |
-| S27 | 35 km | 2000m | 20 km | 800m | 55 km | |
-| S28 PICCO1 | 37 km | 2200m | 22 km | 900m | **59 km** | |
-| S29 R | 22 km | 900m | 12 km | 500m | 34 km | Scarico |
-| S30 | 33 km | 2000m | 18 km | 800m | 51 km | |
-| S31 | **DBT 24K** | 1400m | — | — | C-race | Train through |
-| S32 | 30 km | 1800m | 16 km | 700m | 46 km | |
-| S33 | **39 km** | **2400m** | 19 km | 900m | 58 km | **75% Malcesine ✅** |
-| S34 taper | 20 km | 900m | — | — | solo lungo 1 | No b2b pre-gara |
-| S35 | **GARA 52K** | **3541m** | — | — | **Malcesine** | |
-| S36 R | 18 km | 700m | — | — | solo lungo 1 | Recovery |
-| S37 | 30 km | 2000m | 17 km | 800m | 47 km | |
-| S38 | 35 km | 2400m | 20 km | 900m | 55 km | |
-| S39 | 38 km | 2800m | 22 km | 1100m | 60 km | Picco intermedio |
-| S40 R | 22 km | 1000m | 13 km | 500m | 35 km | Scarico |
-| S41 | 36 km | 2800m | 20 km | 1100m | 56 km | |
-| S42 | 38 km | 3000m | 22 km | 1200m | 60 km | |
-| S43 PICCO2 | **40 km** | **3200m** | **25 km** | **1400m** | **65 km / 4600m** | **78% Eiger (lungo 1) ✅** |
-| S44 R | 22 km | 1000m | 13 km | 500m | 35 km | Scarico |
-| S45 taper | 18 km | 800m | — | — | solo lungo 1 | Taper |
-| **S46** | **EIGER E51 51K** | **3450m** 🏔️ | | | | |
+| S22 | 12 km | 500m | 6 km | 200m | 18 km | Primo b2b |
+| S23 | 14 km | 600m | 7 km | 250m | 21 km |  |
+| S24 | 14 km | 600m | 7 km | 250m | 21 km | Test AeT #3 |
+| S25 R | 10 km | 350m | 5 km | 150m | 15 km | Scarico |
+| S26 | 17 km | 750m | 9 km | 350m | 26 km |  |
+| S27 | 19 km | 850m | 10 km | 400m | 29 km |  |
+| S28 PICCO inv. | 18 km | 800m | 11 km | 450m | 29 km | Test AnT #2 |
+| S29 R | 12 km | 450m | 6 km | 200m | 18 km | Scarico |
+| S30 | **DBT 24K** | 1400m | — | — | C-race | Sab 27/03 · train through |
+| S31 R | 10 km | 350m | — | — | solo lungo 1 | Recovery |
+| S32 | 22 km | 1000m | 12 km | 450m | 34 km |  |
+| S33 | **25 km** | **1200m** | 13 km | 500m | **38 km / 1700m** | **73% Malcesine** (b2b) · ultimo b2b lungo |
+| S34 taper | 18 km | 800m | — | — | solo lungo 1 | No b2b pre-gara |
+| S35 | **GARA 52K** | **3541m** | — | — | **Malcesine** | Sab 1/05 |
+| S36 R | 12 km | 450m | — | — | solo lungo 1 | Recovery |
+| S37 | 20 km | 900m | 10 km | 350m | 30 km | Ripresa b2b |
+| S38 | 22 km | 1100m | 11 km | 400m | 33 km |  |
+| S39 | 24 km | 1300m | 12 km | 450m | 36 km |  |
+| S40 R | 14 km | 500m | 7 km | 250m | 21 km | Scarico |
+| S41 | 27 km | 1500m | 14 km | 550m | 41 km |  |
+| S42 | 29 km | 1700m | 15 km | 600m | 44 km |  |
+| S43 PICCO2 | **32 km** | **2000m** | **16 km** | **700m** | **48 km / 2700m** | **Picco 2** · lungo 1 = 63% di 51K · b2b = 94% |
+| S44 T1 | 20 km | 800m | 10 km | 350m | 30 km | Taper 1 |
+| S45 T2 | 18 km | 800m | — | — | solo lungo 1 | Taper |
+| **S46** | **GARA A ~51K** | da scegliere | | | | Data provvisoria (lug 2027) · Eiger E51 saltato |
 
 ---
 
@@ -435,9 +439,10 @@ Leonardo sceglie quale fare; sulla dashboard la spunta ✅ c'è con qualunque de
 - **Bici:** 1,3 × T (niente impatto né discesa: serve più tempo per lo stesso stress) · ~350 m D+/h · tetto 5h30, oltre non è più equivalente
 - FC sempre < 147 bpm (AeT), ultimi 20 min fino all'AeT · CHO ogni 40 min come nel trail
 - Nel back-to-back vale per ciascuno dei due lunghi, ma i due giorni restano consecutivi
-- Nella settimana di gara (S12) il lungo è la gara: nessuna alternativa
+- Nella settimana di gara (S12, S30) il lungo è la gara: nessuna alternativa
+- Dal 27/03/2027 (DBT, fine inverno) le alternative non sono più previste: il lungo è di corsa
 
-**Nota di coaching (consiglio, non regola):** bici e sci non allenano impatto ed eccentrico in discesa. Con l'Eiger a luglio, conviene
+**Nota di coaching (consiglio, non regola):** bici e sci non allenano impatto ed eccentrico in discesa. Con la gara A a luglio, conviene
 che almeno un lungo ogni due settimane resti in corsa; le alternative servono per le settimane in cui il lavoro, il tempo o l'ITB lo impediscono.
 
 | Settimana | Corsa | Bici | Scialpinismo |
@@ -449,29 +454,27 @@ che almeno un lungo ogni due settimane resti in corsa; le alternative servono pe
 | S14 | 26 km · 1000m D+ | 4h50 · ~1700m D+ | 3h45 · ~3000m D+ |
 | S15 | 28 km · 1200m D+ | 5h25 · ~1900m D+ | 4h10 · ~3350m D+ |
 | S16 | 30 km · 1400m D+ | 5h30 · ~1900m D+ | 4h35 · ~3650m D+ |
-| S17 | 17 km · 700m D+ | 3h15 · ~1150m D+ | 2h30 · ~2000m D+ |
-| S18 | 30 km · 1400m D+ | 5h30 · ~1900m D+ | 4h35 · ~3650m D+ |
-| S19 | 32 km · 1600m D+ | 5h30 · ~1900m D+ | 5h00 · ~4000m D+ |
-| S20 | 34 km · 1800m D+ | 5h30 · ~1900m D+ | 5h20 · ~4250m D+ |
-| S21 | 20 km · 800m D+ | 3h45 · ~1300m D+ | 2h55 · ~2350m D+ |
-| S22 · lungo 1 | 28 km · 1200m D+ | 5h25 · ~1900m D+ | 4h10 · ~3350m D+ |
-| S22 · lungo 2 | 14 km · 500m D+ | 2h35 · ~900m D+ | 2h00 · ~1600m D+ |
-| S23 · lungo 1 | 30 km · 1400m D+ | 5h30 · ~1900m D+ | 4h35 · ~3650m D+ |
-| S23 · lungo 2 | 16 km · 600m D+ | 3h00 · ~1050m D+ | 2h15 · ~1800m D+ |
-| S24 · lungo 1 | 33 km · 1600m D+ | 5h30 · ~1900m D+ | 5h05 · ~4050m D+ |
-| S24 · lungo 2 | 18 km · 700m D+ | 3h20 · ~1150m D+ | 2h35 · ~2050m D+ |
-| S25 · lungo 1 | 18 km · 700m D+ | 3h20 · ~1150m D+ | 2h35 · ~2050m D+ |
-| S25 · lungo 2 | 10 km · 400m D+ | 1h55 · ~650m D+ | 1h25 · ~1150m D+ |
-| S26 · lungo 1 | 33 km · 1800m D+ | 5h30 · ~1900m D+ | 5h15 · ~4200m D+ |
-| S26 · lungo 2 | 18 km · 700m D+ | 3h20 · ~1150m D+ | 2h35 · ~2050m D+ |
-| S27 · lungo 1 | 35 km · 2000m D+ | 5h30 · ~1900m D+ | 5h40 · ~4550m D+ |
-| S27 · lungo 2 | 20 km · 800m D+ | 3h45 · ~1300m D+ | 2h55 · ~2350m D+ |
-| S28 · lungo 1 | 37 km · 2200m D+ | 5h30 · ~1900m D+ | 6h05 · ~4850m D+ |
-| S28 · lungo 2 | 22 km · 900m D+ | 4h10 · ~1450m D+ | 3h15 · ~2600m D+ |
-| S29 · lungo 1 | 22 km · 900m D+ | 4h10 · ~1450m D+ | 3h15 · ~2600m D+ |
-| S29 · lungo 2 | 12 km · 500m D+ | 2h15 · ~800m D+ | 1h45 · ~1400m D+ |
-| S30 · lungo 1 | 33 km · 2000m D+ | 5h30 · ~1900m D+ | 5h30 · ~4400m D+ |
-| S30 · lungo 2 | 18 km · 800m D+ | 3h30 · ~1200m D+ | 2h40 · ~2150m D+ |
+| S17 | 8 km · 300m D+ | 1h30 · ~500m D+ | 1h10 · ~900m D+ |
+| S18 | 9 km · 350m D+ | 1h40 · ~600m D+ | 1h20 · ~1050m D+ |
+| S19 | 10 km · 400m D+ | 1h55 · ~650m D+ | 1h25 · ~1150m D+ |
+| S20 | 11 km · 450m D+ | 2h05 · ~750m D+ | 1h35 · ~1300m D+ |
+| S21 | 8 km · 300m D+ | 1h30 · ~500m D+ | 1h10 · ~900m D+ |
+| S22 · lungo 1 | 12 km · 500m D+ | 2h15 · ~800m D+ | 1h45 · ~1400m D+ |
+| S22 · lungo 2 | 6 km · 200m D+ | 1h05 · ~400m D+ | 0h50 · ~650m D+ |
+| S23 · lungo 1 | 14 km · 600m D+ | 2h40 · ~950m D+ | 2h05 · ~1650m D+ |
+| S23 · lungo 2 | 7 km · 250m D+ | 1h15 · ~450m D+ | 1h00 · ~800m D+ |
+| S24 · lungo 1 | 14 km · 600m D+ | 2h40 · ~950m D+ | 2h05 · ~1650m D+ |
+| S24 · lungo 2 | 7 km · 250m D+ | 1h15 · ~450m D+ | 1h00 · ~800m D+ |
+| S25 · lungo 1 | 10 km · 350m D+ | 1h50 · ~650m D+ | 1h25 · ~1100m D+ |
+| S25 · lungo 2 | 5 km · 150m D+ | 0h55 · ~300m D+ | 0h40 · ~550m D+ |
+| S26 · lungo 1 | 17 km · 750m D+ | 3h20 · ~1150m D+ | 2h30 · ~2050m D+ |
+| S26 · lungo 2 | 9 km · 350m D+ | 1h40 · ~600m D+ | 1h20 · ~1050m D+ |
+| S27 · lungo 1 | 19 km · 850m D+ | 3h40 · ~1300m D+ | 2h50 · ~2300m D+ |
+| S27 · lungo 2 | 10 km · 400m D+ | 1h55 · ~650m D+ | 1h25 · ~1150m D+ |
+| S28 · lungo 1 | 18 km · 800m D+ | 3h30 · ~1200m D+ | 2h40 · ~2150m D+ |
+| S28 · lungo 2 | 11 km · 450m D+ | 2h05 · ~750m D+ | 1h35 · ~1300m D+ |
+| S29 · lungo 1 | 12 km · 450m D+ | 2h15 · ~800m D+ | 1h45 · ~1350m D+ |
+| S29 · lungo 2 | 6 km · 200m D+ | 1h05 · ~400m D+ | 0h50 · ~650m D+ |
 
 ---
 
@@ -492,9 +495,10 @@ Situazione Leonardo: pendenza max vicino casa = 12%. Adattamento: sprint più lu
 
 **Progressione:**
 - S5-12: 8 × 15 sec
-- S13-24: 10 × 18 sec
-- S25-38: 10 × 20 sec
-- S39-40 (Taper): 5 × 15 sec
+- Ripartenza invernale (S18-S21): 5-6 × 8-10 sec (ITB) · S21 metà dose
+- S22-S36: 7-10 × 10-15 sec (sulla scala infinita a ritmo massimo se non c'è salita di giorno) · scarichi e S30-S31 a metà dose
+- S37-S43: 8-10 × 20 sec all'aperto
+- Taper (S44-S45): 5 × 15 sec
 
 ---
 
@@ -514,7 +518,7 @@ Rivalutare al Verdict Base (S21) e dopo Malcesine (S36).
 Il lungo resta senza ME integrato; l'hiking resta recovery.
 
 **Specifico (S22-S43):** **subito dopo la palestra** (stessa uscita): 30 min sulla scala infinita con zaino 8 kg.
-La sessione Z3-4 è separata. ME saltato nelle settimane R, nella settimana del test AnT, nella settimana di gara C (S31), in S34-S35 (B-race) e nel Taper (S44+).
+La sessione Z3-4 è separata. ME saltato nelle settimane R, nelle settimane di test (S24, S28), nella settimana di gara C (S30) e in quella dopo (S31), in S34-S36 (B-race) e nel Taper (S44+).
 
 ### Come fare il ME — istruzioni complete
 
@@ -551,13 +555,27 @@ Segnale giusto: **gambe che bruciano · respiro controllato.**
 ### Progressione ME
 - S5-8: 20 min (zaino 5-7 kg · S5-S7 fatti all'aperto, da S8 sulla scala infinita)
 - S9-16: 25 min · zaino 7-8 kg · aumenta la velocità a pari FC
-- S17-20: 30 min · zaino 8 kg
+- S18: 20 min · zaino 5 kg (ripresa) · S19-S20: 25 min · zaino 7 kg
 - S22-S43: 30 min · zaino 8 kg · subito dopo la palestra · IN PROVA (si toglie se non serve)
 - S44+ (Taper/Rebuild): niente ME
 
 ---
 
-## Back-to-Back — Cos'è e Perché (da S21)
+## Scala infinita — dislivello in palestra (dal 21/12/2026)
+
+**Perché:** Leonardo non vuole correre al buio d'inverno (decisione del 21/12/2026). Invece di forzare le uscite serali, il dislivello nelle gambe si fa in palestra sulla scala infinita; la corsa resta nel weekend, di giorno. I volumi di corsa dell'inverno sono quindi bassi (17 → 50 km/sett) e la scala copre una parte del lavoro specifico.
+
+**Tre usi (oltre al ME, che resta com'è):**
+- **Salita Z2** (S19-S21, S25, S29-S31, S34, S36): 10 min riscaldamento lento + 30-45 min continui a **FC 130-146** (sotto l'AeT 147) + 5 min defaticamento. Zaino leggero o niente. Obiettivo ~300-450 m D+ (stima: la macchina conta i "piani", ~3 m ciascuno). È il lavoro che sostituisce una corsa serale facile con dislivello.
+- **Qualità Z3-4** (S22, S23, S26, S27, S32, S33): 10 min riscaldamento + 5-6 × 4-5 min a **FC 153-158** (Z3 alta, sotto l'AnT 159) con 2 min di recupero lento + 8 min defaticamento. Sostituisce la seduta di ripetute di corsa al buio.
+- **Hill Sprints**: all'aperto di giorno; se non è possibile, sulla scala a ritmo massimo (o tapis 12-15%).
+
+**Regole:** mai il giorno prima del lungo né lo stesso giorno di un'altra sessione dura; non nelle settimane di test (S24, S28) e di gara. Da maggio (S37+), con la luce, la qualità Z3-4 e gli Hill Sprints tornano all'aperto e la scala resta solo come ME.
+
+**Limite da conoscere:** la scala allena salita e resistenza muscolare ma **non la discesa** (eccentrico, quadricipiti, ITB). Il lungo di corsa del weekend e gli step-up/discese lente della Scheda A restano insostituibili: almeno un lungo ogni due settimane in corsa, con qualche discesa controllata.
+
+
+## Back-to-Back — Cos'è e Perché (da S22)
 
 Due uscite lunghe in giorni consecutivi, con le gambe già stanche il secondo giorno.
 
@@ -569,7 +587,7 @@ Due uscite lunghe in giorni consecutivi, con le gambe già stanche il secondo gi
 - Insieme = 60-80% del volume settimanale su 2 giorni
 
 **Nel Base (S5-20):** il giorno dopo il lungo = hiking leggero. Non è back-to-back vero — è abituare le gambe a muoversi il giorno dopo.
-**Nel Specifico (S21+):** back-to-back vero. Il lungo 2 è allenamento, non recovery.
+**Nel Specifico (S22+):** back-to-back vero. Il lungo 2 è allenamento, non recovery.
 
 ---
 
@@ -594,8 +612,8 @@ Non serve essere rapidi — allena il pattern neurale e i quadricipiti (catena a
 | AeT | 11/09/2026 | **147 bpm** | Ventilatorio (respiro nasale) | Passo ~6:50-7:00/km |
 | AnT | 15/09/2026 | **159 bpm** | 30 min all-out · Sommacampagna | Passo 5:17/km · Max 166 bpm |
 | AeT #2 | 13/10/2026 (S7) | FC media 139 bpm · passo ~6:11/km | 60 min a FC stabile (non ventilatorio) | Stesso tratto ciclabile (833 m): 6:48 → 6:11-6:16/km a FC simile (≈ −35 s/km vs 11/09). AeT 147 bpm non rimisurata → zone invariate. Eseguito in una settimana poi diventata scarico di fatto |
-| AeT #3 | S16 (dic 2026) | — | Ventilatorio | Progressione passo · SETTIMANA PIENA |
-| AnT #2 | S24 (gen 2027) | — | 30 min all-out | Confronta baseline · SETTIMANA PIENA |
+| AeT #3 | S24 (feb 2027) — rimandato da S16 | — | Ventilatorio | Progressione passo · SETTIMANA PIENA · di giorno nel weekend |
+| AnT #2 | S28 (mar 2027) | — | 30 min all-out | Confronta baseline · SETTIMANA PIENA · di giorno nel weekend |
 
 **Protocollo Test AnT (30 min all-out — Uphill Athlete):**
 - Riposo: almeno 3 giorni da sforzi intensi
@@ -821,11 +839,13 @@ A fine di ogni blocco generare un Verdict con:
 |---|---|---|---|
 | **RESTART** | S1-S3 | set 2026 | — · solo test soglie |
 | **BASE** | S4-S21 | ott 2026–gen 2027 | Trail dello Shamano 45K (S12, trattata come B-race leggera) · Cinghiale e Bregonze non fatte |
-| **SPECIFICO** | S22-S43 | feb–giu 2027 | B-race Malcesine 52K (S35) |
-| **TAPER** | S44-S46 | lug 2027 | **A-race Eiger E51 51K (S46) — fine blocco** |
+| **SPECIFICO** | S22-S43 | fine gen–giu 2027 | C-race DBT 24K (S30, 27/03) · B-race Malcesine 52K (S35, 1/05) |
+| **TAPER** | S44-S46 | lug 2027 | **Gara A ~51K (da scegliere, S46 provvisoria) — fine blocco** |
 | **REBUILD** | S47-S52 | lug-ago 2027 | Maratona Alpina GES Schio (S52 — fine piano) |
 
 Le gare A, B, C sono TUTTE integrate nei blocchi — non esistono blocchi separati per la gara.
+
+**Ricalcolo del 21/12/2026:** la corsa si è fermata dal 9/11 (S11-S16 ≈ 0 km, dati Strava) e Leonardo non vuole correre al buio: inverno ricostruito da S17 (ripartenza graduale, picco invernale 50 km in S33), scala infinita al posto delle uscite serali, DBT 24K spostata a sab 27/03 (S30), Malcesine 52K mantenuta (1/05), **Eiger E51 saltato** — la gara A (~51K, luglio) va scelta dopo Malcesine. S37-S45 ricalcolate di conseguenza (picco 60 km in S43, non più 88). S14-S16 restano come pianificate ma non eseguite.
 
 **Km pianificati — 52 settimane · struttura 5 blocchi:**
 
@@ -844,40 +864,40 @@ Le gare A, B, C sono TUTTE integrate nei blocchi — non esistono blocchi separa
 | S11 | 44 | B | 3ª settimana di carico · ultimo lungo (24 km) prima dello Shamano · prova CHO 40-50 g/ora |
 | S12 | 48 | G | **TRAIL DELLO SHAMANO 45K · dom 22/11** · B-race leggera: niente Hill Sprints né ME · 45 km di gara + 3 km di scioltezza |
 | S13 | 26 | R | Scarico · recovery post-gare |
-| S14 | 52 | B | |
-| S15 | 57 | B | |
-| S16 | 62 | B | Test AeT #3 · confronta progressione passo |
-| S17 | 34 | R | Scarico |
-| S18 | 64 | B | |
-| S19 | 70 | B | |
-| S20 | 76 | B | |
-| S21 | 42 | R | Scarico |
-| S22 | 78 | S | **Specifico inizia** · back-to-back |
-| S23 | 82 | S | |
-| S24 | 86 | S | Test AnT #2 · confronta con baseline settembre |
-| S25 | 48 | R | Scarico |
-| S26 | 80 | S | |
-| S27 | 84 | S | |
-| S28 | 88 | S | **PICCO 1** |
-| S29 | 50 | R | Scarico |
-| S30 | 75 | S | |
-| S31 | 45 | G | **DBT 24K con fidanzata** · C-race · train through |
-| S32 | 68 | S | |
-| S33 | 82 | S | |
-| S34 | 52 | S | Pre-Malcesine taper · no back-to-back · 20 km long solo |
-| S35 | 55 | G | **MALCESINE BALDO TRAIL 52K** · B-race · Index refresh |
-| S36 | 30 | R | Recovery post-Malcesine |
-| S37 | 72 | S | |
-| S38 | 80 | S | |
-| S39 | 88 | S | Picco intermedio · b2b 38+22=60 km |
-| S40 | 50 | R | Scarico |
-| S41 | 82 | S | |
-| S42 | 86 | S | |
-| S43 | 88 | S | **PICCO 2** · b2b lungo 1 40 km + lungo 2 25 km = **65 km** 🏔️ |
-| S44 | 50 | T | **TAPER 1** pre-Eiger (dal picco 88km: -43%) |
-| S45 | 35 | T | **TAPER 2** pre-Eiger (-30% da T1) |
-| S46 | 55 | T | **EIGER E51 51K 🏆 A-RACE 2027 · fine blocco TAPER (lug · Grindelwald)** |
-| S47 | 25 | R | Recovery post-Eiger |
+| S14 | 52 | B | Non eseguita (corsa ferma) |
+| S15 | 57 | B | Non eseguita (4 km) |
+| S16 | 62 | B | Non eseguita · Test AeT #3 rimandato a S24 |
+| S17 | 17 | R | **Ripartenza** dopo 6 settimane senza corsa · solo easy + lungo 8 km (ITB) |
+| S18 | 24 | B | Ripartenza · prime Hill Sprints (5×8 s) · ME ripresa |
+| S19 | 27 | B | Ripartenza · prime due sedute di scala infinita a settimana |
+| S20 | 30 | B |  |
+| S21 | 18 | R | Scarico |
+| S22 | 32 | S | **Specifico inizia** · back-to-back |
+| S23 | 35 | S |  |
+| S24 | 38 | S | Test AeT #3 (rimandato da S16) |
+| S25 | 22 | R | Scarico |
+| S26 | 40 | S |  |
+| S27 | 43 | S |  |
+| S28 | 46 | S | **PICCO invernale (46 km)** · Test AnT #2 · confronta con baseline settembre |
+| S29 | 26 | R | Scarico |
+| S30 | 36 | G | **DBT 24K con fidanzata · sab 27/03** · C-race · train through |
+| S31 | 26 | R | Recovery post-gara |
+| S32 | 46 | S |  |
+| S33 | 50 | S | Ultimo b2b lungo · **73% Malcesine** (b2b 38 km) |
+| S34 | 36 | S | Pre-Malcesine taper · no back-to-back |
+| S35 | 58 | G | **MALCESINE BALDO TRAIL 52K · sab 1/05** · B-race · Index refresh · b2b 25+13 in S33 |
+| S36 | 28 | R | Recovery post-Malcesine |
+| S37 | 40 | S | Ripresa dopo Malcesine · b2b 20+10 |
+| S38 | 44 | S |  |
+| S39 | 48 | S | Primo carico forte · b2b 24+12 |
+| S40 | 30 | R | Scarico |
+| S41 | 52 | S |  |
+| S42 | 56 | S |  |
+| S43 | 60 | S | **PICCO 2** · b2b 32+16 = 48 km |
+| S44 | 42 | T | **TAPER 1** pre-gara A (dal picco 60 km: −30%) |
+| S45 | 30 | T | **TAPER 2** pre-gara A (−29% da T1) |
+| S46 | 55 | T | **GARA A ~51K (da scegliere) 🏆 · data provvisoria lug 2027 · fine blocco TAPER** |
+| S47 | 25 | R | Recovery post-gara A |
 | S48 | 42 | B | Rebuild |
 | S49 | 50 | B | |
 | S50 | 30 | R | Scarico |
@@ -886,10 +906,11 @@ Le gare A, B, C sono TUTTE integrate nei blocchi — non esistono blocchi separa
 
 **Marker:**
 S2: Test AeT ✅ 147 bpm · S3: Test AnT ✅ 159 bpm · S4: Base inizia
-S10: R · S12: G — Trail dello Shamano 45K (22/11) · S13: R
-S7: scarico di fatto + Test AeT #2 ✅ (13/10) · S16: Test AeT #3 · S24: Test AnT #2 · S25: R
-S28: PICCO 1 (88 km) · S31: G — DBT 24K (C-race) · S35: G — Malcesine 52K (B-race)
-S39: Picco intermedio (88 km) · S43: PICCO 2 (88 km, b2b 40+25=65 km) · S45: Taper · S46: G — EIGER E51 51K 🏆 A-RACE luglio 2027
+S7: scarico di fatto + Test AeT #2 ✅ (13/10) · S10: R · S12: G — Trail dello Shamano 45K (22/11) · S13: R
+S11-S16: corsa ferma (≈0 km, dati Strava) · S17: ripartenza · S21: R · S22: Specifico inizia
+S24: Test AeT #3 (rimandato da S16) · S25: R · S28: PICCO invernale (46 km) + Test AnT #2 · S29: R
+S30: G — DBT 24K (sab 27/03, C-race) · S31: R · S33: ultimo b2b lungo (25+13 = 38 km) · S35: G — Malcesine 52K (sab 1/05, B-race) · S36: R
+S40: R · S43: PICCO 2 (60 km, b2b 32+16 = 48 km) · S44-S45: Taper · S46: G — GARA A ~51K da scegliere (lug 2027, provvisoria)
 S52: G — Maratona Alpina GES Schio (sentimento, fine piano)
 
 ---
@@ -929,9 +950,9 @@ Verdetto in una frase. Max 3 cose da cambiare. Se va bene, lo dice.
 Queste non sono cose da élite — sono requisiti base per finire una ultra.
 Il giorno della gara non è il momento di testare niente.
 
-**Gare A 2027:** Eiger E51 51K (luglio · Grindelwald) — unica WS dell'anno
+**Gara A 2027:** ~51K da scegliere (luglio, provvisoria) — Eiger E51 saltato il 21/12/2026; +2 stones solo se è una WS
 **Gara B 2027:** Malcesine 52K (maggio) — Index refresh + terreno di test
-**C-races 2027:** DBT 24K (aprile) · Maratona Alpina GES Schio (settembre)
+**C-races 2027:** DBT 24K (27 marzo) · Maratona Alpina GES Schio (settembre)
 
 ### Gear training (da ottobre in poi)
 
@@ -940,7 +961,7 @@ Da ogni long trail di ottobre in poi: attrezzatura esatta di gara.
 - **Scarpe:** scarpe da gara su ogni long trail. Mai scarpe nuove in gara.
 - **Vest/zaino:** sempre carico come in gara (soft flask, gel, cerata, coperta termica).
 - **Bastoncini:** su ogni uscita con D+ significativo.
-- **Pila frontale:** ⚠️ verificare orario partenza Eiger E51 2027.
+- **Pila frontale:** ⚠️ verificare orario partenza della gara A scelta.
   Se partenza serale → pila necessaria. Se mattutina → solo ultime ore.
 
 ### Nutrizione in corsa (da ottobre in poi)
@@ -975,20 +996,20 @@ Target: perdita < 3% peso corporeo (max 2.3 kg su 78 kg).
 | S29 (mar) | Tiepido ~18°C | 2h long trail | Pre-caldo |
 | S33 (apr) | Caldo ~25°C | 2h long trail | Condizioni simulate estate |
 | S35 Malcesine | Gara reale | Pesa pre/post | Prima verifica in gara |
-| S46 Eiger E51 | Gara reale | Pesa pre/post | Verifica condizioni luglio in quota |
+| S46 gara A | Gara reale | Pesa pre/post | Verifica condizioni luglio |
 
-### Gestione del caldo (giugno 2027, pre-Eiger)
+### Gestione del caldo (giugno 2027, pre-gara A)
 
-L'Eiger E51 rimane quasi interamente sopra i 1000m (min ~900m) — caldo gestibile, nessun tratto lungo a bassa quota.
+Il caldo dipende dalla gara A scelta (verificare quota minima e orario di partenza). Per l'Eiger E51 era gestibile (sopra i 1000m).
 L'acclimatamento richiede 10-14 giorni di esposizione continuativa.
 
 **Settimane S37-S42 (giugno 2027):** acclimatazione al caldo per prudenza —
 2-3 uscite easy nelle ore più calde (11:00-14:00). Non strettamente necessario
-per l'Eiger (quota alta) ma utile per la LUT 80K 2028 (giugno, Cortina).
+per una gara in quota ma utile per la LUT 80K 2028 (giugno, Cortina).
 
 ### Altitudine
 
-**Eiger E51 51K:** Grindelwald area · quota max ~2.680m, zone alpine.
+**Gara A ~51K (da scegliere):** verificare quota max e profilo (l'Eiger, Grindelwald, arrivava a ~2.680m).
 Allenarsi a Verona/Lessinia (600-1400m) non prepara alle sezioni più alte.
 In quota: VO2max cala, FC sale a parità di sforzo.
 
@@ -1006,20 +1027,19 @@ Bastano 2-3h a ritmo facile per l'adattamento.
 | Base S4-21 | S7 fresco | 30-50g | — |
 | Specifico S22-35 | S29 tiepido · S35 Malcesine | 50-60g | — |
 | Specifico S36-45 | S33 caldo | 60-80g | S37-42: ore 11-14 + 2000m |
-| Eiger E51 S46 | Pesa pre/post | in gara | — |
+| Gara A S46 | Pesa pre/post | in gara | — |
 | Rebuild S47-61 | — | 50-60g | — |
 
 
 ### Da definire man mano
 
-**Strategia di gara Eiger E51 (da costruire aprile-maggio 2027)**
+**Strategia della gara A ~51K (da costruire dopo la scelta della gara, dopo Malcesine)**
 - Verificare orario partenza ufficiale e profilo altimetrico preciso
 - Pacing per sezione · FC target, non passo · mai spingere nei primi 20 km
-- Loop da Grindelwald: logistica semplice, drop bag unica
 - Da costruire dopo Malcesine 52K con dati di forma reale
 
-**Drop bag e ristori Eiger E51 (da definire aprile 2027)**
-- L'E51 è un loop da Grindelwald — verifica punti ristoro sul percorso
+**Drop bag e ristori gara A (da definire dopo la scelta della gara)**
+- Verificare i punti ristoro sul percorso della gara scelta
 - Testare routine ristoro a Malcesine (max 5 min per ristoro)
 
 
