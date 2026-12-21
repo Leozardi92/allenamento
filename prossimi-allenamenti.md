@@ -603,7 +603,7 @@ Blocco: Base
 Tipo: forza
 Durata: 40 min
 Note: Scheda A ridotta (scarico): Pendulum squat 2×6 + Step-up 2×6/gamba, carichi −30%
-Stato: da importare
+Stato: ✅ importata (workout_id 1800955291, automatico il 21/12/2026)
 
 Settimana: 2026-12-21
 Sessione: S17-easy-1
@@ -612,7 +612,7 @@ Tipo: corsa easy
 Distanza: 5 km
 FC target: < 135 bpm
 Note: Ripartenza: passo molto facile, alterna corsa e cammino se serve · niente DH pick-up
-Stato: da importare
+Stato: ✅ importata (workout_id 1800955294, automatico il 21/12/2026)
 
 Settimana: 2026-12-21
 Sessione: S17-easy-2
@@ -621,7 +621,7 @@ Tipo: corsa easy
 Distanza: 4 km
 FC target: < 135 bpm
 Note: Ripartenza: passo molto facile · niente DH pick-up
-Stato: da importare
+Stato: ✅ importata (workout_id 1800955297, automatico il 21/12/2026)
 
 Settimana: 2026-12-21
 Sessione: S17-lungo-corsa
@@ -630,7 +630,7 @@ Tipo: long trail
 Distanza: 8 km
 FC target: < 135 bpm
 Note: LUNGO (versione corsa) · ~300m D+ · FC<135 · cammina le salite · corsa continua max 8 km (ITB) · alternative equivalenti: bici o scialpinismo
-Stato: da importare
+Stato: ✅ importata (workout_id 1800955299, automatico il 21/12/2026)
 
 Settimana: 2026-12-21
 Sessione: S17-lungo-bici
@@ -639,7 +639,7 @@ Tipo: bici
 Durata: 90 min
 FC target: < 140 bpm
 Note: LUNGO (versione bici) · ~500m D+ · Z2 · 1,3× il tempo del trail (niente impatto)
-Stato: da importare
+Stato: ✅ importata (workout_id 1800955303, automatico il 21/12/2026)
 
 Settimana: 2026-12-21
 Sessione: S17-lungo-skimo
@@ -648,7 +648,7 @@ Tipo: hiking
 Durata: 70 min
 FC target: < 140 bpm
 Note: LUNGO (versione scialpinismo) · ~900m D+ · stesso tempo del trail · solo se c'è neve
-Stato: da importare
+Stato: ✅ importata (workout_id 1800955307, automatico il 21/12/2026)
 
 
 ### BLOCCO: Base — Settimana 18 (28 dic–3 gen 2027) · 24 km · Tipo: B (RIPARTENZA)
