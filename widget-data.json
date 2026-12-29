@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-21T22:41:55",
-  "phase_label": "Base · sett. 14/18",
+  "generated_at": "2026-12-29T12:39:38",
+  "phase_label": "Base · sett. 15/18",
   "plan_status": "active",
   "next_workout": {
-    "date": "2026-12-21#0",
-    "day_label": "S17",
-    "type": "gym",
-    "label": "💪 Scheda A ridotta",
-    "extra": "Scheda A ridotta (scarico): Pendulum squat 2×6 + Step-up 2×6/gamba, carichi −30%"
+    "date": "2026-12-28#0",
+    "day_label": "S18",
+    "type": "run",
+    "label": "Hill Sprints (ripresa) · 5 km tot",
+    "extra": "5×8 sec MAX · 2-3 min recupero · dose ridotta dopo la pausa · FC<141 fuori dagli sprint"
   },
   "key_workout": {
-    "date": "2026-12-21#3",
-    "day_label": "S17",
+    "date": "2026-12-28#7",
+    "day_label": "S18",
     "type": "trail",
-    "label": "Trail 8 km",
-    "extra": "~300m D+ · FC<135 · cammina le salite · corsa continua max 8 km (ITB)"
+    "label": "Trail 9 km",
+    "extra": "~350m D+ · FC<141 · cammina le salite · corsa continua max 8 km (ITB)"
   },
   "week": {
-    "planned_km": 17,
+    "planned_km": 24,
     "actual_km": 0.0
   },
   "next_race": {
     "date": "2027-03-27",
     "label": "🏁 DBT 24K",
-    "days_until": 96
+    "days_until": 88
   }
 }
