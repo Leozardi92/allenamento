@@ -679,15 +679,15 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 
 
 
-**Scheda B — parte superiore e core (~75 min)**
+**Scheda B — parte superiore e core (~85 min)**
 
-- Riscaldamento 8': cardio leggero, mobilità spalle
+- Riscaldamento 8': cardio leggero, mobilità spalle, band pull-apart con elastico 2×15 (scapole indietro e in basso)
 
-- Trazioni (assistite o lat machine) 4×6-8 · Spinte in alto con manubri 3×8 · Rematore al pulley o a manubrio 3×10 · Panca con manubri 3×8-10 · Alzate laterali 3×10 (ultima serie −20% fino al cedimento) · Peck back 2×12 · Curl su panca a 60° 2×10 + hammer curl 2×10 · Push-down al cavo 2×12
+- Trazioni (assistite o lat machine) 4×6-8 · Spinte in alto con manubri 3×8 · Rematore al pulley con presa neutra, o a manubrio su panca inclinata a 30-45° a petto appoggiato, 3×10-12 (scapole indietro e in basso, pausa 1" a fine tirata) · Panca inclinata a 30° con manubri 3×8-10 · Alzate laterali 3×10 (ultima serie −20% fino al cedimento) · Peck back 2×12-15 (pausa 2" in chiusura) · Face pull al cavo con corda 3×15 (corda ad altezza viso, tira verso la fronte aprendo gomiti e mani) · Curl su panca a 60° 2×10 + hammer curl 2×10 · Push-down al cavo 2×12
 
 - Core 15': plank 3×45" · bird-dog 3×10/lato · plank laterale 2×30"/lato · Pallof press 3×10/lato · dead bug 3×8/lato · crunch al cavo 3×12
 
-- **B corta (~45-50 min):** trazioni 3×6-8, spinte 3×8, rematore 3×10, alzate laterali 3×10, curl 2×10, core 10' — è la palestra pre-gara (niente gambe)
+- **B corta (~55 min):** riscaldamento 8', trazioni 3×6-8, spinte 3×8, rematore 3×10, alzate laterali 3×10, peck back 2×12-15, face pull 2×15, curl 2×10, core 10' — è la palestra pre-gara (niente gambe)
 
 
 
@@ -704,6 +704,8 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 - Tra S14 e S21: A + B (da S19 la B è la B corta). Altrove: A corta (la B è facoltativa). Scarico: A ridotta. Pre-gara: B corta
 
 - Dopo il ME dedicato del Base: core breve (plank laterale, dead bug, Pallof press)
+
+- Postura (modifica del 30/12/2026, richiesta da Leonardo: poco pettorale, spalle in avanti, poca schiena): tirare almeno quanto si spinge. Trazioni, rematore, peck back e face pull non si saltano, nemmeno nella B corta; panca inclinata a 30° al posto della piana (niente panca piana pesante con bilanciere né dip profonde finché le spalle non sono in posizione). A fine seduta o a casa: stretching del pettorale alla porta 2×30-45" per lato ed estensioni toraciche sul foam roller
 
 
 
