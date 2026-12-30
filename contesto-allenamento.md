@@ -555,7 +555,7 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 
 - **Hill Sprints** (1x) — da S5 su pendenza 12%; nelle prime settimane (S1-3) corsa qualità
 
-- **Palestra: Scheda A (gambe) e Scheda B (parte superiore + core)** — A + B tra S14 e S21 (da S19 la B è la B corta), 1 seduta altrove (A corta)
+- **Palestra: Scheda A (gambe) e Scheda B (parte superiore + core)** — A + B (2 sedute a settimana) fino alla Beer Trail (S30, 27/03/2027) — da S19 la B è la B corta; dopo la Beer Trail 1 seduta (A corta, B facoltativa)
 
 - **Scala infinita Z2 / Z3-4** (da S19, inverno): sessione di dislivello in palestra al posto della corsa al buio — vedi "Scala infinita — dislivello in palestra"
 
@@ -595,7 +595,7 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 
 - Hill Sprints (8 km tot incl. warm-up/cool-down)
 
-- Palestra: Scheda A + Scheda B (A + B tra S14 e S21; da S19 B corta) · scala infinita Z2 (S19+)
+- Palestra: Scheda A + Scheda B (A + B fino alla Beer Trail, S30; da S19 B corta) · scala infinita Z2 (S19+)
 
 - Easy Z1 7-9 km + 3×150m DH pick-up (opzionale)
 
@@ -611,7 +611,7 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 
 - Hill Sprints (mantieni per tutta la preparazione)
 
-- Palestra: Scheda A corta + ME 30 min su scala infinita (in prova, subito dopo la palestra)
+- Palestra: Scheda A corta + ME 30 min su scala infinita (in prova, subito dopo la palestra); fino alla Beer Trail (S30) anche la Scheda B corta
 
 - 1 sessione Z3-4
 
@@ -629,7 +629,7 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 
 - Hill Sprints dimezzati (3-4 × 8 sec) oppure saltati
 
-- 1 sola sessione di palestra: Scheda A ridotta
+- Palestra ridotta: Scheda A corta con carichi −30% (fino a S30 anche la Scheda B corta a metà serie)
 
 - No ME, no Zone 3-4
 
@@ -675,19 +675,19 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 
 - **A corta (~60 min):** riscaldamento, pendulum squat, stacco rumeno, affondi al multipower, polpacci, abduttori e adduttori
 
-- **A ridotta (scarico):** pendulum squat 2×6 + step-up 2×6 per gamba, carichi −30%
+- **Settimane di scarico:** la stessa A corta con carichi −30% (la versione "ridotta" è stata tolta da Leonardo il 30/12/2026)
 
 
 
-**Scheda B — parte superiore e core (~85 min)**
+**Scheda B — parte superiore e core (~95 min)**
 
 - Riscaldamento 8': cardio leggero, mobilità spalle, band pull-apart con elastico 2×15 (scapole indietro e in basso)
 
-- Trazioni (assistite o lat machine) 4×6-8 · Spinte in alto con manubri 3×8 · Rematore al pulley con presa neutra, o a manubrio su panca inclinata a 30-45° a petto appoggiato, 3×10-12 (scapole indietro e in basso, pausa 1" a fine tirata) · Panca inclinata a 30° con manubri 3×8-10 · Alzate laterali 3×10 (ultima serie −20% fino al cedimento) · Peck back 2×12-15 (pausa 2" in chiusura) · Face pull al cavo con corda 3×15 (corda ad altezza viso, tira verso la fronte aprendo gomiti e mani) · Curl su panca a 60° 2×10 + hammer curl 2×10 · Push-down al cavo 2×12
+- Trazioni (assistite o lat machine) 4×8-12 · Spinte in alto con manubri 3×8 · Rematore al pulley con presa neutra, o a manubrio su panca inclinata a 30-45° a petto appoggiato, 4×10-12 (scapole indietro e in basso, pausa 1" a fine tirata) · Panca inclinata a 30° con manubri 4×10-12 · Pec deck o croci ai cavi 3×12-15 (apertura lenta con le scapole chiuse) · Alzate laterali 3×10 (ultima serie −20% fino al cedimento) · Peck back 3×12-15 (pausa 2" in chiusura) · Face pull al cavo con corda 3×15 (corda ad altezza viso, tira verso la fronte aprendo gomiti e mani) · Curl su panca a 60° 2×10 + hammer curl 2×10 · Push-down al cavo 2×12
 
 - Core 15': plank 3×45" · bird-dog 3×10/lato · plank laterale 2×30"/lato · Pallof press 3×10/lato · dead bug 3×8/lato · crunch al cavo 3×12
 
-- **B corta (~55 min):** riscaldamento 8', trazioni 3×6-8, spinte 3×8, rematore 3×10, alzate laterali 3×10, peck back 2×12-15, face pull 2×15, curl 2×10, core 10' — è la palestra pre-gara (niente gambe)
+- **B corta (~60 min):** riscaldamento 8', trazioni 3×8-12, spinte 3×8, rematore 3×10-12, panca inclinata 3×10-12, alzate laterali 3×10, peck back 2×12-15, face pull 2×15, curl 2×10, core 10' — è anche la palestra pre-gara (niente gambe, carichi leggeri e niente cedimento)
 
 
 
@@ -701,11 +701,13 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 
 - ME su scala infinita: dedicato nel Base, subito dopo la Scheda A nello Specifico (in quel caso salta il riscaldamento sulla scala); dove non c'è ME si possono aggiungere 10-12' di scala a FC < 135 a fine Scheda A, mai il giorno prima del lungo
 
-- Tra S14 e S21: A + B (da S19 la B è la B corta). Altrove: A corta (la B è facoltativa). Scarico: A ridotta. Pre-gara: B corta
+- Fino alla Beer Trail (S30): A + B ogni settimana, 2 sedute (da S19 la B è la B corta; negli scarichi A corta con carichi −30% e B corta a metà serie). Dopo la Beer Trail: A corta (la B è facoltativa). Pre-gara: B corta
 
 - Dopo il ME dedicato del Base: core breve (plank laterale, dead bug, Pallof press)
 
 - Postura (modifica del 30/12/2026, richiesta da Leonardo: poco pettorale, spalle in avanti, poca schiena): tirare almeno quanto si spinge. Trazioni, rematore, peck back e face pull non si saltano, nemmeno nella B corta; panca inclinata a 30° al posto della piana (niente panca piana pesante con bilanciere né dip profonde finché le spalle non sono in posizione). A fine seduta o a casa: stretching del pettorale alla porta 2×30-45" per lato ed estensioni toraciche sul foam roller
+
+- Pettorali e schiena (obiettivo: farli crescere, deciso da Leonardo il 30/12/2026): serie da 8-15 ripetizioni, ultima serie a 1-2 ripetizioni dal cedimento; il carico sale quando chiudi tutte le serie al massimo delle ripetizioni scritte con tecnica pulita. Solo parte alta: le gambe restano su serie pesanti da 6. Il libro (Training for the Uphill Athlete, cap. 7) sconsiglia di aggiungere massa muscolare, ma qui si corregge un deficit di forza generale (poco pettorale, poca schiena); controllare il peso: se sale più di 1-2 kg, rallentare
 
 
 
@@ -713,13 +715,13 @@ Il libro richiede **minimo 4 sessioni aerobiche a settimana** — questo è il v
 
 - Set–Ott: 1x/sett — base
 
-- Nov–Gen: 2x/sett — forza vera (Scheda A + Scheda B)
+- Nov–27 mar (Beer Trail): 2x/sett — forza e crescita di pettorali e schiena (Scheda A + Scheda B; da S19 B corta)
 
-- Feb–Mar: 1x/sett — riduzione (Scheda A corta; B facoltativa)
+- Feb–Mar: nessuna riduzione — A + B restano 2x/sett fino alla Beer Trail (deciso da Leonardo, 30/12/2026); dopo la Beer Trail 1x/sett
 
 - Apr–Mag: 1x/sett leggera — mantenimento (Scheda A corta)
 
-- Giu: 1x/sett — Scheda A corta + ME (deciso da Leonardo, 21/12/2026); scarico: A ridotta; taper: B corta
+- Giu: 1x/sett — Scheda A corta + ME (deciso da Leonardo, 21/12/2026); scarico: A corta −30%; taper: B corta
 
 
 
@@ -2165,7 +2167,7 @@ di volume accessorio (saltabili). La gerarchia è per fase.
 
 | Sessione Z3-4 | 🟡 Max 1 ogni 3-4 sett | Unico lavoro intensità della settimana |
 
-| Palestra | 🟡 1x/sett obbligatoria | Nel Specifico il libro prevede riduzione — ma non eliminazione |
+| Palestra | 🟡 2x/sett fino alla Beer Trail (S30), poi 1x/sett obbligatoria | Nel Specifico il libro prevede riduzione — ma non eliminazione |
 
 | Easy run | 🟢 Saltabile | Come in Base |
 
