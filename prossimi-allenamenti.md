@@ -662,7 +662,7 @@ Riscaldamento: 15 min FC < 141 bpm
 Ripetute: 5x8sec recupero 3min
 Defaticamento: 10 min FC < 141 bpm
 Note: Hill Sprints (ripresa) — dose ridotta dopo la pausa: 5 ripetute da 8 sec, sforzo massimo ma senza forzare; niente se senti la bandelletta
-Stato: da importare
+Stato: ✅ importata (workout_id 1811931740, manuale il 01/01/2027)
 
 Settimana: 2026-12-28
 Sessione: S18-me
@@ -670,7 +670,7 @@ Blocco: Base
 Tipo: forza
 Durata: 50 min
 Note: ME Workout su SCALA INFINITA in palestra (ripresa) — 10 min riscaldamento lento + 20 min continui con zaino 5 kg (gradini alternati, senza appoggiarti ai corrimano) + 10 min defaticamento lento · FC 130-150 (oltre 155 rallenta) · core breve dopo (plank laterale, dead bug, Pallof press)
-Stato: da importare
+Stato: ✅ importata (workout_id 1811931742, manuale il 01/01/2027)
 
 Settimana: 2026-12-28
 Sessione: S18-palestra-a
@@ -678,7 +678,7 @@ Blocco: Base
 Tipo: forza
 Durata: 85 min
 Note: Scheda A — gambe (~85 min): riscaldamento 10' (infinity stair 6' FC<125 senza zaino, mobilità, elastico) · Pendulum squat 3×6 · Stacco rumeno 3×6 · Affondi al multipower 3×6/gamba · Step-up 2×8/gamba (discesa 3") · Hip thrust 3×8 · Leg curl sdraiato 3×10 · Polpacci (calf in piedi + seduto, 3" su / 3" giù) · Abduttori e adduttori 2×12 · niente cedimento sulle gambe · carichi leggeri nei primi 2 giorni dopo la pausa
-Stato: da importare
+Stato: ✅ importata (workout_id 1811931744, manuale il 01/01/2027)
 
 Settimana: 2026-12-28
 Sessione: S18-palestra-b
@@ -686,7 +686,7 @@ Blocco: Base
 Tipo: forza
 Durata: 95 min
 Note: Scheda B — parte superiore e core (~95 min): riscaldamento 8' con band pull-apart · Trazioni 4×8-12 · Spinte in alto manubri 3×8 · Rematore 4×10-12 (presa neutra) · Panca inclinata 30° manubri 4×10-12 · Pec deck o croci ai cavi 3×12-15 · Alzate laterali 3×10 (+1 max) · Peck back 3×12-15 · Face pull 3×15 · Curl panca 60° 2×10 + hammer 2×10 · Push-down 2×12 · Core 15' (plank, bird-dog, plank laterale, Pallof press, dead bug, crunch al cavo)
-Stato: da importare
+Stato: ✅ importata (workout_id 1811931747, manuale il 01/01/2027)
 
 Settimana: 2026-12-28
 Sessione: S18-easy-1
@@ -695,7 +695,7 @@ Tipo: corsa easy
 Distanza: 5 km
 FC target: < 141 bpm
 Note: Easy Z1 · niente DH pick-up fino a S19
-Stato: da importare
+Stato: ✅ importata (workout_id 1811931750, manuale il 01/01/2027)
 
 Settimana: 2026-12-28
 Sessione: S18-easy-2
@@ -704,7 +704,7 @@ Tipo: corsa easy
 Distanza: 5 km
 FC target: < 141 bpm
 Note: Easy Z1
-Stato: da importare
+Stato: ✅ importata (workout_id 1811931753, manuale il 01/01/2027)
 
 Settimana: 2026-12-28
 Sessione: S18-hiking
@@ -713,7 +713,7 @@ Tipo: hiking
 Durata: 60 min
 FC target: < 130 bpm
 Note: Recovery
-Stato: da importare
+Stato: ✅ importata (workout_id 1811931757, manuale il 01/01/2027)
 
 Settimana: 2026-12-28
 Sessione: S18-lungo-corsa
@@ -722,7 +722,7 @@ Tipo: long trail
 Distanza: 9 km
 FC target: < 141 bpm
 Note: LUNGO (versione corsa) · ~350m D+ · FC<141 · cammina le salite · corsa continua max 8 km (ITB) · alternative equivalenti: bici o scialpinismo
-Stato: da importare
+Stato: ✅ importata (workout_id 1811931759, manuale il 01/01/2027)
 
 Settimana: 2026-12-28
 Sessione: S18-lungo-bici
@@ -731,7 +731,7 @@ Tipo: bici
 Durata: 100 min
 FC target: < 140 bpm
 Note: LUNGO (versione bici) · ~600m D+ · Z2 · 1,3× il tempo del trail (niente impatto)
-Stato: da importare
+Stato: ✅ importata (workout_id 1811931762, manuale il 01/01/2027)
 
 Settimana: 2026-12-28
 Sessione: S18-lungo-skimo
@@ -740,7 +740,7 @@ Tipo: hiking
 Durata: 80 min
 FC target: < 140 bpm
 Note: LUNGO (versione scialpinismo) · ~1050m D+ · stesso tempo del trail · solo se c'è neve
-Stato: da importare
+Stato: ✅ importata (workout_id 1811931763, manuale il 01/01/2027)
 
 
 ### BLOCCO: Base — Settimana 19 (4–10 gen 2027) · 27 km · Tipo: B
