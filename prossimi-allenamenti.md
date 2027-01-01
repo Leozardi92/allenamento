@@ -774,8 +774,8 @@ Settimana: 2027-01-04
 Sessione: S19-palestra-b-corta
 Blocco: Base
 Tipo: forza
-Durata: 50 min
-Note: Scheda B corta (~45-50 min): Trazioni 3×6-8 · Spinte in alto manubri 3×8 · Rematore 3×10 · Alzate laterali 3×10 · Curl 2×10 · Core 10' · palestra senza gambe
+Durata: 60 min
+Note: Scheda B corta (~60 min): riscaldamento 8' con band pull-apart · Trazioni 3×8-12 · Spinte in alto 3×8 · Rematore 3×10-12 · Panca inclinata 30° 3×10-12 · Alzate laterali 3×10 · Peck back 2×12-15 · Face pull 2×15 · Curl 2×10 · Core 10' — palestra pre-gara: niente gambe
 Stato: ✅ importata (workout_id 1801005011, manuale il 21/12/2026)
 
 Settimana: 2027-01-04
@@ -864,8 +864,8 @@ Settimana: 2027-01-11
 Sessione: S20-palestra-b-corta
 Blocco: Base
 Tipo: forza
-Durata: 50 min
-Note: Scheda B corta (~45-50 min): Trazioni 3×6-8 · Spinte in alto manubri 3×8 · Rematore 3×10 · Alzate laterali 3×10 · Curl 2×10 · Core 10' · palestra senza gambe
+Durata: 60 min
+Note: Scheda B corta (~60 min): riscaldamento 8' con band pull-apart · Trazioni 3×8-12 · Spinte in alto 3×8 · Rematore 3×10-12 · Panca inclinata 30° 3×10-12 · Alzate laterali 3×10 · Peck back 2×12-15 · Face pull 2×15 · Curl 2×10 · Core 10' — palestra pre-gara: niente gambe
 Stato: ✅ importata (workout_id 1801031002, manuale il 21/12/2026)
 
 Settimana: 2027-01-11
@@ -938,8 +938,8 @@ Settimana: 2027-01-18
 Sessione: S21-palestra-a-ridotta
 Blocco: Base
 Tipo: forza
-Durata: 40 min
-Note: Scheda A ridotta (scarico): Pendulum squat 2×6 + Step-up 2×6/gamba, carichi −30%
+Durata: 60 min
+Note: Scheda A corta (~60 min): riscaldamento · Pendulum squat 3×6 · Stacco rumeno 3×6 · Affondi al multipower 3×6/gamba · Polpacci · Abduttori e adduttori · discesa lenta 3", niente cedimento — SETTIMANA DI SCARICO: stessa A corta con carichi −30%
 Stato: ✅ importata (workout_id 1801102385, manuale il 21/12/2026)
 
 Settimana: 2027-01-18
