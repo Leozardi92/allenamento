@@ -684,8 +684,8 @@ Settimana: 2026-12-28
 Sessione: S18-palestra-b
 Blocco: Base
 Tipo: forza
-Durata: 75 min
-Note: Scheda B — parte superiore e core (~75 min): Trazioni 4×6-8 · Spinte in alto manubri 3×8 · Rematore 3×10 · Panca manubri 3×8-10 · Alzate laterali 3×10 (+1 max) · Peck back 2×12 · Curl panca 60° 2×10 + hammer 2×10 · Push-down 2×12 · Core 15' (plank, bird-dog, plank laterale, Pallof press, dead bug, crunch al cavo)
+Durata: 95 min
+Note: Scheda B — parte superiore e core (~95 min): riscaldamento 8' con band pull-apart · Trazioni 4×8-12 · Spinte in alto manubri 3×8 · Rematore 4×10-12 (presa neutra) · Panca inclinata 30° manubri 4×10-12 · Pec deck o croci ai cavi 3×12-15 · Alzate laterali 3×10 (+1 max) · Peck back 3×12-15 · Face pull 3×15 · Curl panca 60° 2×10 + hammer 2×10 · Push-down 2×12 · Core 15' (plank, bird-dog, plank laterale, Pallof press, dead bug, crunch al cavo)
 Stato: da importare
 
 Settimana: 2026-12-28
